@@ -1,4 +1,94 @@
-Code S051 to S150 in ID order, using manual version 0.6.
-Fill in screening_sheet_coder1_S051-S150.xlsx. Download it first, because GitHub cannot edit Excel files.
-Finish one row before you start the next.
-Do not change the column names or the order of the columns.
+# 8-K 合作公告编码，S051 至 S150
+
+读下面 100 份英文公告，每份判断它有没有报告一个合作事件，把答案填进表里。
+
+## 怎么做
+
+1. 下载编码表 [screening_sheet_coder1_S051-S150.xlsx](screening_sheet_coder1_S051-S150.xlsx)。点进去，再点右上角的下载按钮。Excel 不能在 GitHub 网页上填。
+2. 看一遍下面的"判定规则"。英文完整版是 [Coding manual v0.6](Coding%20manual%20for%20collaboration%20announcements%20v0.6.docx)。
+3. 从 S051 开始，点编号读公告，在表里填对应的一行。
+4. 按编号顺序编。编完一份再开始下一份，不要回头改前面的。
+5. 编完的表不要传到这个仓库，因为它是公开的。直接发回给我。
+
+## 表里填什么
+
+| 列 | 填什么 |
+|---|---|
+| `A1_collaboration` | YES 或 NO |
+| `A2_ineligible_reason` | A1 是 NO 时，从下拉里选一个原因 |
+| `A1_quote` | 从原文照抄一句支持判断的话，最多 30 个词。选 NO 且原文没有相关内容时留空 |
+| `uncertain` | 一般填 0。两个答案按规则都说得通、原文又分不出时填 1，并在 note 写明是哪两个 |
+| `note` | 有疑问就写在这里 |
+| `minutes` | 这份用了几分钟 |
+
+列名和列的顺序不要改。
+
+## 公告
+
+| | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|
+| [S051](S051.txt) | [S052](S052.txt) | [S053](S053.txt) | [S054](S054.txt) | [S055](S055.txt) | [S056](S056.txt) | [S057](S057.txt) | [S058](S058.txt) | [S059](S059.txt) | [S060](S060.txt) |
+| [S061](S061.txt) | [S062](S062.txt) | [S063](S063.txt) | [S064](S064.txt) | [S065](S065.txt) | [S066](S066.txt) | [S067](S067.txt) | [S068](S068.txt) | [S069](S069.txt) | [S070](S070.txt) |
+| [S071](S071.txt) | [S072](S072.txt) | [S073](S073.txt) | [S074](S074.txt) | [S075](S075.txt) | [S076](S076.txt) | [S077](S077.txt) | [S078](S078.txt) | [S079](S079.txt) | [S080](S080.txt) |
+| [S081](S081.txt) | [S082](S082.txt) | [S083](S083.txt) | [S084](S084.txt) | [S085](S085.txt) | [S086](S086.txt) | [S087](S087.txt) | [S088](S088.txt) | [S089](S089.txt) | [S090](S090.txt) |
+| [S091](S091.txt) | [S092](S092.txt) | [S093](S093.txt) | [S094](S094.txt) | [S095](S095.txt) | [S096](S096.txt) | [S097](S097.txt) | [S098](S098.txt) | [S099](S099.txt) | [S100](S100.txt) |
+| [S101](S101.txt) | [S102](S102.txt) | [S103](S103.txt) | [S104](S104.txt) | [S105](S105.txt) | [S106](S106.txt) | [S107](S107.txt) | [S108](S108.txt) | [S109](S109.txt) | [S110](S110.txt) |
+| [S111](S111.txt) | [S112](S112.txt) | [S113](S113.txt) | [S114](S114.txt) | [S115](S115.txt) | [S116](S116.txt) | [S117](S117.txt) | [S118](S118.txt) | [S119](S119.txt) | [S120](S120.txt) |
+| [S121](S121.txt) | [S122](S122.txt) | [S123](S123.txt) | [S124](S124.txt) | [S125](S125.txt) | [S126](S126.txt) | [S127](S127.txt) | [S128](S128.txt) | [S129](S129.txt) | [S130](S130.txt) |
+| [S131](S131.txt) | [S132](S132.txt) | [S133](S133.txt) | [S134](S134.txt) | [S135](S135.txt) | [S136](S136.txt) | [S137](S137.txt) | [S138](S138.txt) | [S139](S139.txt) | [S140](S140.txt) |
+| [S141](S141.txt) | [S142](S142.txt) | [S143](S143.txt) | [S144](S144.txt) | [S145](S145.txt) | [S146](S146.txt) | [S147](S147.txt) | [S148](S148.txt) | [S149](S149.txt) | [S150](S150.txt) |
+
+## 判定规则
+
+### A1 什么时候选 YES
+
+公告报告了一项自愿的安排，本公司与至少一个独立组织交换、共享或共同开发产品、技术或服务。伙伴可以是企业、大学、研究机构、政府机构或其他组织。
+
+**公告必须报告关于这项安排本身的一个事件，并且把它当作新闻。** 事件指签署或首次宣布、进入新阶段、修订、延期、续签、终止。公告自己宣布这件事，或给出的事件日期在首页 Date of Report 前后几天之内，才算新闻。典型措辞是 "today announced" 和 "on [date] entered into"。
+
+| 合作在公告里怎么出现 | 判 |
+|---|---|
+| 以前宣布过，这里再说一遍。措辞如 "recently announced"、"previously announced"、"as previously disclosed"，或日期远早于公告 | **NO** |
+| 只作为背景。例如一页幻灯片、表格里的一行、伙伴或合同清单、别的句子里的一个短语 | **NO** |
+| 既有合作之下的进展，安排本身没有变化。例如试验数据、产品获批、交付、销售、分成 | **NO** |
+| 分拆或出售业务产生的过渡服务协议及类似安排 | **NO**，A2 选 `M_AND_A` |
+| 以前宣布的安排完成交割，或行使其中的期权 | **YES** |
+| 既有合作之下的新承诺。例如确定选址或投资额、最终投资决定、开工、从试点转入商业供货 | **YES** |
+
+### 哪些安排算合作
+
+| 情形 | 判 |
+|---|---|
+| 供货、承购（supply、offtake） | 持续的协议 **YES**，一次性采购或订单 **NO** |
+| 技术许可 | **YES**，不要求共同开发 |
+| 分销、代理 | 报告了协议 **YES**，只加入对方的 partner programme **NO** |
+| 政府拨款、奖项、贷款担保、激励协议 | 政府只出钱或只给许可 **NO** |
+| 政府机构作为合同方参与研发、示范或项目 | **YES**，该机构是伙伴 |
+| 政府采购合同 | 持续的 **YES**，一次性订单 **NO** |
+| 双方只说在探讨合作 | **YES** |
+
+- 下面三种情形照样选 YES。同一份公告里还有别的公司新闻，伙伴没有具名，合作被终止。
+- "About the Company"、"About [product]" 段落和前瞻性声明不算依据。合作只在那里出现的选 NO。
+
+### A2 选 NO 的原因
+
+按公告的主新闻选一个。业绩公告或投资者演示里出现合作但没有新事件，选 `EARNINGS_OR_GUIDANCE`。别的都不合适时才用 `NO_EVENT`。
+
+| 标签 | 用在 |
+|---|---|
+| `FINANCING` | 贷款、授信、证券发行、承销、单纯的股权投资、项目融资交割 |
+| `M_AND_A` | 合并、收购、资产买卖、剥离、分拆、合资股权的买断 |
+| `ONE_OFF_PURCHASE_OR_ORDER` | 单笔订单、一次性采购、客户订单、中标通知 |
+| `GOVERNMENT_FUNDING_OR_INCENTIVE` | 政府只出钱，或只提供许可、激励、土地、公用设施 |
+| `REGULATORY_OR_DELIVERY` | 监管批准、认证、测试、首次交付，没有双方的共同承诺 |
+| `GOVERNANCE_PERSONNEL_LEGAL` | 董事会、高管、薪酬、表决、章程、诉讼、和解、更换审计师 |
+| `EARNINGS_OR_GUIDANCE` | 业绩、业绩指引或投资者演示，没有报告合作事件 |
+| `CONTROLLING_PARTNER` | 对方是母公司或控股股东，或由本公司董事长、CEO、最大股东控制 |
+| `PARTNER_PROGRAM` | 只加入对方的渠道或伙伴计划，没有协议 |
+| `NO_EVENT` | 出现了合作但没有新事件，别的标签都不合适 |
+| `OTHER_NON_COLLABORATION` | 其他，在 note 里写明是什么 |
+
+### 编的时候
+
+- 自己读英文原文，自己判断。不用 AI，也不用翻译工具。
+- 只看公告写了什么。不查公司、股价或新闻，也不凭自己对公司的了解。
