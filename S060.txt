@@ -1,0 +1,203 @@
+S060
+DURECT CORP
+2014-12-16
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d838346d8k.htm
+
+8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 8-K
+
+CURRENT REPORT
+
+Pursuant
+to Section 13 or 15(d)
+
+of the Securities Exchange Act of 1934
+
+Date of Report (Date of Earliest Event Reported): December 16, 2014 (December 11, 2014)
+
+DURECT CORPORATION
+
+(Exact name of Registrant as specified in its charter)
+
+Delaware
+
+000-31615
+
+94-3297098
+
+(State or other jurisdiction
+
+of incorporation or organization)
+
+(Commission
+
+File Number)
+
+(I.R.S. Employer
+
+Identification No.)
+
+10260 Bubb Road
+
+Cupertino, CA 95014
+
+(Address of principal executive offices) (Zip code)
+
+(408) 777-1417
+
+(Registrants telephone number, including area code)
+
+(Former name or former address, if changed since last report)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the
+following provisions (see General Instruction A.2. below):
+
+¨
+Written communications pursuant to
+Rule 425 under the Securities Act (17 CFR 230.425)
+
+¨
+Soliciting material pursuant to Rule
+14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+¨
+Pre-commencement communications
+pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+¨
+Pre-commencement communications
+pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Item 1.01
+
+Entry into a Material Definitive Agreement
+
+On December 11, 2014, Durect Corporation (the
+Company) entered into a definitive agreement (the 
+Agreement
+) with Santen Pharmaceutical Co., Ltd. (
+Santen
+). Pursuant to the Agreement, the Company has granted Santen an exclusive worldwide license to
+the Companys proprietary SABER
+®
+formulation platform and other intellectual property to develop and commercialize a sustained release product utilizing the Companys SABER
+®
+technology to deliver an ophthalmology drug. Santen will control and fund the development and commercialization program, and the parties will establish a joint management committee to
+oversee, review and coordinate the development activities of the parties under the Agreement.
+
+In connection with the license agreement, Santen will pay
+the Company an upfront fee of $2.0 million in cash and make contingent cash payments to the Company of up to $76.0 million upon the achievement of certain milestones, of which $13.0 million are development-based milestones and $63.0 million are
+commercialization-based milestones including milestones requiring the achievement of certain product sales targets. Santen will also pay for certain Company costs incurred in the development of the licensed product. If the product is commercialized,
+the Company would also receive a tiered royalty on annual net product sales ranging from single-digit to the low double digits, determined on a country-by-country basis.
+
+Item 8.01
+
+Other Events
+
+The Company issued a press release announcing this event on December 16, 2014, a
+copy of which is attached hereto as Exhibit 99.1.
+
+Item 9.01.
+
+Financial Statements and Exhibits.
+
+(d)
+
+Exhibits.
+
+The following exhibits are filed herewith:
+
+Exhibit
+
+Number
+
+Description
+
+99.1
+
+Press release issued December 16, 2014
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by
+the undersigned hereunto duly authorized.
+
+DURECT Corporation
+
+Date: December 16, 2014
+
+By:
+
+/s/ Matthew J. Hogan
+
+Matthew J. Hogan
+
+Chief Financial Officer
+
+EXHIBIT INDEX
+
+Exhibit
+
+No.
+
+Description
+
+99.1
+
+Press release issued December 16, 2014
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+d838346dex991.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+DURECT Enters into License Agreement Granting Santen the Worldwide Rights to a Sustained Release SABER® Ophthalmology Product
+CUPERTINO, CA, December 16, 2014 – DURECT Corporation
+(Nasdaq: DRRX) announced today that it has entered into an agreement with Santen Pharmaceutical Co., Ltd. granting Santen the exclusive worldwide rights to develop and commercialize a sustained release product utilizing DURECT’s SABER® technology to deliver an ophthalmology drug.
+“We’re pleased to be working on this program
+with Santen given their expertise and global leadership position in the ophthalmology field,” stated James E. Brown, President and CEO of DURECT. “We’ve been working together on this program as a feasibility project, and are now
+delighted that Santen has chosen to advance this effort into a formal development program.”
+Under the terms of the agreement, Santen will pay DURECT
+an upfront fee of $2 million in cash and make contingent cash payments to the Company upon the achievement of certain development and commercialization milestones. If the product is commercialized, DURECT would also receive a tiered royalty on
+product sales. Santen will control and fund the development program.
+About SABER® Technology
+DURECT’s SABER Technology is a patented technology designed to provide sustained release, bioerodible injectable depot systems. The SABER
+technology is the basis of POSIDUR™, which is the subject of an NDA, and Relday™, which has completed a single dose Phase I clinical trial in the U.S. The SABER technology is also the basis for SucroMate™ Equine, an injectable animal
+health drug containing the peptide deslorelin; this was our first FDA approved SABER injectable product, launched in 2011.
+About Santen Pharmaceutical
+Co., Ltd
+Founded in 1890, Santen is a global company headquartered in Osaka, Japan. Santen researches, develops and markets ophthalmic products for
+physicians worldwide. Among prescription ophthalmic pharmaceuticals, Santen holds the top share within the Japanese market and is one of the leading ophthalmic companies worldwide. For more information please visit www.santen.com, the content of
+which is not incorporated herein by reference.
+About DURECT Corporation
+DURECT is a specialty pharmaceutical company developing innovative drugs for pain and other chronic diseases, with late-stage development programs including
+REMOXY®, POSIDUR™, ELADUR®, and TRANSDUR®-Sufentanil. DURECT’s
+proprietary oral, transdermal and injectable depot delivery technologies enable new indications and superior clinical/commercial attributes such as abuse deterrence, improved convenience, compliance, efficacy and safety for small molecule and
+biologic drugs. For more information, please visit www.durect.com.
+DURECT Forward-Looking Statement
+The statements in this press release regarding the SABER technology, the ophthalmology product candidate, including its anticipated attributes, potential uses
+and commercial potential, Santen’s development of the product candidate, milestone and royalty payments that may be potentially paid to DURECT under DURECT’s license agreement with Santen are forward-looking statements involving risks and
+uncertainties that can cause actual results to differ materially from those in such forward-looking statements. Potential risks and uncertainties include, but are not limited to, the risk that the ophthalmology product candidate may not receive
+regulatory approval, Santen’s ability to design, enroll, conduct and complete clinical trials to support regulatory approval, Santen’s ability to complete the design, development, and manufacturing process development of the ophthalmology
+product candidate, Santen’s ability to manufacture and commercialize the ophthalmology product candidate, marketplace acceptance of the product candidate and the risk that Santen may terminate the agreement under conditions specified in the
+agreement. Further information regarding these and other risks is included in DURECT’s Form 10-Q dated November 4, 2014 filed with the Securities and Exchange Commission under the heading “Risk Factors.”
+NOTE: ORADUR®, POSIDUR™, SABER®, and
+TRANSDUR® are trademarks of DURECT Corporation. REMOXY, POSIDUR, ELADUR and TRANSDUR-Sufentanil are drug candidates under development and have not been approved for commercialization by the
+U.S. Food and Drug Administration or other health authorities.
+Contact for DURECT Corporation:
+Matthew J. Hogan, Chief Financial Officer, 408-777-4936

@@ -1,0 +1,179 @@
+S148
+Chelsea Therapeutics International, Ltd.
+2011-11-18
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d257971d8k.htm
+
+FORM 8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of the
+
+Securities Exchange Act of
+1934
+
+Date of Report (Date of earliest event reported): November 17, 2011
+
+CHELSEA THERAPEUTICS
+
+INTERNATIONAL, LTD.
+
+(Exact name of registrant as specified in its
+charter)
+
+Delaware
+
+000-51462
+
+20-3174202
+
+(State or other jurisdiction
+
+of incorporation)
+
+(Commission
+
+File Number)
+
+(IRS Employer
+
+ID Number)
+
+3530 Toringdon Way, Suite 200, Charlotte, North Carolina
+
+28277
+
+(Address of principal executive offices)
+
+(Zip Code)
+
+Registrants telephone number, including area code
+(704) 341-1516
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+¨
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+¨
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+¨
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+¨
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Item 8.01.
+
+Other Events.
+
+On
+November 17, 2011, Chelsea Therapeutics International, Ltd. issued a press release announcing that the U.S. Food and Drug Administration has accepted for filing, and granted Chelseas request for priority review of, Chelseas new drug
+application for NORTHERA (droxidopa) for the treatment of symptomatic neurogenic orthostatic hypotension in patients with primary autonomic failure, dopamine beta hydroxylase deficiency and non-diabetic autonomic neuropathy. A copy of this
+press release is attached hereto as Exhibit 99.1 and is incorporated herein by reference.
+
+Item 9.01.
+
+Financial Statements and Exhibits.
+
+(d)
+
+Exhibits
+
+Exhibit
+No.
+
+Description
+
+99.1
+
+Press release dated November 17, 2011.
+
+2
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+CHELSEA THERAPEUTICS INTERNATIONAL, LTD.
+
+Date: November 17, 2011
+
+/s/ J. Nick Riehle
+
+J. Nick Riehle, Chief Financial Officer
+
+3
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+d257971dex991.htm
+PRESS RELEASE
+Press Release
+Exhibit 99.1
+Chelsea Therapeutics Announces FDA Acceptance of NDA for Filing and Designation of Priority Review
+of NORTHERA™ for the Treatment of Symptomatic NOH
+FDA Advises Chelsea of Intent to Review Northera NDA at Advisory
+Committee Meeting in February 2012
+Charlotte, NC, November 17, 2011 – Chelsea Therapeutics International, Ltd. (Nasdaq:
+CHTP) announced that the U.S. Food and Drug Administration (FDA) has accepted for filing the New Drug Application (NDA) for NORTHERA™ (droxidopa), an orally active synthetic precursor of norepinephrine, for the treatment of symptomatic
+neurogenic orthostatic hypotension (NOH) in patients with primary autonomic failure (Parkinson’s disease, multiple system atrophy and pure autonomic failure), dopamine beta hydroxylase deficiency and non-diabetic autonomic neuropathy. The FDA
+also granted Chelsea’s request for Priority Review, and, under the Prescription Drug User Fee Act (PDUFA), the FDA’s goal is to review and act on the NDA by March 28, 2012. The FDA grants priority review to drugs offering major
+advances in treatment, or providing a treatment where no adequate therapy exists.
+In addition, the FDA has indicated its intent to discuss
+the Northera NDA at a February 2012 meeting of its Cardiovascular and Renal Drugs Advisory Committee. Advisory committees provide independent, expert advice to the agency and are often held as part of the review process for first-in-class drugs.
+“We are pleased with the FDA’s acceptance of our NDA for Northera and their decision to grant it priority review, as it brings us
+one step closer to offering the first treatment that specifically improves symptoms of NOH and reduces their impact on a patient’s ability to perform daily activities,” said Dr. Simon Pedder, president and CEO of Chelsea Therapeutics.
+“We are confident that our Phase III data clearly establish the safety and efficacy of Northera for the treatment of the signs and symptoms of neurogenic orthostatic hypotension, and look forward to continuing to work with FDA during their
+review of our Northera application and having the opportunity to present our data to an advisory committee.”
+NOH is a chronic neurogenic
+disorder resulting from deficient release of norepinephrine that predominantly affects patients with primary autonomic failure, a group of diseases which includes Parkinson’s disease (PD), multiple system atrophy (MSA) and pure autonomic
+failure (PAF). Symptoms of NOH include: dizziness, lightheadedness, blurred vision, fatigue, poor concentration, and fainting episodes when a person assumes a standing position, often severely limiting a person’s ability to perform routine
+daily activities that require standing or walking for both short and long periods of time.
+Northera was previously granted Orphan Drug
+Designation and received Fast Track designation from the FDA. Fast Track designation is designed to facilitate the review of products that address serious or potentially life-threatening conditions for which there is an unmet medical need.
+About NORTHERA™ (droxidopa)
+NORTHERA™ (droxidopa), the lead investigational agent in Chelsea Therapeutics’ pipeline, has been studied in two Phase III clinical trials for the treatment of symptomatic neurogenic orthostatic
+hypotension (NOH) in patients with primary autonomic failure — a group of diseases that includes Parkinson’s disease, multiple system atrophy (MSA) and pure autonomic failure (PAF). Droxidopa is a synthetic catecholamine that is directly
+converted to norepinephrine (NE) via decarboxylation, resulting in increased levels of NE in the nervous system, both centrally and peripherally. Droxidopa previously demonstrated clinical benefits in treating both intradialytic hypotension and
+adult attention deficit hyperactivity disorder in Phase II trials and is currently being evaluated in an ongoing Phase II trial for the treatment of fibromyalgia.
+About Chelsea Therapeutics
+Chelsea Therapeutics is a biopharmaceutical development company
+that acquires and develops innovative products for the treatment of a variety of human diseases. Chelsea’s most advanced drug candidate, NORTHERA™ (droxidopa), is an orally active synthetic precursor of norepinephrine initially being
+developed for the treatment of neurogenic orthostatic hypotension. In addition to Droxidopa, Chelsea is also developing a portfolio of metabolically inert oral antifolate molecules engineered to have potent anti-inflammatory and anti-tumor activity
+to treat a range of immunological disorders, including two clinical stage product candidates: CH-1504 and CH-4051. Preclinical and clinical data suggest superior safety and tolerability, as well as increased potency versus methotrexate (MTX).
+This press release contains forward-looking statements regarding future events. These statements are just predictions and are subject to
+risks and uncertainties that could cause the actual events or results to differ materially. These risks and uncertainties include risk of regulatory approvals; risks and costs of drug development, including the uncertainty of cost, timing and
+outcome of clinical trials; our need to raise operating capital; our reliance on our lead drug candidates droxidopa and CH-4051; our history of losses; reliance on collaborations and licenses; intellectual property risks; competition; market
+acceptance for our products, if any are approved for marketing; and reliance on key personnel including specifically Dr. Pedder.
+***
+Investors:
+Media:
+Kathryn McNeil
+Lauren Tortorete
+Chelsea Therapeutics
+Hill & Knowlton
+704-973-4231
+212-885-0348
+mcneil@chelseatherapeutics.com
+lauren.tortorete@hillandknowlton.com

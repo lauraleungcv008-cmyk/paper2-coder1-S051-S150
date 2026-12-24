@@ -1,0 +1,736 @@
+S104
+ENDOLOGIX INC /DE/
+2010-10-27
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d8k.htm
+
+FORM 8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of The
+
+Securities Exchange Act of
+1934
+
+Date of Report (Date of earliest event reported): October 27, 2010
+
+ENDOLOGIX, INC.
+
+(Exact name of registrant as specified in its charter)
+
+Delaware
+
+000-28440
+
+68-0328265
+
+(State or other jurisdiction
+
+of incorporation)
+
+(Commission
+
+File Number)
+
+(I.R.S. Employer
+
+Identification No.)
+
+11 Studebaker, Irvine, CA
+
+92618
+
+(Address of principal executive offices)
+
+(Zip Code)
+
+Registrants telephone number, including area code: (949) 595-7200
+
+N/A
+
+(Former name or former address, if changed since last report)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant
+under any of the following provisions:
+
+¨
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+x
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+¨
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+¨
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Item 1.01
+
+Entry into a Material Definitive Agreement.
+
+Agreement and Plan of Merger and Reorganization
+
+On October 27,
+2010, Endologix, Inc., a Delaware corporation (the Company), entered into an Agreement and Plan of Merger and Reorganization (the Merger Agreement) with Nepal Acquisition Corporation, a Delaware corporation and a wholly-owned
+subsidiary of the Company (Merger Sub), Nellix, Inc., a Delaware corporation (Nellix), certain of Nellixs stockholders named therein and Essex Woodlands Health Ventures, Inc., a Delaware corporation, as representative
+of the Nellix stockholders (the Stockholders Representative). Subject to the satisfaction or waiver of the conditions to closing set forth in the Merger Agreement, Merger Sub will merge with and into Nellix (the Merger)
+with Nellix surviving the Merger as a wholly-owned subsidiary of the Company. Upon the closing of the Merger, all of the issued and outstanding shares of Nellix capital stock, other than dissenting shares, will automatically be converted into the
+right to receive shares of the Companys common stock in accordance with the terms of the Merger Agreement and as described below.
+
+Merger Consideration
+
+If the Merger is consummated, the dollar value of the
+shares of the Companys common stock to be issued to the stockholders of Nellix at the closing of the Merger (the Closing Merger Shares) will be equal to $15,000,000 (less the dollar value of certain cash payments and other
+deductions). The price per share of the shares of the Companys common stock to be issued at the closing will be equal to $4.731, which represents the average per share closing price of the Companys common stock on the NASDAQ Global
+Market for the 30 consecutive trading days ending on the third trading day immediately preceding the date of the first public announcement of the Merger.
+
+Escrow Shares
+
+If the Merger is consummated, at the closing, an aggregate
+of 264,214 Closing Merger Shares will be delivered to Wells Fargo Bank N.A., as escrow agent, to secure the Companys rights, and the rights of certain of its affiliates and representatives, to indemnification as provided in the Merger
+Agreement (the Escrow Shares). The Escrow Shares will be held by the escrow agent for 15 months following the closing of the Merger.
+
+Contingent Merger Consideration
+
+In addition to the Closing Merger Shares,
+if the Merger is consummated, holders of Nellix capital stock are entitled to receive additional shares of the Companys common stock upon the achievement of the OUS Milestone (as described below) and the PMA Milestone (as described below) (the
+Contingent Merger Shares), provided that such milestones are achieved prior to the expiration of one of Nellixs significant patents (the Earn-Out Period).
+
+OUS Milestone
+
+In the event that the Companys sales of one of Nellixs products (the Nellix Product) outside of the United States exceed $10,000,000 within a certain time period following the
+Companys receipt of CE mark approval for the Nellix Product (the OUS Milestone), the Company
+
+will issue additional shares of its common stock to the Nellix stockholders. The dollar value of the shares of the Companys common stock to be issued upon achievement of the OUS Milestone
+ranges from a high of $24,000,000 if the OUS Milestone is achieved within eight months following receipt of CE mark approval, to a low of $10,000,000 if the OUS Milestone is achieved in any twelve-month period more than six years following receipt
+of CE mark approval. For example, if the Company achieves the OUS Milestone during any consecutive twelve-month period ending after the one year anniversary of CE mark approval, but on or prior to the three year anniversary of CE mark approval, the
+Company will issue a number of additional shares of its common stock with a dollar value equal to $20,000,000. The price per share of the shares of the Companys common stock to be issued upon achievement of the OUS Milestone will be equal to
+the average per share closing price of the Companys common stock on the NASDAQ Global Market for the 30 consecutive trading days ending on the fifth trading day immediately preceding the date on which the Company achieves the OUS Milestone,
+subject to a floor of $3.50 and a ceiling of $7.50. The maximum aggregate number of shares of the Companys common stock issuable to the Nellix stockholders if the OUS Milestone is achieved is 6,857,142.
+
+PMA Milestone
+
+In the event that the Nellix Product receives approval to be sold in the United States from the U.S. Food and Drug Administration (the PMA Milestone), the Company will issue additional shares
+of its common stock to the Nellix stockholders. The dollar value of the shares of the Companys common stock to be issued upon achievement of the PMA Milestone will be equal to $15,000,000 (less the dollar value of certain cash payments and
+other deductions). The price per share of the shares of the Companys common stock to be issued upon achievement of the PMA Milestone will be equal to the average per share closing price of the Companys common stock on the NASDAQ Global
+Market for the 30 consecutive trading days ending on the fifth trading day immediately preceding the date on which the Company receives approval from the U.S. Food and Drug Administration to sell the Nellix Product in the United States, subject to a
+stock price floor of $4.50 per share, but not subject to a stock price ceiling. The maximum aggregate number of shares of the Companys common stock issuable to the Nellix stockholders if the PMA Milestone is achieved is 3,333,333.
+
+Acceleration of Contingent Merger Consideration
+
+In the event that, after the consummation of the Merger but prior to the expiration of the Earn-Out Period, the Company undergoes a Change of Control (as such term is defined in the Merger Agreement), the
+Company is obligated to issue all then unissued Contingent Merger Shares due upon the achievement of the OUS Milestone and the PMA Milestone, whether or not the Company is then using or commercializing the Nellix Product, unless the Company has
+abandoned the technology used to develop the Nellix Product for clinical safety or efficacy reasons.
+
+Tax Grant
+
+In the event that Nellix receives a 48D tax grant (the Tax Grant) from the Internal Revenue Service prior to
+the closing of the Merger, Nellix will use such Tax Grant for operational cash requirements prior to the closing. Any unused amounts of the Tax Grant will be distributed as described below.
+
+In the event that the
+Company receives the Tax Grant after the closing of the Merger, the Company will pay to the Nellix stockholders, (i) an amount of cash which shall not exceed the Tax Grant (less the dollar value of certain cash payments) and (ii) a number
+of shares of the Companys common stock equal to the fraction (a) having a numerator equal to the amount of the Tax Grant (less the dollar value of certain cash payments and the amount of cash paid pursuant to (i) above, if any), and
+(b) having a denominator equal to the average per share closing price of the Companys common stock on the NASDAQ Global Market for the 30 consecutive trading days ending on the fifth trading day immediately preceding the date on which
+Nellix or the Company, as applicable, receives the Tax Grant. The Merger Agreement further provides that the foregoing combination shall maximize the amount of the cash to be paid pursuant to (i) above, taking into consideration any payments
+already made pursuant to the Merger Agreement, without disqualifying the Merger as a reorganization within the meaning of Section 368(a)(2)(E) of the Internal Revenue Code.
+
+Representations and Warranties
+
+The representations, warranties and covenants of the Company contained in the Merger Agreement have been made solely for the benefit of Nellix. In addition, such representations, warranties and covenants
+(a) have been made only for purposes of the Merger Agreement, (b) are subject to materiality qualifications contained in the Merger Agreement which may differ from what may be viewed as material by investors, (c) were made only as of
+the date of the Merger Agreement or such other date as is specified in the Merger Agreement and (d) have been included in the Merger Agreement for the purpose of allocating risk between the contracting parties rather than establishing matters
+as facts. Accordingly, the Merger Agreement is included with this filing only to provide investors with information regarding the terms of the Merger Agreement, and not to provide investors with any other factual information regarding the Company or
+its business. Investors should not rely on the representations, warranties and covenants or any descriptions thereof as characterizations of the actual state of facts or condition of the Company or any of its affiliates. Moreover, information
+concerning the subject matter of the representations and warranties may change after the date of the Merger Agreement, which subsequent information may or may not be fully reflected in the Companys public disclosures. The Merger Agreement
+should not be read alone, but should instead be read in conjunction with the other information regarding the Company that is or will be contained in, or incorporated by reference into, the Forms 10-K, Forms 10-Q and other documents that the Company
+files with the Securities and Exchange Commission.
+
+Conditions
+
+Consummation of the transactions contemplated by the Merger Agreement is subject to customary conditions, including without limitation,
+(i) approval of the issuance of shares of the Companys common stock in connection with the transactions by the stockholders of the Company and approval of the Merger by stockholders of Nellix and (ii) the absence of any law, order or
+injunction prohibiting the Merger. Moreover, each partys obligation to consummate the Merger is subject to certain other conditions, including without limitation, (i) the accuracy of the other partys representations and warranties
+in the Merger Agreement (subject to customary materiality qualifiers) and (ii) the other partys compliance with its covenants and agreements contained in the Merger Agreement (subject to customary materiality qualifiers). The obligations
+of the Company and the Merger Sub to consummate the Merger are further subject to the satisfaction (or waiver) of certain other conditions, including without limitation, (i) satisfaction (or waiver) of all conditions precedent to the closing of
+the Private Placement Transaction (described below) and (ii) the absence of any Company Material Adverse Effect (as defined in the Merger Agreement). Assuming timely satisfaction (or waiver) of the conditions
+
+included in the Merger Agreement, the Company anticipates that the Merger will close in the fourth calendar quarter of 2010.
+
+No Negotiation
+
+Commencing on the date of the Merger Agreement, Nellix agreed to customary no-shop restrictions on its ability to solicit alternative takeover proposals from third parties and to provide
+information to and engage in discussions with third parties regarding acquisition proposals. The no-shop provision is subject to a customary fiduciary-out provision which provides that, prior to the time Nellix obtains stockholder
+approval, Nellixs board of directors may enter into a definitive agreement with respect to an acquisition proposal, if and only if, prior to taking such action, Nellixs board of directors has determined in good faith, after consultation
+with independent financial advisors and outside legal counsel, (i) that such action is required in order for Nellixs board of directors to comply with its fiduciary obligations to the Nellix stockholders under applicable law and
+(ii) such acquisition proposal constitutes or is reasonably expected to lead to a Superior Proposal (as defined below); provided, however, that (a) Nellix has given the Company at least ten business days prior written notice of its
+intention to take such action and has provided a copy of the relevant proposed transaction agreements with the party making such proposal, (b) Nellix has negotiated in good faith with the Company during such notice period (to the extent the
+Company wishes to negotiate) to enable the Company to revise the terms of the Merger Agreement in a manner that would cause such acquisition proposal to no longer constitute a Superior Proposal, and (c) following the end of such notice period,
+Nellixs board of directors will have considered in good faith any changes to the Merger Agreement proposed in writing by the Company and will have determined that the Superior Proposal would continue to constitute a Superior Proposal if such
+revisions were to be given effect.
+
+A Superior Proposal is defined in the Merger Agreement as an unsolicted, bona
+fide written offer made by a third party to consummate an acquisition proposal that Nellixs board of directors has determined in its good faith judgment is reasonably likely to be consummated in accordance with its terms, taking into account
+all legal, regulatory and financial aspects of the proposal and the person or group making the proposal, and if consummated, would result in a transaction in which (i) the aggregate amount of the gross proceeds payable to Nellix equals or
+exceeds $125,000,000, (ii) the amount of gross proceeds payable to Nellix at the initial closing of such transaction equals or exceeds $50,000,000, and (iii) any contingent payments to be made to Nellix are subject to terms and conditions
+no less favorable to Nellix than the terms and conditions included in the Merger Agreement with respect to the Contingent Merger Shares.
+
+Registration Requirements
+
+The Merger Agreement requires the Company to
+register the resale of the Closing Merger Shares, the Contingent Merger Shares and the shares to be issued pursuant to the Private Placement Transaction on a registration statement on Form S-3 (or equivalent form).
+
+Operational Cash Requirements
+
+The Merger Agreement provides that if the Merger is not consummated by December 15, 2010, the Company will (i) provide a cash advance of $1,500,000 to Nellix to fund Nellixs operational
+cash requirements and (ii) reimburse Nellixs legal and accounting expenses incurred during such period, up to a cap of $1,000,000.
+
+Termination
+
+The Merger Agreement includes certain termination rights for the Company and Nellix. Upon termination of the Merger
+Agreement in order to enter into a definitive agreement with respect to a Superior Proposal, Nellix will be required to pay the Company a termination fee of $15,000,000 and to reimburse the Company for its reasonable and documented expenses incurred
+in connection with the Merger, up to a cap of $750,000. The Merger Agreement also provides that the Company will be required to pay Nellix a reverse termination fee equal to $15,000,000 and to reimburse Nellix for its reasonable and documented
+expenses incurred in connection with the Merger, up to a cap of $750,000, if the Company either (i) terminates the Merger Agreement, prior to the receipt of approval from its stockholders, in order to enter into a Change of Control (as such
+term is defined in the Merger Agreement) or (ii) terminates the Merger Agreement and within 90 days following the date of such termination, the Company either publicly announces its intent to enter into, or enters into, a definitive agreement
+with respect to a Change of Control. In addition, the Merger Agreement also provides that the Company will be required to invest up to $7,000,000 in Nellix in exchange for equity securities of Nellix in the event that the Company terminates the
+Merger Agreement if the Merger has not been consummated on or prior to January 31, 2011 (the Expiration Date), and the Company has not received approval of the transaction from its stockholders by the Expiration Date.
+
+The Merger Agreement allows the parties to extend the Expiration Date for two periods of 30 days each if the Company provides a cash
+advance of $1,000,000 to Nellix to fund Nellixs operational cash requirements such that Nellix may conduct its business in the ordinary course of business substantially consistent with past practice.
+
+The Merger Agreement and the Merger were unanimously approved by the Board of Directors of the Company.
+
+The foregoing description of the Merger Agreement and the transactions contemplated thereby does not purport to be complete and is
+subject to, and qualified in its entirety by, the full text of the Merger Agreement attached hereto as Exhibit 2.1, which is incorporated herein by reference.
+
+Securities Purchase Agreement
+
+Concurrent with entering into the
+Merger Agreement, the Company entered into a Securities Purchase Agreement (the Securities Purchase Agreement), dated October 27, 2010, with Essex Woodlands Health Ventures Fund VII, L.P. (Essex Woodlands), pursuant to
+which Essex Woodlands has agreed to purchase from the Company in a private placement transaction an aggregate of 3,170,577 shares of the Companys common stock at a purchase price of $4.731 per share (the Private Placement
+Transaction).
+
+Following, and contingent upon, the closing of the Private Placement Transaction, two persons designated
+by Essex Woodlands will be appointed to the Companys board of directors.
+
+Consummation of the Private Placement
+Transaction is subject to approval by the stockholders of the Company of the issuance of shares of the Companys common stock in connection therewith and the satisfaction or waiver of certain closing conditions and covenants set forth in the
+Securities Purchase Agreement. Assuming the Companys stockholders approve the issuance of shares of the Companys common stock in connection with such transaction, the Company anticipates that the Private Placement Transaction will close
+in the fourth calendar quarter of 2010 and on the date of the closing of the Merger.
+
+The foregoing description of the
+Securities Purchase Agreement and the transactions contemplated thereby does not purport to be complete and is subject to, and qualified in its entirety
+
+by, the full text of the Securities Purchase Agreement attached hereto as Exhibit 10.1, which is incorporated herein by reference.
+
+On October 27, 2010, the Company issued a press release to report the entry into the Merger Agreement and the Securities Purchase
+Agreement. The press release is furnished as Exhibit 99.1 and is incorporated herein by reference.
+
+Item 2.02
+
+Results of Operations and Financial Condition.
+
+On October 27, 2010, the Company issued a press release to report its financial results for the three and nine months ended September 30, 2010. The press release is furnished as Exhibit 99.2 and
+is incorporated herein by reference.
+
+Item 3.02
+
+Unregistered Sales of Equity Securities.
+
+The shares of the Companys common stock to be issued in the Merger and the Private Placement Transasction described in Item 1.01 above will be issued in reliance upon exemptions from
+registration pursuant to Section 4(2) under the Securities Act of 1933, as amended. The transaction agreements and certificates to be delivered to the Company in connection therewith contain representations to support the Companys
+reasonable belief that, among other things, Essex Woodlands and the other recipients of shares of the Companys common stock had access to information concerning the Companys operations and financial condition and that Essex Woodlands and
+the other recipients of shares of the Companys common stock are acquiring the shares of the Companys common stock for their own account and not with a view to the distribution thereof.
+
+Item 9.01
+
+Financial Statements and Exhibits.
+
+(d) Exhibits.
+
+Exhibit
+
+Number
+
+Description
+
+2.1
+
+Agreement and Plan of Merger and Reorganization, dated October 27, 2010, by and among Endologix, Inc., Nellix Acquisition Corporation, Nellix, Inc., certain of Nellix Inc.s
+stockholders listed therein and Essex Woodlands Health Ventures, Inc., as representative of Nellixs stockholders.
+
+10.1
+
+Securities Purchase Agreement, dated October 27, 2010, by and between Endologix, Inc. and Essex Woodlands Health Ventures Fund VII, L.P.
+
+99.1
+
+Press Release, dated October 27, 2010.
+
+99.2
+
+Press Release, dated October 27, 2010.
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be
+signed on its behalf by the undersigned hereunto duly authorized.
+
+ENDOLOGIX, INC.
+
+Date: October 27, 2010
+
+/s/ R
+OBERT
+J.
+K
+RIST
+
+Robert J. Krist
+
+Chief Financial Officer
+
+EXHIBIT INDEX
+
+Exhibit
+
+Number
+
+Description
+
+2.1
+
+Agreement and Plan of Merger and Reorganization, dated October 27, 2010, by and among Endologix, Inc., Nellix Acquisition Corporation, Nellix, Inc., certain of Nellix Inc.s
+stockholders listed therein and Essex Woodlands Health Ventures, Inc., as representative of Nellixs stockholders.
+
+10.1
+
+Securities Purchase Agreement, dated October 27, 2010, by and between Endologix, Inc. and Essex Woodlands Health Ventures Fund VII, L.P.
+
+99.1
+
+Press Release, dated October 27, 2010.
+
+99.2
+
+Press Release, dated October 27, 2010.
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+4
+dex991.htm
+PRESS RELEASE
+Press Release
+Exhibit 99.1
+COMPANY CONTACT:
+INVESTOR CONTACTS:
+Endologix, Inc.
+The Ruth Group
+John McDermott, CEO
+Nick Laudico (646) 536-7030
+(949) 595-7200
+Zack Kubow (646) 536-7020
+www.endologix.com
+Endologix to Acquire Nellix
+Next-Generation Abdominal Aortic Aneurysm Technology Expected to Expand Global Market
+Company to Build European Direct Sales Force in Anticipation of 2012 Commercial Launch
+Essex Woodlands Health Ventures to Invest $15 Million
+IRVINE, Calif. (October 27, 2010) – Endologix, Inc. (NASDAQ: ELGX), developer of minimally invasive treatments for aortic disorders, announced today that it has signed a definitive agreement
+to acquire Nellix, Inc, a privately-held medical device company that has developed a revolutionary endograft for the treatment of Abdominal Aortic Aneurysms (AAAs).
+Under the terms of the agreement, Endologix will acquire Nellix for $15 million in stock at closing, plus additional milestone-based, stock payments of up to $39 million. The agreement also includes a
+commitment for a $15 million equity investment in Endologix from Essex Woodlands Health Ventures, the majority shareholder of Nellix. Endologix anticipates that the closing of the transactions will occur in the fourth quarter of 2010, subject to
+approval of the stockholders of Endologix and certain other customary closing conditions. The shares of Endologix’s common stock to be issued to stockholders of Nellix and to Essex Woodlands will not be registered under the Securities Act of
+1933, as amended, and may not be offered or sold in the United States absent registration or an applicable exemption from registration requirements.
+Nellix has developed a highly differentiated technology platform that completely seals and fills an aortic aneurysm sac, preventing device migration and potentially improving clinical outcomes. This
+allows the product to treat a wide range of AAA anatomies, including those that
+are outside of the indications for existing Endovascular Aortic Repair (EVAR) devices. These include patients with aortic neck lengths of 5 millimeters or less, widths as wide as 34 millimeters,
+and patients with iliac aneurysm diameters greater than 23 millimeters. Initial clinical results from patients with up to two years follow-up have shown 100% implant success; 100% freedom from AAA-related mortality; no aneurysm ruptures; no surgical
+conversions; and no stent graft migrations.
+John McDermott, Endologix President and Chief Executive Officer, said, “We believe Nellix is
+the most revolutionary EVAR technology in the world and will help position Endologix as the innovation leader in aortic aneurysm treatment. Nellix has developed a new technology that will allow more physicians to treat more patients than with any of
+the existing devices, potentially expanding the global market for EVAR. The device also has exceptional clinical results and feedback from physicians is very positive, particularly as it relates to ease of use, effectiveness and versatility to treat
+both simple and complex aortic anatomies.”
+Mr. McDermott continued, “In the near-term, we will dedicate resources to build a
+direct sales force in Europe, which will provide a channel to launch the Nellix system in Europe in 2012 and provide a significant growth opportunity for Endologix’s existing and future products.”
+The $15 million in new capital from Essex Woodlands will be used to support the transition and development of Nellix’s technology in anticipation of
+a full commercial European launch in 2012. The capital will also be used to build a direct sales force in Europe and initiate the U.S. IDE clinical trial.
+Bob Mitchell, President and Chief Executive Officer of Nellix said, “Endologix is the ideal partner to maximize Nellix’s potential and drive adoption of this revolutionary device. The Nellix
+technology has been developed in collaboration with thought-leading physicians around the world and is the only AAA device that completely seals the aneurysm sac. Early clinical data suggest that the Nellix implant has the potential to dramatically
+reduce endoleaks, secondary interventions and long-term patient follow-up costs. I look forward to joining Endologix and working closely with the management team as we build out the sales force in both the United States and Europe, and continue
+developing the new product pipeline.”
+Guido Neels, Managing Director, Essex
+Woodlands Health Ventures, said “In our opinion, the combination of Endologix and Nellix creates a company that is poised for great success. The advanced Nellix technology and the proven track record of Endologix make the company a strong
+contender for global leadership in the AAA field. Accordingly, we have committed $15 million in additional capital to invest in Endologix. The combined company has a strong management team and this funding puts them in an excellent position to
+achieve their clinical and commercial objectives and execute on their growth strategy.”
+Financial Impact
+Endologix will provide updated financial guidance for 2010 and will introduce financial guidance for 2011 in conjunction with the release of
+Endologix’s third quarter results, which is scheduled for today.
+Conference Call, Presentation Slides and Additional Information
+Endologix management will discuss the acquisition during Endologix’s third quarter 2010 results conference call, which is scheduled
+for today beginning at 5:30 p.m. Eastern time (2:30 p.m. Pacific time). Accompanying presentation slides will be posted on the investor relations section of Endologix’s Web site at http://investor.endologix.com/ before the conference call
+begins. Additional information about Nellix’s technology can be found on the investor relations section of Endologix’s Web site by clicking on the section titled “Nellix Technology.”
+To participate in today’s conference call via telephone please call (877) 407-0789 from the U.S. or (201) 689-8562 from outside the U.S. A
+telephone replay will be available for seven days following the completion of the call by dialing (877) 870-5176 from the U.S. or (858) 384-5517 from outside the U.S., and entering pin number 358458. The conference call will be broadcast
+live over the Internet at www.endologix.com and will be available for 30 days.
+About Endologix, Inc.
+Endologix develops and manufactures minimally invasive treatments for aortic disorders. Endologix’s flagship product is the
+Powerlink® System, which is an endovascular stent graft for the treatment of abdominal aortic aneurysms (AAA).
+AAA is a weakening of the wall of the aorta, the largest artery in the body, resulting in a balloon-like enlargement. Once AAA
+develops, it continues to enlarge and, if left untreated, becomes increasingly susceptible to rupture. The overall patient mortality rate for ruptured AAA is approximately 75%, making it a
+leading cause of death in the U.S. Additional information can be found on Endologix’s Web site at www.endologix.com.
+About Essex
+Woodlands Health Ventures
+With $2.5 billion under management, Essex Woodlands is one of the largest and oldest venture capital firms
+pursuing investments in pharmaceuticals, biotechnology, medical devices, health care services, and health information technology. Since its founding in 1985, Essex Woodlands has maintained its singular commitment to the healthcare industry and has
+been involved in the founding, investing, and/or management of over 100 healthcare companies ranging across all sectors, stages and geography. The team is comprised of 25 senior investment professionals with offices in Palo Alto, Houston, New York
+and London. For more information, please see www.ewhv.com.
+Additional Information About the Proposed Transaction and Where to Find It
+This press release may be deemed soliciting material relating to the proposed transaction between Endologix and Nellix. In connection with
+the proposed transaction, Endologix will file a proxy statement and other materials with the Securities and Exchange Commission. INVESTORS AND SECURITY HOLDERS ARE ADVISED TO READ THE PROXY STATEMENT AND THESE OTHER MATERIALS WHEN THEY BECOME
+AVAILABLE BECAUSE THEY WILL CONTAIN IMPORTANT INFORMATION ABOUT ENDOLOGIX AND THE PROPOSED TRANSACTION. Investors and security holders may obtain a free copy of the proxy statement (when available) and other documents filed by Endologix with the
+Securities and Exchange Commission at the Securities and Exchange Commission’s Web site at www.sec.gov.
+The proxy statement and other
+relevant documents are also available for free on Endologix’s website at www.endologix.com under “Investor Relations/Financial Information/SEC Filings” or by directing such request to Investor Relations, Endologix, Inc.,
+(949) 595-7283.
+Endologix and its directors and executive officers may be deemed to be participants in the solicitation of proxies from
+the stockholders of Endologix in connection with the proposed
+transaction. Information concerning the interests of Endologix’s participants in the solicitation is set forth in Endologix’s proxy statements and Annual Reports on Form 10-K,
+previously filed with the Securities and Exchange Commission, and in the proxy statement relating to the proposed transaction when it becomes available.
+Forward Looking Statements
+This press release contains forward-looking statements
+within the meaning of the Private Securities Litigation Reform Act of 1995, regarding, among other things, statements relating to the potential benefits of Endologix’s proposed acquisition of Nellix, including expected operating synergies, the
+strength of Nellix’s technology and the potential for long-term growth and expanded market share. Endologix intends such forward-looking statements to be covered by the safe harbor provisions for forward-looking statements contained in
+Section 21E of the Exchange Act and the Private Securities Litigation Reform Act of 1995. These statements are based on the current estimates and assumptions of Endologix’s management as of the date of this press release and are subject to
+risks, uncertainties, changes in circumstances and other factors that may cause actual results to differ materially from the forward-looking statements made in this press release. Important factors that could cause actual results to differ
+materially from forward-looking statements include, but are not limited to, risks relating to the ability to consummate the proposed acquisition, the ability to successfully integrate Nellix’s technology with its current and future product
+offerings, the scope of potential use of Nellix’s technology, the ability to obtain and maintain required U.S. Food and Drug Administration and other regulatory approvals of Nellix’s technology, the scope and validity of intellectual
+property rights applicable to Nellix’s technology, the ability to build a direct sales and marketing organization in Europe, competition from other companies, the ability to successfully market and sell its products, plans for developing new
+products and entering new markets and additional factors that may affect future results which are detailed in Endologix’s Annual Report on Form 10-K filed with the Securities and Exchange Commission on March 3, 2010, and in
+Endologix’s other periodic reports filed with the Securities and Exchange Commission. Endologix undertakes no obligation to revise or update information herein to reflect events or circumstances in the future, even if new information becomes
+available.
+
+=== EXHIBIT 99 (2) ===
+EX-99.2
+5
+dex992.htm
+PRESS RELEASE
+Press Release
+Exhibit 99.2
+COMPANY CONTACT:
+INVESTOR CONTACTS:
+Endologix, Inc.
+The Ruth Group
+John McDermott, CEO
+Nick Laudico (646) 536-7030
+(949) 595-7200
+Zack Kubow (646) 536-7020
+www.endologix.com
+Endologix Reports 30% Third Quarter 2010 Revenue Growth
+Increases 2010 Revenue Guidance; Provides 2011 Financial Guidance
+IRVINE, Calif. (October 27, 2010) – Endologix, Inc. (NASDAQ: ELGX), developer of minimally invasive treatments for aortic disorders, today announced financial results for the three and nine
+months ended September 30, 2010.
+John McDermott, Endologix President and Chief Executive Officer, said, “Our strong results were
+driven by the effectiveness of our sales team and the successful roll out of the new Powerlink sizes and PowerFit aortic extensions during the third quarter. We received very positive physician feedback on the new products during their limited
+release and accelerated the full market release into September. The addition of these new products allows our U.S. sales team to gain additional procedures and provides physicians the opportunity to offer the unique benefits of anatomical fixation
+to more patients.”
+Mr. McDermott added, “We also continue to progress on all fronts with our new product initiatives.
+Enrollment in our PEVAR (Percutaneous Endovascular Aneurysm Repair) clinical trial is on track to be completed in 2011, positioning us to be the only company with a percutaneous indication in 2012. We also recently announced a development and
+exclusive license agreement with Evasc Medical Systems Corp. that secures core technology being used in our Ventana fenestrated stent graft. Today, we announced that we have signed a definitive agreement to acquire Nellix, Inc., a privately-held
+medical device company which provides an innovative, next-generation product platform that could further separate Endologix from the competition and position the company to become a market leader in minimally invasive devices to treat aortic
+disorders.”
+Financial Results
+Total revenue in the third quarter of 2010 was $17.9 million, a 30% increase from $13.8 million in the third quarter of 2009 and a 14% sequential
+increase. Domestic revenue was a record $15.2 million, a 35% increase from $11.3 million in the third quarter of 2009 and a 19% sequential increase. International revenue was $2.6 million, a 6% increase (10% on a constant currency basis) from $2.5
+million in the third quarter of 2009, which included initial stocking orders for the IntuiTrak product launches in Europe and China. International sales declined by 9% sequentially due to seasonality in Europe and timing differences in orders from
+Japan. For the nine months ended September 30, 2010, total revenue increased 24% to $48.0 million, compared with $38.8 million for the nine months ended September 30, 2009.
+Gross profit was $14.1 million in the third quarter of 2010, representing a gross margin of 79%. This compares with gross profit of $10.1 million and a gross margin of 73% in the third quarter of 2009.
+Gross profit was $37.2 million for the nine months ended September 30, 2010, representing a gross margin of 78%. This compares with gross profit of $29.0 million and a gross margin of 75% for the nine months ended September 30, 2009.
+Higher gross margin for the three and nine months ended September 30, 2010 was driven by more favorable product mix due to new products and a reduction in manufacturing costs per unit.
+Total operating expenses were $14.6 million in the third quarter of 2010, compared with $10.2 million in the third quarter of 2009. Marketing and sales expenses increased to $8.6 million in the third
+quarter of 2010 from $6.6 million in the same period last year. Research, development and clinical expenses increased to $3.3 million in the third quarter of 2010 from $1.7 million in the same period last year. This included $500,000 related to the
+development and license agreement with Evasc Medical Systems. General and administrative expenses were $2.7 million, compared with $2.0 million in the third quarter of 2009. General and administrative expenses in third quarter of 2010 included
+$575,000 in legal expense related to the patent disputes with Cook Medical and Bard Peripheral Vascular, Inc. and $290,000 in expenses related to the Nellix acquisition. In total, the above amounts for litigation and business development expenses
+during the third quarter equaled $1.4 million, or $0.03 per share.
+Total operating expenses for the nine months ended September 30, 2010
+were $38.1 million, compared with $30.6 million for the nine months ended September 30, 2009. Marketing and
+sales expenses increased to $23.1 million in the first nine months of 2010, up from $19.8 million in the same period last year. Research, development and clinical expenses increased to $8.0
+million in the first nine months of 2010, up from $4.5 million in the same period last year. General and administrative expenses were $7.0 million, compared with $6.3 million for the nine months ended September 30, 2009.
+Endologix reported a net loss for the third quarter of 2010 of $466,000 or $(0.01) per share, compared with a net loss of $156,000 or $(0.00) per share,
+for the third quarter of 2009. For the nine months ended September 30, 2010, the Company reported a net loss of $1.1 million, or $(0.02) per share, compared with a net loss of $1.8 million, or $(0.04) per share, for the nine months ended
+September 30, 2009. Total cash and cash equivalents were $22.9 million as of September 30, 2010, compared with total cash and cash equivalents of $24.1 million as of December 31, 2009.
+“Excluding legal expenses related to the Cook and Bard patent cases and the business development investments noted above, our core business was
+profitable during the third quarter. This was driven by strong revenue growth and improving gross margins,” stated Endologix Chief Financial Officer Bob Krist. “During the quarter we added 3 new sales representatives, bringing the total
+number of reps at quarter end to 61, and we continue to expect to meet our targeted 30% increase in the sales force during 2010.”
+Mr. Krist added, “Accounts receivable days outstanding were 59 days at the end of the third quarter, down from 61 days at the end of the second
+quarter. The DSO improvement from the second quarter contributed to the generation of $444,000 in free cash flow during the third quarter, positioning the Company to achieve our goal of fully funding our 2010 planned investments in the sales force
+expansion and new product pipeline with internally generated cash flow.”
+Based on the results for the first nine months of 2010, the
+Company is increasing its full year 2010 revenue guidance and reiterating its full year 2010 earnings per share guidance. The Company now anticipates 2010 revenue to be in the range of $66 million to $67 million, up from the previous guidance range
+of $62 million to $66 million, representing annual growth of 26% to 28%. For the full year 2010, the Company expects to generate positive earnings per share excluding the impact of litigation, acquisitions or other business development transactions.
+For the full year 2011, the Company
+anticipates total revenue to be in the range of $78 million to $82 million, representing growth of 16 % to 24%. In 2011, the Company expects to generate a net loss of $0.25 to $0.30 per share due to planned investments in building a direct
+sales force in Europe and developing the acquired Nellix technology in anticipation of a commercial launch in Europe and the initiation of a U.S. IDE clinical trial in 2012. The Company’s 2011 loss per share guidance also includes ongoing
+investments in the U.S. sales force, research and development and clinical initiatives, and excludes the potential impact of adverse litigation outcomes, acquisitions or other business development transactions.
+Conference Call Information
+Endologix
+management will host a conference call to discuss these topics today beginning at 5:30 p.m. Eastern time (2:30 p.m. Pacific time). To participate via telephone please call (877) 407-0789 from the U.S. or (201) 689-8562 from outside the
+U.S. A telephone replay will be available for seven days following the completion of the call by dialing (877) 870-5176 from the U.S. or (858) 384-5517 from outside the U.S., and entering pin number 358458. The conference call will be
+broadcast live over the Internet at www.endologix.com and will be available for 30 days.
+About Endologix
+Endologix, Inc. develops and manufactures minimally invasive treatments for aortic disorders. The Company’s flagship product is
+the Powerlink® System, which is an endovascular stent graft for the treatment of abdominal aortic aneurysms
+(AAA). AAA is a weakening of the wall of the aorta, the largest artery in the body, resulting in a balloon-like enlargement. Once AAA develops, it continues to enlarge and, if left untreated, becomes increasingly susceptible to rupture. The overall
+patient mortality rate for ruptured AAA is approximately 75%, making it a leading cause of death in the U.S. Additional information can be found on Endologix’s Web site at www.endologix.com.
+Additional Information About the Proposed Transaction and Where to Find It
+This press release may be deemed soliciting material relating to the proposed transaction between Endologix, Inc. and Nellix, Inc. In connection with the proposed transaction, Endologix, Inc. will
+file a proxy statement and other relevant documents with the Securities and Exchange Commission. INVESTORS AND SECURITY HOLDERS ARE ADVISED TO READ THE PROXY STATEMENT AND THESE OTHER DOCUMENTS WHEN THEY BECOME
+AVAILABLE BECAUSE THEY WILL CONTAIN IMPORTANT INFORMATION ABOUT ENDOLOGIX, INC. AND THE PROPOSED TRANSACTION. Investors and security holders may obtain a free copy of the proxy statement
+(when available) and other relevant documents filed by Endologix, Inc. with the Securities and Exchange Commission at the Securities and Exchange Commission’s Web site at www.sec.gov.
+The proxy statement and other relevant documents are also available for free on Endologix, Inc.’s website at www.endologix.com under “Investor Relations/Financial Information/SEC Filings”
+or by directing such request to Investor Relations, Endologix, Inc., (949) 595-7283.
+Endologix, Inc. and its directors and executive
+officers may be deemed to be participants in the solicitation of proxies from the stockholders of Endologix, Inc. in connection with the proposed transaction. Information concerning the interests of Endologix, Inc.’s participants in the
+solicitation is set forth in Endologix, Inc.’s proxy statements and Annual Reports on Form 10-K, previously filed with the Securities and Exchange Commission, and in the proxy statement relating to the proposed transaction when it becomes
+available.
+Forward Looking Statements
+Except for historical information contained herein, this news release contains forward-looking statements, including with respect to 2010 and 2011 financial guidance, the launch of new products,
+expansion of the number of sales territories in 2010, planned investments in research and development activities, the outcome of clinical trial initiatives and the proposed acquisition of Nellix, the accuracy of which are necessarily subject to
+risks and uncertainties, all of which are difficult or impossible to predict accurately and many of which are beyond the control of Endologix. Many factors may cause actual results to differ materially from anticipated results, including the success
+of sales efforts for the Powerlink System and related new products, product research and development efforts, the ability to consummate the proposed acquisition of Nellix, the ability to successfully integrate Nellix’s technology, and other
+economic, business, competitive, legal matters and regulatory factors. The Company undertakes no obligation to update its forward looking statements. Please refer to the Company’s Annual Report on Form 10-K for the year ended December 31,
+2009, and the Company’s other filings with the Securities and Exchange Commission, for more detailed information regarding these risks and other factors that may cause actual results to differ materially from those expressed or implied.
+ENDOLOGIX, INC.
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+Unaudited
+(In thousands, except per share amounts)
+Three Months Ended
+September 30,
+Nine Months Ended
+September 30,
+2010
+2009
+2010
+2009
+Revenue:
+Domestic revenue
+$
+15,246
+$
+11,296
+$
+40,023
+$
+32,882
+International revenue
+2,628
+2,481
+7,985
+5,897
+Total revenue
+17,874
+13,777
+48,008
+38,779
+Cost of revenue
+3,822
+3,659
+10,795
+9,820
+Gross profit
+14,052
+10,118
+37,213
+28,959
+Operating expenses:
+Research, development and clinical
+3,338
+1,658
+8,039
+4,511
+Marketing and sales
+8,567
+6,591
+23,134
+19,783
+General and administrative
+2,673
+1,991
+6,957
+6,290
+Total operating expenses
+14,578
+10,240
+38,130
+30,584
+Loss from operations
+(526
+)
+(122
+)
+(917
+)
+(1,625
+)
+Other income (loss):
+Interest income (expense)
+7
+(48
+)
+11
+(153
+)
+Other income (expense)
+53
+14
+(165
+)
+20
+Total other income (expense)
+60
+(34
+)
+(154
+)
+(133
+)
+Net loss
+($466
+)
+($156
+)
+($1,071
+)
+($1,758
+)
+Basic and diluted net loss per share
+($0.01
+)
+($0.00
+)
+($0.02
+)
+($0.04
+)
+Shares used in computing basic and diluted net loss per share
+48,842
+46,220
+48,390
+44,316
+ENDOLOGIX, INC.
+CONDENSED CONSOLIDATED BALANCE SHEETS
+Unaudited
+(In thousands)
+September 30,
+2010
+December 31,
+2009
+ASSETS
+Current assets:
+Cash and cash equivalents
+$
+22,871
+$
+24,065
+Accounts receivable, net
+12,675
+8,342
+Other receivables
+127
+3
+Inventories
+7,286
+5,540
+Other current assets
+429
+389
+Total current assets
+43,388
+38,339
+Property and equipment, net
+2,100
+2,089
+Goodwill
+4,631
+4,631
+Intangibles, net
+5,050
+6,104
+Other assets
+178
+129
+Total Assets
+$
+55,347
+$
+51,292
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current liabilities:
+Accounts payable and accrued expenses
+$
+9,404
+$
+7,199
+Current portion of long term debt
+82
+79
+Current liabilities
+9,486
+7,278
+Long term liabilities:
+Long term debt
+21
+83
+Other long term liabilities
+1,034
+1,051
+Long term liabilities
+1,055
+1,134
+Total liabilities
+10,541
+8,412
+Stockholders’ equity:
+Common stock, $.001 par value; 75,000 shares authorized, and 49,492 and 49,152 shares issued, and 48,997 and 48,657
+outstanding
+50
+49
+Additional paid-in capital
+192,652
+189,656
+Accumulated deficit
+(147,235
+)
+(146,164
+)
+Treasury stock at cost, 495 shares
+(661
+)
+(661
+)
+Total stockholders’ equity
+44,806
+42,880
+Total Liabilities and Stockholders’ Equity
+$
+55,347
+$
+51,292
+# # #

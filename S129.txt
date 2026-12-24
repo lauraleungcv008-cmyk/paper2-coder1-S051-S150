@@ -1,0 +1,368 @@
+S129
+AVIENT CORP
+2020-07-01
+
+=== MAIN DOCUMENT ===
+false
+
+0001122976
+
+--12-31
+
+0001122976
+
+2020-06-30
+
+2020-06-30
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+WASHINGTON, D.C. 20549
+
+FORM
+8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d)
+
+of the Securities Exchange Act of 1934
+
+Date of report (Date of earliest event reported):
+June 30, 2020
+
+Avient Corporation
+
+(Exact Name of Registrant as Specified in Its Charter)
+
+Ohio
+
+1-16091
+
+34-1730488
+
+(State or Other Jurisdiction
+
+of Incorporation)
+
+(Commission
+
+File Number)
+
+(IRS Employer
+
+Identification No.)
+
+33587 Walker Road
+
+Avon Lake
+,
+Ohio
+
+44012
+
+(Address of Principal Executive Offices) (Zip Code)
+
+Registrant’s telephone number, including area code: (
+440
+)
+930-1000
+
+PolyOne Corporation
+
+(Former name or former address, if changed since last report)
+
+Check the appropriate box below if the Form
+8-K
+filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+☐
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+
+Soliciting material pursuant to Rule
+14a-12
+under the Exchange Act (17 CFR
+240.14a-12)
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+14d-2(b)
+under the Exchange Act (17 CFR
+240.14d-2(b))
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+13e-4(c)
+under the Exchange Act (17 CFR
+240.13e-4(c))
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class
+
+Trading
+
+Symbol(s)
+
+Name of each exchange
+
+on which registered
+
+Common Shares, par value $.01 per share
+
+POL
+
+New York Stock Exchange
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule
+12b-2
+of the Securities Exchange Act of 1934 (§
+240.12b-2
+of this chapter).
+
+Emerging growth company
+☐
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.
+☐
+
+Item 2.01
+
+Completion of Acquisition or Disposition of Assets.
+
+As previously disclosed, on December 19, 2019, PolyOne Corporation, an Ohio corporation (the “Company”), entered into a definitive share purchase agreement (the “SPA”) with Clariant AG, a corporation organized and existing under the laws of Switzerland (“Clariant”). Separately, a wholly-owned subsidiary of the Company entered into a definitive business transfer agreement (the “BTA”) with Clariant Chemicals (India) Limited, a public limited company incorporated in India and an indirect majority-owned subsidiary of Clariant. The SPA and the BTA provide for, among other things, the acquisition by the Company of the color and additive masterbatch business of Clariant for a net purchase price of USD $1.44 billion in cash, subject to customary working capital and net debt adjustments (the “Masterbatch Transaction”).
+
+On July 1, 2020 (the “Closing Date”), upon the terms and subject to the conditions set forth in the SPA and the BTA, the Masterbatch Transaction was completed.
+
+The foregoing description of the SPA and the transactions contemplated thereby is not complete and is subject to and qualified in its entirety by reference to the SPA, which is attached as Exhibit 2.1 to this Current Report on Form
+8-K,
+the terms of which are incorporated by reference herein.
+
+Item 5.03
+
+Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year.
+
+Effective on June 30, 2020, the Company amended its existing Articles of Incorporation (the “Amended Articles”) to revise Article FIRST to change its corporate name to “Avient Corporation.” The amendment was approved by the Company’s Board of Directors (the “Board”) and was effected by the filing of a Certificate of Amendment to the Amended Articles with the Ohio Secretary of State.
+
+Also effective on June 30, 2020, the Company amended its existing Code of Regulations to reflect the new corporate name (the “Amended and Restated Regulations”). The Amended and Restated Regulations were approved by the Company’s Board.
+
+The foregoing descriptions are qualified in their entirety by reference to the Certificate of Amendment to the Amended Articles and the Amended and Restated Regulations, copies of which are attached as Exhibits 3.1 and 3.2, respectively, to this Current Report on Form
+8-K
+and are incorporated by reference herein.
+
+Item 8.01.
+
+Other Events.
+
+On the Closing Date, the Company issued a press release announcing the completion of the Masterbatch Transaction. A copy of the press release is attached as Exhibit 99.1 to this Current Report on Form
+8-K
+and is incorporated by reference herein.
+
+Item 9.01.
+
+Financial Statements and Exhibits.
+
+(a) Financial Statement of Business Acquired.
+
+The Company previously provided the financial statements required by Item 9.01(a) of Form
+8-K
+as Exhibit 99.1 to its Current Report on Form
+8-K
+filed on
+April 29, 2020
+.
+
+(b) Pro Forma Financial Information.
+
+The Company previously provided the pro forma financial statements required by Item 9.01(b) as Exhibit 99.2 to its Current Report on Form
+8-K
+filed on
+April 29, 2020
+.
+
+(d) Exhibits:
+
+Exhibit
+
+Number
+
+Description
+
+2.1
+
+Share Purchase Agreement, dated December 19, 2019, by and between PolyOne Corporation and Clariant AG (incorporated herein by reference to Exhibit 2.3 to the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2019, Commission File No. 001-16091).*
+
+3.1
+
+Certificate of Amendment to the Articles of Incorporation, effective June 30, 2020.
+
+3.2
+
+Amended and Restated Code of Regulations, effective June 30, 2020.
+
+99.1
+
+Press Release.
+
+104
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document).
+
+*
+
+The exhibits and schedules have been omitted pursuant to Item 601(a)(5) of Regulation
+S-K
+and will be provided to the Securities and Exchange Commission upon request.
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+AVIENT CORPORATION
+
+By:
+
+/s/ Lisa K. Kunkle
+
+Name:
+
+Lisa K. Kunkle
+
+Title:
+
+Senior Vice President, General Counsel and Secretary
+
+Date: July 1, 2020
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+4
+d885037dex991.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+NEWS RELEASE
+FOR
+IMMEDIATE RELEASE
+PolyOne Completes Clariant Masterbatch Acquisition,
+Announces New Name: Avient Corporation
+CLEVELAND – July 1, 2020 – PolyOne Corporation (NYSE: POL), a leading global provider of specialized polymer materials, services and sustainable
+solutions, has completed its purchase of the color masterbatch businesses of Clariant and Clariant Chemicals India Ltd. PolyOne also announced that it has changed its name and will now be called Avient.
+“We proudly welcome our newest associates and valued customers from Clariant Masterbatch. They are joining us on Day 1 of this new era for our company,
+which as of today will be named Avient,” said Robert M. Patterson, Chairman, President and Chief Executive Officer, Avient.
+Mr. Patterson
+continued, “Under this new brand, we bring two global leaders together to create a specialty company focused on sustainable solutions for our customers, being a Great Place to Work for our associates, and creating value for all
+stakeholders.”
+The entry into the agreement to acquire the Clariant Masterbatch business was originally announced in December 2019. The Clariant
+Masterbatch business includes 46 manufacturing operations and technology centers in 29 countries and approximately 3,500 employees, who will join Avient’s Color, Additives and Inks segment.
+The combined net purchase price is $1.44 billion (see Attachment 1), representing a 10.8x multiple of 2019 adjusted EBITDA, or 7.5x including anticipated
+synergies.
+“With this acquisition, Avient now expects over 85% of adjusted EBITDA to be generated from specialty applications,” said
+Mr. Patterson. “This is up from less than 10% when our specialty journey began over a decade ago. While we honor the legacies of our past organizations, under our new name Avient, we come together and look to the future as a world-class
+sustainable organization.”
+1
+The company outlined key priorities for the new organization:
+•
+Keeping Safety First – PolyOne and Clariant are both ACC Responsible Care® companies, and nothing is more important than the health, safety and well-being of our people.
+•
+Being a Great Place to Work – We listen to feedback from our associates then take action in building
+our high-performance culture and being a global employer of choice.
+•
+Advancing Inclusion and Diversity – All associates are valued and encouraged to bring their true
+selves to work every day.
+•
+Leading in Sustainability – PolyOne and Clariant are both founding members of the Alliance to End
+Plastic Waste. Through our four Ps of Sustainability (People, Products, Planet and Performance) we commit to meeting the needs of the present without compromising the ability of future generations to do the same.
+•
+Investing in Innovation – Specialty companies invest to grow, so we ensure our resources are
+concentrated on material science for high-growth end markets, poised for value creation in the long term.
+•
+Operating Globally, Serving Locally – As a truly global company, we have operations and technical
+expertise around the world to efficiently serve our customers…wherever they may need us.
+•
+Leveraging Service as Our Timeless Differentiator – We serve our customers with excellence to build
+trusting, lasting and collaborative relationships.
+•
+Delivering Financially for All Stakeholders – Performance is inextricably linked to the investments
+we make in People, Products and Planet. Capturing acquisition synergies and solidifying Avient as a specialty growth company ensures ongoing longevity and value creation for our associates, customers, communities and shareholders.
+Mr. Patterson concluded, “These endeavors are made possible by the joining of our businesses. We are better together.”
+In conjunction with its rebranding and new name, the company’s ticker symbol will change from “POL” to “AVNT,” effective at the
+start of trading on July 13, 2020. As of that date, the “POL” trading symbol will no longer be active.
+2
+About Avient
+Avient Corporation, with 2019 revenues of $2.9 billion, provides specialized and sustainable material solutions that transform customer challenges into
+opportunities, bringing new products to life for a better world. Examples include:
+•
+Barrier technologies that preserve the shelf-life and quality of food, beverages, medicine and other perishable
+goods through high-performance materials that require less plastic
+•
+Light-weighting solutions that replace heavier traditional materials like metal, glass and wood, which can
+improve fuel efficiency in all modes of transportation
+•
+Breakthrough technologies that minimize wastewater and improve the recyclability of materials and packaging
+across a spectrum of end uses
+Avient employs approximately 9,100 associates and is certified ACC Responsible Care® and a founding member of the Alliance to End Plastic Waste. For more information, visit www.avient.com.
+IMAGE: For a high-resolution image, please click here: FOR MEDIA USE ONLY
+To access Avient’s news library online, please visit www.avient.com/news
+Forward-looking Statements
+In this press release,
+statements that are not reported financial results or other historical information are “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements give current
+expectations or forecasts of future events and are not guarantees of future performance. They are based on management’s expectations that involve a number of business risks and uncertainties, any of which could cause actual results to differ
+materially from those expressed in or implied by the forward-looking statements. They use words such as “will,” “anticipate,” “estimate,” “expect,” “project,” “intend,” “plan,”
+“believe,” and other words and terms of similar meaning in connection with any
+3
+discussion of future operating or financial condition, performance and/or sales. Factors that could cause actual results to differ materially from those implied by these forward-looking
+statements include, but are not limited to: our ability to achieve the strategic and other objectives relating to the acquisition, including any expected synergies; our ability to successfully integrate Clariant’s masterbatch business and
+achieve the expected results of the acquisition, including, without limitation, the acquisition being accretive; disruptions, uncertainty or volatility in the credit markets that could adversely impact the availability of credit already arranged and
+the availability and cost of credit in the future; the effect on foreign operations of currency fluctuations, tariffs and other political, economic and regulatory risks; the current and potential future impact of the
+COVID-19 pandemic on our business, results of operations, financial position or cash flows; changes in polymer consumption growth rates and laws and regulations regarding plastics in jurisdictions where we
+conduct business; fluctuations in raw material prices, quality and supply, and in energy prices and supply; production outages or material costs associated with scheduled or unscheduled maintenance programs; unanticipated developments that could
+occur with respect to contingencies such as litigation and environmental matters; an inability to achieve the anticipated financial benefit from initiatives related to acquisition and integration, working capital reductions, costs reductions and
+employee productivity goals; our ability to pay regular quarterly cash dividends and the amounts and timing of any future dividends; information systems failures and cyberattacks; and other factors affecting our business beyond our control,
+including, without limitation, changes in the general economy, changes in interest rates and changes in the rate of inflation. The above list of factors is not exhaustive.
+Investor Relations Contact:
+Joe Di Salvo
+Vice President, Treasurer and Investor Relations
+Avient
+Corporation
++1 440-930-1921
+giuseppe.disalvo@polyone.com
+Media Contact:
+Kyle G. Rose
+Vice President, Corporate Communications
+Avient Corporation
++1 440-930-3162
+kyle.rose@polyone.com
+4
+Attachment 1
+Net Purchase Price
+(Dollars in millions)
+Clariant masterbatch
+$
+1,500
+Clariant India masterbatch
+56
+Less: Lease adjustment
+(117
+)
+Net purchase price
+$
+1,439
+Less: Working capital adjustment
+(6
+)
+Plus: Net cash acquired
+55
+Funds to Seller
+$
+1,488
+5

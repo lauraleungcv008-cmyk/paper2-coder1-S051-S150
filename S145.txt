@@ -1,0 +1,173 @@
+S145
+ARRAY BIOPHARMA INC
+2011-08-09
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+a11-23936_18k.htm
+
+8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+Form 8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of The
+
+Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported):
+August 5, 2011
+
+Array BioPharma Inc.
+
+(Exact name of registrant as specified in its charter)
+
+Delaware
+
+(State or other jurisdiction
+
+of incorporation)
+
+001-16633
+
+23-2908305
+
+(Commission
+
+File Number)
+
+(I.R.S. Employer
+
+Identification No.)
+
+3200 Walnut Street, Boulder, Colorado
+
+80301
+
+(Address of principal executive offices)
+
+(Zip Code)
+
+303-381-6600
+
+(Registrants telephone number, including area code)
+
+(Former name or former address, if changed since last report.)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+o
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+o
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+o
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+o
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+In this report, Array BioPharma, Array, we, us and our refer to Array BioPharma Inc., unless the context otherwise provides.
+
+Item 1.01
+
+Entry into a Material Definitive Agreement.
+
+On August 5, 2011, Array entered into a License Agreement with Genentech, Inc. (GNE) and F. Hoffman-La Roche, Ltd. (Roche and collectively with GNE, Genentech) pursuant to which Genentech will exclusively develop and commercialize certain compounds of each company directed to the Checkpoint kinase 1 (ChK-1), including Genentechs compound, GDC-0425 (RG7602), currently in a Phase 1 clinical trial in cancer patients, and Arrays compound ARRY-575, which is being prepared for an investigational new drug application to initiate a Phase 1 trial in cancer patients.
+
+Under the terms of the agreement, Genentech is responsible for all research, clinical development and commercialization activities and has agreed to use commercially reasonable efforts to develop and commercialize at least one product. Array is required to prepare specified clinical materials for ARRY-575 for delivery to Genentech, and if it fails to certify that it has done so by the date specified in the agreement, Array will owe a payment to Genentech. In consideration for the grant of the license to Genentech, Array will receive an upfront payment of $28 million. Array is also eligible to receive up to $685 million in milestone payments if all development and commercialization milestones are met and up to double-digit royalties on resulting sales of any drugs developed under the agreement.
+
+The agreement will remain in effect until Genentechs obligations to make milestone or royalty payments have passed or expired. Either party may terminate the agreement prior to expiration of the term following breach of the agreement by the other party, and Genentech may terminate the agreement upon at least 60 days prior notice to Array. If Genentech terminates the agreement for breach of the agreement by Array, the license Array granted to Genentech will become irrevocable and the royalty payable to Array will be reduced to a specified percentage. If the agreement is terminated by Genentech for convenience or by Array for breach of the agreement by Genentech, the licenses Array granted to Genentech will terminate, Genentech will continue to be required to pay milestone and royalty payments on any programs for which Genentech had initiated clinical development and Arrays exclusivity obligations will continue so long as Genentech is developing or commercializing at least one product subject to the agreement. Array and Genentech have also agreed to indemnify the other party for breaches of representations or warranties made under the agreement and for certain of their respective activities under the agreement.
+
+A copy of the press release announcing the License Agreement is attached to this Form 8-K as Exhibit 99.1.
+
+Array BioPharma Forward-Looking Statement
+
+This current report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements about our potential to earn milestone payments and royalties, the potential for the results of ongoing preclinical and clinical trials to support regulatory approval or the marketing success of a drug candidate, and future plans to progress and develop ARRY-575 and other compounds under the License Agreement. These statements involve significant risks and uncertainties, including those discussed in our most recent annual report filed on Form 10-K, in our quarterly reports filed on Form 10-Q, and in other reports filed by Array with the Securities and Exchange Commission. Because these statements reflect our current expectations concerning future events, our actual results could differ materially from those anticipated in these forward-looking statements. We are providing this information as of August 5, 2011. We undertake no duty to update any forward-looking statements to reflect the occurrence of events or circumstances after the date of such statements or of anticipated or unanticipated events that alter any assumptions underlying such statements.
+
+2
+
+Item 9.01
+
+Financial Statements and Exhibits.
+
+(d) Exhibits
+
+Exhibit No.
+
+Description
+
+99.1
+
+Press Release Announcing License Agreement
+
+3
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+Date: August 9, 2011
+
+Array BioPharma Inc.
+
+By:
+
+/s/ R. Michael Carruthers
+
+R. Michael Carruthers
+
+Chief Financial Officer
+
+4
+
+EXHIBIT INDEX
+
+Exhibit No.
+
+Description
+
+99.1
+
+Press Release Announcing License Agreement
+
+5
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+a11-23936_1ex99d1.htm
+EX-99.1
+EXHIBIT 99.1
+Press Release
+CONTACT:
+Tricia Haugeto
+(303) 386-1193
+thaugeto@arraybiopharma.com
+ARRAY ANNOUNCES NEW ONCOLOGY AGREEMENT WITH GENENTECH
+Boulder, Colo., (August 8, 2011) —Array BioPharma (Nasdaq: ARRY) today announced an oncology agreement with Genentech, a member of the Roche Group (SIX: RO, ROG; OTCQX: RHHBY), for the development of each company’s small-molecule Checkpoint kinase 1 (ChK-1) program. The programs include Genentech’s compound GDC-0425 (RG7602), currently in Phase 1, and Array’s compound ARRY-575, which is being prepared for an investigational new drug application to initiate a Phase 1 trial in cancer patients.
+Under the terms of the agreement, Genentech is responsible for all clinical development and commercialization activities. Array will receive an upfront payment of $28 million and is eligible to receive clinical and commercial milestone payments up to $685 million and up to double-digit royalties on sales of any resulting drugs. Full financial terms have not been disclosed.
+“We’re delighted to expand our long-standing relationship with Genentech, a leading innovator of important new cancer therapies,” said Robert E. Conway, chief executive officer, Array BioPharma. “Combining both companies’ programs will maximize our chances for success in developing and commercializing this novel cancer therapy. We believe ChK-1 inhibition is a key strategy for enhancing the efficacy of chemotherapeutic and other agents in cancer patients.”
+ChK-1 is a protein kinase that regulates the tumor cell’s response to DNA damage often caused by treatment with chemotherapy. In response to DNA damage, ChK-1 blocks cell cycle progression in order to allow for repair of damaged DNA, thereby limiting the efficacy of chemotherapeutic agents. Inhibiting ChK-1 in combination with chemotherapy can enhance tumor cell death by preventing these cells from recovering from DNA damage. Both GDC-0425 and ARRY-575 are highly selective, oral ChK-1 inhibitors designed to enhance the efficacy of some chemotherapeutic agents.
+Genentech and Array Relationship
+Genentech and Array have worked together since 2004 to advance certain oncology programs into clinical development. In 2010, one resulting drug, GDC-0068, an AKT inhibitor, entered Phase 1 clinical testing. GDC-0068 is currently advancing into a Phase 1b trial. Array researchers continue to advance other preclinical programs under Array’s collaboration agreement with Genentech.
+About Array BioPharma
+Array BioPharma Inc. is a biopharmaceutical company focused on the discovery, development and commercialization of targeted small-molecule drugs to treat patients afflicted with cancer and inflammatory diseases. Our proprietary drug development pipeline includes clinical candidates that are designed to regulate therapeutically important target proteins and are aimed at significant unmet medical needs. For more information on Array, please go to www.arraybiopharma.com.
+Array BioPharma Forward-Looking Statement
+This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements about our potential to earn future milestone and royalty payments under our agreement with Genentech, the potential for the results of preclinical and clinical trials to support regulatory approval or the marketing success of a drug candidate and future plans to progress and develop ARRY-575 and other compounds covered by the License Agreement. These statements involve significant risks and uncertainties, including those discussed in our most recent annual report filed on form 10-K, in our quarterly reports filed on Form 10-Q, and in other reports filed by Array with the Securities and Exchange Commission. Because these statements reflect our current expectations concerning future events, our actual results could differ materially from those anticipated in these forward-looking statements as a result of many factors. These factors include, but are not limited to, our ability to continue to fund and successfully progress internal research and development efforts and to create effective, commercially viable drugs; the ability of Array and our collaborators to effectively and timely conduct clinical trials in light of increasing costs and difficulties in locating appropriate trial sites and in enrolling patients who meet the criteria for certain clinical trials; risks associated with dependence on third-party service providers to successfully conduct clinical trials within and outside the United States; our ability to achieve and maintain profitability and maintain sufficient cash resources; risks associated with our dependence on our collaborators for the clinical development and commercialization of our out-licensed drug candidates; the ability of our collaborators and of Array BioPharma Inc. to meet objectives tied to milestones and royalties; our ability to attract and retain experienced scientists and management. We are providing this information as of August 8, 2011. We undertake no duty to update any forward-looking statements to reflect the occurrence of events or circumstances after the date of such statements or of anticipated or unanticipated events that alter any assumptions underlying such statements.
+# # #

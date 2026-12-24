@@ -1,0 +1,840 @@
+S105
+CLOROX CO /DE/
+2023-08-02
+
+=== MAIN DOCUMENT ===
+0000021076
+False
+0000021076
+2023-08-02
+2023-08-02
+
+UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+__________________
+FORM
+8-K
+CURRENT REPORT
+Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934
+Date of Report (Date of earliest event reported):
+August 2, 2023
+THE CLOROX COMPANY
+(Exact name of registrant as specified in its charter)
+__________________
+Delaware
+1-07151
+31-0595760
+(State or other jurisdiction of
+(Commission File Number)
+(I.R.S. Employer
+incorporation)
+Identification No.)
+1221 Broadway
+,
+Oakland
+,
+California
+
+94612-1888
+(Address of principal executive offices) (Zip code)
+(
+510
+)
+271-7000
+(Registrant's telephone number, including area code)
+Not applicable
+(Former name or former address, if changed since last report)
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+[ ]
+Written communications pursuant to Rule 425 Under the Securities Act (17 CFR 230.425)
+
+[ ]
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+[ ]
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+[ ]
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+Securities registered pursuant to Section 12(b) of the Act:
+Title of each class
+Trading
+Symbol(s)
+Name of each exchange on which registered
+Common Stock - $1.00 par value
+CLX
+New York Stock Exchange
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR 230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR 240.12b-2).
+Emerging growth company
+☐
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.
+☐
+
+1
+Item 2.02 Results of Operations and Financial Condition
+On August 2, 2023, The Clorox Company issued a press release announcing its financial results for its fourth quarter and fiscal year ended June 30, 2023. The full text of the press release is attached hereto as Exhibit 99.1 and is incorporated herein by reference.
+Item 7.01 Regulation FD Disclosure
+Attached hereto as Exhibit 99.2 and incorporated herein by reference is supplemental financial information.
+Item 9.01 Financial Statements and Exhibits
+(d) Exhibits
+See the Exhibit Index below.
+EXHIBIT INDEX
+Exhibit
+
+Description
+99.1
+Press Release dated August 2, 2023 of The Clorox Company
+99.2
+Supplemental information regarding financial results
+104
+Cover Page Interactive Data File (embedded within the Inline XBRL document)
+2
+SIGNATURES
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+THE CLOROX COMPANY
+
+Date:
+August 2, 2023
+By:
+/s/ Angela Hilt
+Angela Hilt
+Executive Vice President – Chief Legal Officer
+
+3
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+ex991-pressreleasedatedaug.htm
+EX-99.1
+Document
+PRESS RELEASE
+Clorox Reports Q4 and FY23 Results, Provides FY24 Outlook
+OAKLAND, California, Aug. 2, 2023 — The Clorox Company (NYSE: CLX) today reported results for the fourth quarter and fiscal year 2023, which ended June 30, 2023.
+Fourth-Quarter Fiscal Year 2023 Summary
+Following is a summary of key fourth-quarter results. All comparisons are with the fourth quarter of fiscal year 2022 unless otherwise stated.
+•Net sales increased 12% to $2.0 billion compared to flat sales in the year-ago quarter. The net sales increase was driven largely by favorable price mix, partially offset by lower volume and unfavorable foreign exchange rates. Organic sales1 were up 14%.
+•Gross margin increased 560 basis points to 42.7% from 37.1% in the year-ago quarter due to the benefits of pricing and cost savings initiatives, partially offset by unfavorable commodity costs and higher manufacturing and logistics expenses.
+•Diluted net earnings per share (diluted EPS) increased 75% to $1.42 from 81 cents in the year-ago quarter. This includes continued investments in the company's long-term strategic digital capabilities and productivity enhancements (16 cents) as well as implementation of the company's streamlined operating model (9 cents).
+•Adjusted EPS1 increased 80% to $1.67 from 93 cents in the year-ago quarter, due in part to the benefits of pricing and cost savings. These factors were partially offset by increased selling and administrative expenses.
+“We closed out fiscal year 2023 with strong results driven by broad-based consumption across our portfolio,” said CEO Linda Rendle. "Over the course of the year, we've been relentlessly focused on driving top-line growth while rebuilding margins in the midst of a challenging operating environment as we continue to advance our long-term strategy to invest in our advantaged portfolio of superior brands, advance our digital transformation, and streamline our operating model. Looking ahead to fiscal year 2024, we are committed to building on our progress and believe these actions, combined with the strength of our portfolio and the relevance of our IGNITE strategy, will enable us to drive long-term profitable growth.”
+This press release includes certain non-GAAP financial measures. See "Non-GAAP Financial Information" at the end of this press release for more details.
+1 Organic sales growth/(decrease) and adjusted EPS are non-GAAP measures. See Non-GAAP Financial Information at the end of this press release for reconciliations to the most comparable GAAP measures.
+Strategic and Operational Highlights
+The following are recent highlights of business and environmental, social and governance achievements:
+•Delivered double-digit organic net sales growth in all reportable segments in the fourth quarter.
+•Achieved sequential quarterly improvement in gross margin during fiscal year 2023, supported by cost-justified pricing actions and record cost savings.
+•Increased cash flow from operations by 28% in the fourth quarter.
+•Launched innovation across all major brands in fiscal year 2023, such as Clorox Bathroom Ultra Foamer, Glad ForceFlex MaxStrength Trash Bags and new flavors of Hidden Valley Ranch Condiments, including Buffalo Ranch.
+•Named among America’s Climate Leaders by USA Today, Net Zero Leaders and Best Employers for Diversity by Forbes, and Best Companies to Work for in America by U.S. News & World Report.
+Key Segment Results
+As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The Vitamins, Minerals and Supplements business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company. Additionally, beginning this quarter management has changed its disclosed measure of segment profitability from segment pretax earnings to segment adjusted earnings (losses) before interest and income taxes (adjusted EBIT)2. To reflect those changes, net sales and adjusted EBIT for the past three fiscal years have been recast and are available in the Investors section of The Clorox Company website and in our Form 8-K filing.
+The following is a summary of key fourth-quarter results by reportable segment. All comparisons are with the recast fourth quarter of fiscal year 2022, unless otherwise stated.
+Health and Wellness (Cleaning; Professional Products)
+•Net sales increased 14%, with higher sales across businesses. The increase was driven by 16 points of favorable price mix, which more than offset 2 points of lower volume.
+◦Cleaning sales increased, driven mainly by strong consumption, supported by ongoing improvements to supply chain performance. Results also benefited from lapping significant retailer inventory reductions, mainly in Clorox Disinfecting Wipes, following a COVID-19 surge in the year-ago quarter.
+◦Professional Products sales grew behind strong consumption, as demand continued to recover and distributors' inventory levels continued to normalize.
+•Segment adjusted EBIT increased 126%, driven by net sales growth primarily behind pricing.
+Household (Bags and Wraps; Cat Litter; Grilling)
+•Net sales were up 14%, reflecting increases in all three businesses. Growth was driven by 17 points of favorable price mix, which was partially offset by 3 points of lower volume.
+◦Bags and Wraps sales increased, driven by strong consumption behind improved case-fill rates and merchandising activities.
+◦Cat Litter sales increased behind continued strong consumption, which was supported by improved supply and innovation.
+2 Adjusted EBIT is a non-GAAP measure. See Non-GAAP Financial Information at the end of this press release for reconciliations to the most comparable GAAP measures.
+Page 2 of 15
+◦Grilling sales were up due to strong consumption, which was supported by enhanced merchandising activity during the peak grilling season.
+•Segment adjusted EBIT increased 49%, driven by net sales growth primarily due to pricing and the benefit of cost savings initiatives, which were partially offset by higher manufacturing and logistics costs and unfavorable commodity costs.
+Lifestyle (Food; Natural Personal Care; Water Filtration)
+•Net sales increased 14%, driven by 15 points of favorable price mix, which more than offset 1 point of lower volume.
+◦Food sales were up behind continued strong consumption supported by innovation and merchandising activity.
+◦Natural Personal Care sales were essentially flat as consumption growth in Lip Care was offset by lower shipments in Face Care due to strong competition in the category.
+◦Water Filtration sales grew, driven mainly by strong consumption supported by merchandising activities and distribution gains. Results also benefited from early shipments for back-to-college merchandising.
+•Segment adjusted EBIT increased 63%, driven by net sales growth primarily due to pricing, partially offset by higher manufacturing and logistics costs.
+International (Sales Outside the U.S.)
+•Net sales increased 4%, with 14 points of favorable price mix more than offsetting 10 points of unfavorable foreign exchange rates. Organic sales growth was 14%.
+•Segment adjusted EBIT decreased 12%, primarily due to increased selling and administrative expenses, higher manufacturing and logistics costs, and unfavorable commodity costs, partially offset by net sales growth behind the benefit of pricing.
+Fiscal Year 2023 Summary
+The following is a summary of key fiscal year 2023 results. All comparisons are to fiscal year 2022.
+•Net sales increased 4% (6% organic sales increase) behind growth in three of four reportable segments. It was driven by 16 points of favorable price mix, partially offset by 10 points of lower volume and 2 points of unfavorable foreign exchange rates.
+•Gross margin increased 360 basis points to 39.4% from 35.8% in the year-ago period. The increase was driven by the benefits of pricing and cost savings initiatives, which were partially offset by unfavorable commodity costs and higher manufacturing and logistics costs.
+•Diluted EPS decreased 68% to $1.20 from $3.73 in the year-ago period. The decrease was due to the noncash impairment charges on assets related to the VMS business, increased selling and administrative expenses, unfavorable commodity costs, higher manufacturing and logistics costs, expenses incurred from implementation of the streamlined operating model, and higher advertising investments. These factors were partially offset by net sales growth as well as the benefit of cost savings initiatives.
+•Adjusted EPS increased 24% to $5.09 from $4.10, driven mainly by higher sales, gross margin expansion and the benefit of cost savings initiatives. These factors were partially offset by increased selling and administrative costs, unfavorable commodity costs, and higher manufacturing and logistics costs.
+•Net cash provided by operations was $1.2 billion compared to $786 million in fiscal year 2022, representing a 47% increase.
+Page 3 of 15
+Fiscal Year 2024 Outlook
+•Net sales are expected to be flat to up 2% compared to the prior year. Organic sales are expected to be up 2% to up 4%.
+•Gross margin is expected to increase by about 150 to 175 basis points, primarily due to the combined benefit of pricing, cost savings and supply chain optimization, offset by continued cost inflation.
+•Selling and administrative expenses are expected to be between 15% and 16% of net sales, which includes about 1.5 points of impact from the company's strategic investments in digital capabilities and productivity enhancements.
+•Advertising and sales promotion spending is expected to be about 11% of net sales, reflecting the company's ongoing commitment to invest behind its brands.
+•The company's effective tax rate is expected to be about 24%.
+•Diluted EPS is expected to be between $4.65 and $4.95, or an increase between 290% and 316%, respectively, primarily due to the impact of the noncash impairment charge in the VMS business in fiscal year 2023.
+•Adjusted EPS is expected to be between $5.60 and $5.90, or an increase between 10% and 16%, respectively. This reflects the company's continued efforts to rebuild margin while maintaining topline growth against the backdrop of persisting inflation and a challenging economy for consumers. It also reflects a commitment to ongoing investment in its brands and capabilities. To provide greater visibility into the underlying operating performance of the business, adjusted EPS outlook excludes the long-term strategic investment in digital capabilities and productivity enhancements, estimated to be about 70 cents, and an estimated 25-cent charge related to the streamlined operating model.
+Clorox Earnings Conference Call Schedule
+At approximately 4:15 p.m. ET today, Clorox will post prepared management remarks regarding its fourth-quarter and fiscal year 2023 results.
+At 5 p.m. ET today, the company will host a live Q&A audio webcast with Chief Executive Officer Linda Rendle and Chief Financial Officer Kevin Jacobsen to discuss the results.
+Links to the live (and archived) webcast, press release and prepared remarks can be found at Clorox Quarterly Results.
+For More Detailed Financial Information
+Visit the company’s Quarterly Results for the following:
+•Supplemental unaudited volume and sales growth information
+•Supplemental unaudited gross margin drivers information
+•Supplemental unaudited cash flow information and free cash flow reconciliation
+•Supplemental unaudited reconciliation of earnings before interest and taxes (EBIT) and adjusted EBIT
+•Supplemental unaudited reconciliation of adjusted earnings per share (EPS) and effective tax rate (ETR)
+•Supplemental recast net sales and segment adjusted EBIT of the company's reportable segments for the relevant periods in fiscal years 2023, 2022 and 2021
+Note: Percentage and basis-point, or point, changes noted in this press release are calculated based on rounded numbers, except for per-share data and the effective tax rate.
+Page 4 of 15
+About The Clorox Company
+The Clorox Company (NYSE: CLX) champions people to be well and thrive every single day. Its trusted brands, which include Brita®, Burt's Bees®, Clorox®, Fresh Step®, Glad®, Hidden Valley®, Kingsford®, Liquid-Plumr®, Pine-Sol® and Natural Vitality®, can be found in about nine of 10 U.S. homes and internationally with brands such as Ayudin®, Clorinda®, Chux® and Poett®. Headquartered in Oakland, California, since 1913, Clorox was one of the first U.S. companies to integrate ESG into its business reporting, with commitments in three areas: Healthy Lives, Clean World and Thriving Communities. Visit thecloroxcompany.com to learn more.
+Forward-Looking Statements
+This press release contains “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including, among others, statements related to the expected or potential impact of the novel coronavirus (COVID-19) pandemic, and the related responses of governments, consumers, customers, suppliers, employees and the company, on our business, operations, employees, financial condition and results of operations, and any such forward-looking statements involve risks, assumptions and uncertainties. Except for historical information, statements about future volumes, sales, organic sales growth, foreign currencies, costs, cost savings, margins, earnings, earnings per share, diluted earnings per share, foreign currency exchange rates, tax rates, cash flows, plans, objectives, expectations, growth or profitability are forward-looking statements based on management’s estimates, beliefs, assumptions and projections. Words such as “could,” “may,” “expects,” “anticipates,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “will,” “predicts,” and variations on such words, and similar expressions that reflect our current views with respect to future events and operational, economic and financial performance are intended to identify such forward-looking statements. These forward-looking statements are only predictions, subject to risks and uncertainties, and actual results could differ materially from those discussed. Important factors that could affect performance and cause results to differ materially from management’s expectations are described in the sections entitled “Risk Factors” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in the company’s Annual Report on Form 10-K for the fiscal year ended June 30, 2022, as updated from time to time in the company’s Securities and Exchange Commission filings. These factors include, but are not limited to: the impact of the changing retail environment, including the growth of alternative retail channels and business models, and changing consumer preferences; volatility and increases in the costs of raw materials, energy, transportation, labor and other necessary supplies or services; the ability of the company to drive sales growth, increase prices and market share, grow its product categories and manage favorable product and geographic mix; risks related to supply chain issues, product shortages and disruptions to the business, as a result of increased supply chain dependencies due to an expanded supplier network and a reliance on certain single-source suppliers; the COVID-19 pandemic and related impacts, including on the availability of, and efficiency of the supply, manufacturing and distribution systems for, the company’s products, including any significant disruption to such systems; on the demand for and sales of the company’s products; and on worldwide, regional and local adverse economic conditions; intense competition in the company’s markets; unfavorable general economic and political conditions beyond our control, including recent supply chain disruptions, labor shortages, wage pressures, rising inflation, the interest rate environment, fuel and energy costs, foreign currency exchange rate fluctuations, weather events or natural disasters, disease outbreaks or pandemics, such as COVID-19, terrorism, and unstable geopolitical conditions, including the conflict in Ukraine; risks related to the company’s use of and reliance on information technology systems, including potential security breaches, cyber-attacks, privacy breaches or data breaches that result in the unauthorized disclosure of consumer, customer, employee or company information, or service interruptions, especially at a time when a large number of the company’s employees are working remotely and accessing its technology infrastructure remotely; the ability of the company to implement and generate cost savings and efficiencies, and successfully implement its business strategies, including achieving anticipated results and cost savings from the implementation of the streamlined operating model; dependence on key customers and risks related to customer consolidation and ordering patterns; the company’s ability to attract and retain key personnel, which may continue to be impacted by challenges in the labor market, such as wage inflation and sustained labor shortages; the company’s ability to
+Page 5 of 15
+maintain its business reputation and the reputation of its brands and products; lower revenue, increased costs or reputational harm resulting from government actions and compliance with regulations, or any material costs imposed by changes in regulation; the ability of the company to successfully manage global political, legal, tax and regulatory risks, including changes in regulatory or administrative activity; risks related to international operations and international trade, including changing macroeconomic conditions as a result of inflation, volatile commodity prices and increases in raw and packaging materials prices, labor, energy and logistics; global economic or political instability; foreign currency fluctuations, such as devaluations, and foreign currency exchange rate controls; changes in governmental policies, including trade, travel or immigration restrictions, new or additional tariffs, and price or other controls; labor claims and civil unrest; continued high levels of inflation in Argentina; potential disruption from wars and military conflicts, including the conflict in Ukraine; impact of the United Kingdom’s exit from the European Union; potential negative impact and liabilities from the use, storage and transportation of chlorine in certain international markets where chlorine is used in the production of bleach; widespread health emergencies, such as COVID-19; and the possibility of nationalization, expropriation of assets or other government action; the impact of Environmental, Social, and Governance (ESG) issues, including those related to climate change and sustainability on our sales, operating costs or reputation; the ability of the company to innovate and to develop and introduce commercially successful products, or expand into adjacent categories and countries; the impact of product liability claims, labor claims and other legal, governmental or tax proceedings, including in foreign jurisdictions and in connection with any product recalls; risks relating to acquisitions, new ventures and divestitures, and associated costs, including for asset impairment charges related to, among others, intangible assets, including trademarks and goodwill, in particular the impairment charge related to carrying value of the company's Vitamins, Minerals and Supplements business; and the ability to complete announced transactions and, if completed, integration costs and potential contingent liabilities related to those transactions; the accuracy of the company’s estimates and assumptions on which its financial projections, including any sales or earnings guidance or outlook it may provide from time to time, are based; risks related to additional increases in the estimated fair value of The Procter & Gamble Company’s interest in the Glad business; environmental matters, including costs associated with the remediation and monitoring of past contamination, and possible increases in costs resulting from actions by relevant regulators, and the handling and/or transportation of hazardous substances; the company’s ability to effectively utilize, assert and defend its intellectual property rights, and any infringement or claimed infringement by the company of third-party intellectual property rights; the performance of strategic alliances and other business relationships; the effect of the company’s indebtedness and credit rating on its business operations and financial results and the company’s ability to access capital markets and other funding sources, as well as the cost of capital to the company; the company’s ability to pay and declare dividends or repurchase its stock in the future; the impacts of potential stockholder activism; and risks related to any litigation associated with the exclusive forum provision in the company’s bylaws.
+The company’s forward-looking statements in this press release are based on management’s current views, beliefs, assumptions and expectations regarding future events and speak only as of the date of this press release. The company undertakes no obligation to publicly update or revise any forward-looking statements, whether as a result of new information, future events or otherwise, except as required by the federal securities laws.
+Page 6 of 15
+Non-GAAP Financial Information
+•This press release contains non-GAAP financial information related to organic sales growth / (decrease), adjusted EPS, adjusted ETR and segment adjusted EBIT for the fourth quarter of fiscal year 2023 and for fiscal year 2023; as well as organic sales growth / (decrease) and adjusted EPS outlook for fiscal year 2024.
+•Clorox defines organic sales growth / (decrease) as GAAP net sales growth / (decrease) excluding the effect of foreign exchange rate changes and any acquisitions or divestitures.
+•Organic sales growth / (decrease) outlook for fiscal year 2024 excludes the impact of unfavorable foreign currency exchange rate changes, which the company currently expects to reduce GAAP net sales growth/(decrease) by about 2 percentage points.
+•Management believes that the presentation of organic sales growth / (decrease) is useful to investors because it excludes sales from any acquisitions and divestitures, which results in a comparison of sales only from the businesses that the company was operating and expects to continue to operate throughout the relevant periods, and the company's estimate of the impact of foreign exchange rate changes, which are difficult to predict and out of the control of the company and management. However, organic sales growth / (decrease) may not be the same as similar measures provided by other companies due to potential differences in methods of calculation or differences in which items are incorporated into these adjustments.
+•Adjusted EPS is defined as diluted earnings per share that excludes or has otherwise been adjusted for significant items that are nonrecurring or unusual. The income tax effect on non-GAAP items is calculated based upon the tax laws and statutory income tax rates applicable in the tax jurisdiction(s) of the underlying non-GAAP adjustment.
+•Adjusted ETR is defined as the effective tax rate that excludes or that has otherwise been adjusted for significant items that are nonrecurring or unusual.
+•Adjusted EPS and adjusted ETR are supplemental information that management uses to help evaluate the company's historical and prospective financial performance on a consistent basis over time. Management believes that by adjusting for certain items affecting comparability of performance over time, such as asset impairments, charges related to the streamlined operating model, charges related to the digital capabilities and productivity enhancements investment, significant losses/(gains) related to acquisitions and other nonrecurring or unusual items, investors and management are able to gain additional insight into the company's underlying operating performance on a consistent basis over time. However, adjusted EPS and adjusted ETR may not be the same as similar measures provided by other companies due to potential differences in methods of calculation or differences in which items are incorporated into these adjustments.
+•Adjusted EBIT represents earnings (losses) before income taxes excluding interest income, interest expense and other significant items that are nonrecurring or unusual (such as asset impairments, charges related to the streamlined operating model, charges related to the digital capabilities and productivity enhancements investment, significant losses/(gains) related to acquisitions and other nonrecurring or unusual items impacting comparability during the period. The company uses this measure to assess the operating results and performance of its segments, perform analytical comparisons, identify strategies to improve performance, and allocate resources to each segment. Management believes that the presentation of adjusted EBIT excluding these items is useful to investors to assess operating performance on a consistent basis by removing the impact of the items that management believes do not directly reflect the performance of each segment's underlying operations. However, adjusted EBIT may not be the same as similar measures provided by other companies due to potential differences in methods of calculation or differences in which items are incorporated into these adjustments.
+Page 7 of 15
+•The reconciliation tables below refer to the equivalent GAAP measures adjusted as applicable for the following items:
+Vitamins, Minerals and Supplements ("VMS") Impairment
+During the third quarter of fiscal year 2023, management made the decision to adjust the operating plans of the Vitamins, Minerals and Supplements (VMS) business, which represents about 3% of total company sales, to improve profitability by narrowing its focus on core brands. Given this decision and the related impacts to the financial projections of this business, which assume more modest sales growth going forward, an impairment assessment was performed. As a result, the company took a noncash impairment charge of $445 million ($362 million after tax) during the third quarter of fiscal year 2023.
+The company's management believes presenting these costs as an adjustment in the non-GAAP results provides additional information to investors about trends in the company's underlying operating results and is useful for period over period comparisons. It also allows investors to view underlying operating results in the same manner as they are viewed by company management.
+Digital Capabilities and Productivity Enhancements Investment
+As announced in August 2021, the company plans to invest approximately $500 million over a five-year period in transformative technologies and processes. This investment, which began in the first quarter of fiscal year 2022, includes replacement of the company's enterprise resource planning system and transitioning to a cloud-based platform as well as the implementation of a suite of other digital technologies. Together it is expected that these implementations will generate efficiencies and transform the company's operations in the areas of supply chain, digital commerce, innovation, brand building and more over the long term.
+Of the total $500 million investment, approximately 65% is expected to represent incremental operating costs primarily recorded within selling and administrative expenses to be adjusted from reported EPS for purposes of disclosing adjusted EPS through fiscal year 2026. About 70% of these operating costs are expected to be related to the implementation of the ERP, with the remaining costs primarily related to the implementation of complementary technologies.
+Due to the nature, scope and magnitude of this investment, these costs are considered by management to represent incremental transformational costs above the historical normal level of spending for information technology to support operations. Since these strategic investments, including incremental operating costs, will cease at the end of the investment period, are not expected to recur in the foreseeable future and are not considered representative of the company's underlying operating performance, the company's management believes presenting these costs as an adjustment in the non-GAAP results provides additional information to investors about trends in the company's operations and is useful for period-over-period comparisons. It also allows investors to view underlying operating results in the same manner as they are viewed by company management.
+Streamlined Operating Model
+In the first quarter of fiscal year 2023, Clorox began recognizing costs related to a plan that involves streamlining its operating model to meet its objectives of driving growth and productivity. The streamlined operating model is expected to enhance the company's ability to respond more quickly to changing consumer behaviors and innovate faster. The company anticipates the implementation of this new model will be completed in fiscal year 2024, with different phases occurring throughout the implementation period.
+Once fully implemented, the company expects annual cost savings of approximately $75 million to $100 million, with benefits of approximately $35 million realized in fiscal year 2023. The benefits of the streamlined operating model are currently expected to increase future cash flows as a result of cost savings that will be generated primarily in the areas of selling and administration, supply chain, marketing and research and development.
+Page 8 of 15
+The company incurred $60 million of costs in fiscal year 2023 and anticipates incurring approximately $30 million to $40 million in fiscal year 2024 related to this initiative. Related costs are primarily expected to include employee-related costs to reduce certain staffing levels, such as severance payments, as well as for consulting and other costs. Due to the nonrecurring and unusual nature of these costs, the company's management believes presenting these costs as an adjustment in the non-GAAP results provides additional information to investors about trends in the company's operations and is useful for period over period comparisons. It also allows investors to view underlying operating results in the same manner as they are viewed by company management.
+Page 9 of 15
+The following tables provide reconciliations of organic sales growth/(decrease) (non-GAAP) to net sales growth/(decrease), the most comparable GAAP measure:
+Three months ended June 30, 2023
+Percentage change versus the year-ago period
+Health and Wellness (1)
+HouseholdLifestyleInternational
+Total Company (2)
+Net sales growth / (decrease) (GAAP)14 %14 %14 %4 %12 %
+Add: Foreign Exchange— — — 10 2
+Add/(Subtract): Divestitures/Acquisitions — — — — —
+Organic sales growth / (decrease) (non-GAAP)14 %14%14%14 %14 %
+Twelve months ended June 30, 2023
+Percentage change versus the year-ago period
+Health and Wellness (1)
+HouseholdLifestyleInternational
+Total Company (2)
+Net sales growth / (decrease) (GAAP)4 %6 %7 %— %4 %
+Add: Foreign Exchange— — — 11 2
+Add/(Subtract): Divestitures/Acquisitions — — — — —
+Organic sales growth / (decrease) (non-GAAP)4 %6 %7 %11 %6 %
+(1)As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The Vitamins, Minerals and Supplements business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company. Historical segment financial information presented has been recast to reflect this change.
+(2)Total company includes Corporate and Other.
+Page 10 of 15
+The following tables provide reconciliations of adjusted diluted earnings per share (non-GAAP) to diluted earnings per share, the most comparable GAAP measure:
+Adjusted Diluted Earnings Per Share (EPS)
+(Dollars in millions except per share data)
+Diluted earnings per shareEffective tax rate
+Three months ended June 30Three months ended June 30
+20232022% Change20232022
+As reported (GAAP)$1.42 $0.81 75 %23.8 %19.0 %
+Streamlined operating model (2)
+0.09 — 0.1 %— %
+Digital capabilities and productivity enhancements investment (3)
+0.16 0.12 0.1 %0.6 %
+As adjusted (Non-GAAP)$1.67 $0.93 80 %24.0 %19.6 %
+Diluted earnings per shareEffective tax rate
+Twelve months ended June 30Twelve months ended June 30
+20232022% Change20232022
+As reported (GAAP)$1.20 $3.73 (68)%32.4 %22.4 %
+VMS impairment (1)
+2.91 — (8.9)%— %
+Streamlined operating model (2)
+0.37 — — %— %
+Digital capabilities and productivity enhancements investment (3)
+0.61 0.37 0.1 %0.1 %
+As adjusted (Non-GAAP)$5.09 $4.10 24 %23.6 %22.5 %
+(1)During the quarter ended March 31, 2023, a noncash impairment charge for goodwill and trademarks was recorded for $445 ($362 after tax) related to the VMS business.
+(2)During the three and twelve months ended June 30, 2023, the company incurred approximately $16 ($11 after tax) and $60 ($45 after tax), respectively, of restructuring and related costs, net for implementation of the streamlined operating model.
+(3)During the three and twelve months ended June 30, 2023, the company incurred approximately $27 ($21 after tax) and $100 ($76 after tax), respectively and during the three and twelve months ended June 30, 2022, the company incurred approximately $19 ($15 after tax) and $61 ($47 after tax), respectively, of operating expenses related to its digital capabilities and productivity enhancements investment. The expenses relate to the following:
+Three months ended June 30Twelve months ended June 30
+2023202220232022
+External consulting fees (a)
+$21 $14 $79 $43
+IT project personnel costs (b)
+2 2 6 11
+Other (c)
+4 3 15 7
+Total$27 $19 $100 $61
+(a) Comprised of third-party consulting fees incurred to assist in the project management and the preliminary project stage of this transformative investment. The company relies on consultants for certain capabilities required for these programs that the company does not maintain internally. These costs support the implementation of these programs incremental to the company's normal IT costs and will not be incurred following implementation.
+(b) Comprised of labor costs associated with internal IT project management teams that are utilized to oversee the new system implementations. Given the magnitude and transformative nature of the implementations planned, the necessary project management costs are incremental to the historical levels of spend and will no longer be incurred subsequent to implementation. As a result of this long-term strategic investment, the company considers these costs not reflective of the ongoing costs to operate its business.
+(c) Comprised of various other expenses associated with the company’s new system implementations, including company personnel dedicated to the project that have been backfilled with either permanent or temporary resources in positions that are considered part of normal operating expenses.
+Page 11 of 15
+Full Year 2024 Outlook (Estimated Range)
+Diluted earnings per share
+LowHigh
+As estimated (GAAP)$4.65 $4.95
+Streamlined operating model (4)
+0.25 0.25
+Digital capabilities and productivity enhancements investment (5)
+0.70 0.70
+As adjusted (Non-GAAP) $5.60 $5.90
+(4) In FY24, the company expects to incur approximately $30-$40 ($23-$30 after tax) of restructuring and related costs, net related to implementation of the streamlined operating model.
+(5) In FY24, the company expects to incur approximately $100-$120 ($76-$91 after tax) of operating expenses related to its digital capabilities and productivity enhancements investment.
+The following tables provide reconciliations of adjusted EBIT (non-GAAP) to earnings (losses) before income taxes, the most comparable GAAP measure:
+Reconciliation of earnings (losses) before income taxes to adjusted EBIT
+Three months endedTwelve months ended
+6/30/20236/30/20226/30/20236/30/2022
+Earnings (losses) before income taxes$237 $129 $238 $607
+Interest income(7)(2)(16)(5)
+Interest expense21 37 90 106
+VMS impairment (1)
+— — 445 —
+Streamlined operating model (2)
+16 — 60 —
+Digital capabilities and productivity enhancements investment (3)
+27 19 100 61
+Adjusted EBIT$294 $183 $917 $769
+(1)Represents a noncash impairment charge related to the VMS business recorded in fiscal year 2023.
+(2)Represents restructuring and related costs, net for implementation of the streamlined operating model.
+(3)Represents expenses related to the company's digital capabilities and productivity enhancements investment.
+Media Relations
+corporate.communications@clorox.com
+Investor Relations
+investor.relations@clorox.com
+Page 12 of 15
+Condensed Consolidated Statements of Earnings
+Dollars in millions, except per share data
+Three months endedTwelve months ended
+06/30/202306/30/202206/30/202306/30/2022
+(Unaudited)(Unaudited)(Unaudited)
+Net sales$2,019 $1,801 $7,389 $7,107
+Cost of products sold1,157 1,133 4,481 4,562
+Gross profit862 668 2,908 2,545
+Selling and administrative expenses329 244 1,183 954
+Advertising costs211 207 734 709
+Research and development costs38 34 138 132
+Goodwill, trademark and other intangible asset impairments— — 445 —
+Interest expense21 37 90 106
+Other (income) expense, net26 17 80 37
+Earnings before income taxes237 129 238 607
+Income taxes56 25 77 136
+Net earnings181 104 161 471
+Less: Net earnings attributable to noncontrolling interests5 3 12 9
+Net earnings attributable to Clorox$176 $101 $149 $462
+Net earnings per share attributable to Clorox
+Basic net earnings per share$1.43 $0.81 $1.21 $3.75
+Diluted net earnings per share$1.42 $0.81 $1.20 $3.73
+Weighted average shares outstanding (in thousands)
+Basic123,823 123,230 123,589 123,113
+Diluted124,641 123,795 124,181 123,906
+Page 13 of 15
+Reportable Segment Information
+(Unaudited)
+Dollars in millions
+Net salesNet sales
+Three months endedTwelve months ended
+6/30/20236/30/2022
+% Change(1)
+6/30/20236/30/2022
+% Change(1)
+Health and Wellness (2)
+$651 $571 14 %$2,532 $2,427 4 %
+Household663 580 14 %2,098 1,984 6 %
+Lifestyle333 292 14 %1,338 1,253 7 %
+International305 294 4 %1,181 1,180 — %
+Corporate and Other (2)
+67 64 5 %240 263 (9)%
+Total$2,019 $1,801 12 %$7,389 $7,107 4 %
+Segment adjusted EBITSegment adjusted EBIT
+Three months endedTwelve months ended
+6/30/20236/30/2022
+% Change(1)
+6/30/20236/30/2022
+% Change(1)
+Health and Wellness (2)
+$176 $78 126 %$594 $381 56 %
+Household143 96 49 %308 234 32 %
+Lifestyle67 41 63 %284 280 1 %
+International15 17 (12)%89 97 (8)%
+Corporate and Other (2)
+(107)(49)118 %(358)(223)61 %
+Total$294 $183 61 %$917 $769 19 %
+Interest income 7 2 16 5
+Interest expense (21)(37)(90)(106)
+VMS impairment (3)
+— — (445)—
+Streamlined operating model (4)
+(16)— (60)—
+Digital capabilities and productivity enhancements investment (5)
+(27)(19)(100)(61)
+Earnings (losses) before income taxes$237 $129 84 %$238 $607 (61)%
+(1)Percentages based on rounded numbers.
+(2)As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The Vitamins, Minerals and Supplements business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company. Historical segment financial information presented has been recast to reflect this change.
+(3)Represents a noncash impairment charge of $445 related to the VMS business recorded in fiscal year 2023. As a result of the segment changes noted above, $433 and $12 was recast from the third quarter fiscal year 2023 interim reporting period for the Health and Wellness and International reportable segments, respectively.
+(4)Represents restructuring and related costs, net for implementation of the streamlined operating model of $16 and $60 for the three and twelve months ended June 30, 2023, respectively. As a result of the segment changes noted above, these amounts were recast from the fiscal year 2023 reporting period for Corporate and Other.
+(5)Represents expenses related to the company's digital capabilities and productivity enhancements investment of $27 and $100 for the three and twelve months ended June 30, 2023, respectively and $19 and $61 for the three and twelve months ended June 30, 2022, respectively. As a result of the segment changes noted above, these amounts were recast from the fiscal year 2023 reporting period for Corporate and Other.
+Page 14 of 15
+Condensed Consolidated Balance Sheets
+Dollars in millions
+6/30/20236/30/2022
+(Unaudited)
+ASSETS
+Current assets
+Cash and cash equivalents $367 $183
+Receivables, net 688 681
+Inventories, net 696 755
+Prepaid expenses and other current assets 77 106
+Total current assets 1,828 1,725
+Property, plant and equipment, net 1,345 1,334
+Operating lease right-of-use assets346 342
+Goodwill 1,252 1,558
+Trademarks, net 543 687
+Other intangible assets, net 169 197
+Other assets 462 315
+Total assets $5,945 $6,158
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current liabilities
+Notes and loans payable $50 $237
+Current operating lease liabilities87 78
+Accounts payable and accrued liabilities 1,659 1,469
+Income taxes payable121 —
+Total current liabilities 1,917 1,784
+Long-term debt 2,477 2,474
+Long-term operating lease liabilities310 314
+Other liabilities 825 791
+Deferred income taxes 28 66
+Total liabilities 5,557 5,429
+Stockholders’ equity
+Preferred stock— —
+Common stock 131 131
+Additional paid-in capital 1,245 1,202
+Retained earnings 583 1,048
+Treasury stock(1,246)(1,346)
+Accumulated other comprehensive net (loss) income (493)(479)
+Total Clorox stockholders’ equity 220 556
+Noncontrolling interests168 173
+Total stockholders’ equity388 729
+Total liabilities and stockholders’ equity $5,945 $6,158
+Page 15 of 15
+
+=== EXHIBIT 99 (2) ===
+EX-99.2
+3
+ex992-supplementalinformat.htm
+EX-99.2
+Document
+The Clorox Company
+Three months ended June 30, 2023
+Percentage change versus the year-ago period
+Reported
+(GAAP)
+Net Sales
+Growth/ (Decrease)
+Reported VolumeAcquisitions & DivestituresForeign Exchange Impact
+Price
+Mix and
+Other (1)
+Organic
+Sales
+Growth/ (Decrease)
+(Non-GAAP) (2)
+Organic
+Volume (3)
+Health and Wellness14%(2)%—%—%16%14%(2)%
+Household14(3)——1714(3)
+Lifestyle14(1)——1514(1)
+International4——(10)1414—
+Total Company (4)
+12%(2)%—%(2)%16%14%(2)%
+Twelve months ended June 30, 2023
+Percentage change versus the year-ago period
+Reported
+(GAAP)
+Net Sales
+Growth/ (Decrease)
+Reported VolumeAcquisitions & DivestituresForeign Exchange Impact
+Price
+Mix and
+Other (1)
+Organic
+Sales
+Growth/ (Decrease)
+(Non-GAAP) (2)
+Organic
+Volume (3)
+Health and Wellness4%(16)%—%—%20%4%(16)%
+Household6(7)——136(7)
+Lifestyle7(4)——117(4)
+International—(5)—(11)1611(5)
+Total Company (4)
+4%(10)%—%(2)%16%6%(10)%
+(1)This represents the net impact on net sales growth / (decrease) from pricing actions, mix and other factors.
+(2)Organic sales growth/ (decrease) is defined as net sales growth / (decrease) excluding the effect of any acquisitions and divestitures and foreign exchange rate changes. See “Non-GAAP Financial Information” below for reconciliation of organic sales growth/ (decrease) to net sales growth/ (decrease), the most directly comparable GAAP financial information.
+(3)Organic volume represents volume excluding the effect of any acquisitions and divestitures.
+(4)Total company includes Corporate and Other.
+(5)As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The VMS business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company.
+The Clorox Company
+Three Months Ended March 31, 2023
+Percentage change versus the year-ago period - As Recast (5)
+Reported
+(GAAP)
+Net Sales
+Growth/ (Decrease)
+Reported VolumeAcquisitions & DivestituresForeign Exchange Impact
+Price
+Mix and
+Other (1)
+Organic
+Sales
+Growth/ (Decrease)
+(Non-GAAP) (2)
+Organic
+Volume (3)
+Health and Wellness8%(17)%—%—%25%8%(17)%
+Household2(12)——142(12)
+Lifestyle15———1515—
+International1(7)—(13)2114(7)
+Total Company (4)
+6%(11)%—%(2)%19%8%(11)%
+Three Months Ended December 31, 2022
+Percentage change versus the year-ago period - As Recast (5)
+Reported
+(GAAP)
+Net Sales
+Growth/ (Decrease)
+Reported VolumeAcquisitions & DivestituresForeign Exchange Impact
+Price
+Mix and
+Other (1)
+Organic
+Sales
+Growth/ (Decrease)
+(Non-GAAP) (2)
+Organic
+Volume (3)
+Health and Wellness—%(19)%—%—%19%—%(19)%
+Household93——693
+Lifestyle2(6)——82(6)
+International(3)(8)—(12)179(8)
+Total Company (4)
+1%(10)%—%(3)%14%4%(10)%
+Three Months Ended September 30, 2022
+Percentage change versus the year-ago period - As Recast (5)
+Reported
+(GAAP)
+Net Sales
+Growth/ (Decrease)
+Reported VolumeAcquisitions & DivestituresForeign Exchange Impact
+Price
+Mix and
+Other (1)
+Organic
+Sales
+Growth/ (Decrease)
+(Non-GAAP) (2)
+Organic
+Volume (3)
+Health and Wellness (5)
+(3)%(21)%—%—%18%(3)%(21)%
+Household(4)(14)——10(4)(14)
+Lifestyle(3)(10)——7(3)(10)
+International(1)(4)—(9)128(4)
+Total Company (4)
+(4)%(15)%—%(2)%13%(2)%(15)%
+(1)This represents the net impact on net sales growth / (decrease) from pricing actions, mix and other factors.
+(2)Organic sales growth/ (decrease) is defined as net sales growth / (decrease) excluding the effect of any acquisitions and divestitures and foreign exchange rate changes. See “Non-GAAP Financial Information” below for reconciliation of organic sales growth/ (decrease) to net sales growth/ (decrease), the most directly comparable GAAP financial information.
+(3)Organic volume represents volume excluding the effect of any acquisitions and divestitures.
+(4)Total Company includes the VMS business.
+(5)During the fourth quarter of fiscal year 2023, the Vitamins, Minerals and Supplements (VMS) business, previously included in Health and Wellness was combined with Corporate and Other. Health and Wellness is now comprised of the Cleaning and Professional Products businesses.
+The Clorox Company
+Non-GAAP Financial Information
+Management believes that the presentation of organic sales growth / (decrease) is useful to investors because it excludes sales from any acquisitions and divestitures, which results in a comparison of sales only from the businesses that the company was operating throughout the relevant periods, and the impact of foreign exchange rate changes, which are out of the control of the company and management. However, organic sales growth / (decrease) may not be the same as similar measures provided by other companies due to potential differences in methods of calculation and items being excluded.
+The Clorox Company
+The following table provides a reconciliation of organic sales growth / (decrease) (non-GAAP) to net sales growth / (decrease) (GAAP), the most comparable GAAP measure:
+Three months ended June 30, 2023
+Percentage change versus the year-ago period
+Health and Wellness (1)
+HouseholdLifestyleInternational
+Total Company (2)
+Net sales growth / (decrease) (GAAP)14%14%14%4%12%
+Add: Foreign Exchange———102
+Add/(Subtract): Divestitures/Acquisitions—————
+Organic sales growth / (decrease) (non-GAAP)14%14%14%14%14%
+Twelve months ended June 30, 2023
+Percentage change versus the year-ago period
+Health and Wellness (1)
+HouseholdLifestyleInternational
+Total Company (2)
+Net sales growth / (decrease) (GAAP)4%6%7%—%4%
+Add: Foreign Exchange———112
+Add/(Subtract): Divestitures/Acquisitions—————
+Organic sales growth / (decrease) (non-GAAP)4%6%7%11%6%
+Three months ended March 31, 2023 - as recast (1)
+Percentage change versus the year-ago period
+Health and Wellness (1)
+HouseholdLifestyleInternational
+Total Company (2)
+Net sales growth / (decrease) (GAAP)8%2%15%1%6%
+Add: Foreign Exchange———132
+Add/(Subtract): Divestitures/Acquisitions—————
+Organic sales growth / (decrease) (non-GAAP)8%2%15%14%8%
+The Clorox Company
+Three months ended December 31, 2022 - as recast (1)
+Percentage change versus the year-ago period
+Health and Wellness (1)
+HouseholdLifestyleInternational
+Total Company (2)
+Net sales growth / (decrease) (GAAP)—%9%2%(3)%1%
+Add: Foreign Exchange———123
+Add/(Subtract): Divestitures/Acquisitions—————
+Organic sales growth / (decrease) (non-GAAP)—%9%2%9%4%
+Three months ended September 30, 2022 - as recast (1)
+Percentage change versus the year-ago period
+Health and Wellness (1)
+HouseholdLifestyleInternational
+Total Company (2)
+Net sales growth / (decrease) (GAAP)(3)%(4)%(3)%(1)%(4)%
+Add: Foreign Exchange———92
+Add/(Subtract): Divestitures/Acquisitions—————
+Organic sales growth / (decrease) (non-GAAP)(3)%(4)%(3)%8%(2)%
+(1)As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The VMS business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company.
+(2)Total company includes Corporate and Other.
+The Clorox Company
+Supplemental Unaudited Condensed Information – Gross Margin Drivers
+The table below provides details on the drivers of gross margin change versus the year-ago period.
+Driver
+Gross Margin Change vs. Prior Year (basis points)
+FY22FY23
+Q1Q2Q3Q4FYQ1Q2Q3Q4FY
+Cost Savings+90+80+100+160+110+180+170+150+210+180
+Price Changes+50+100+170+330+160+530+680+750+670+660
+Market Movement (commodities)-550-510-410-350-460-330-240-230-230-260
+Manufacturing & Logistics
+-470-640-570-290-490-350-100-120-140-180
+All other (1) (2) (3) (4)
+-210-270-50+150-100-140-190+40+50-40
+Change vs prior year-1,090-1,240-7600-780-110+320+590+560+360
+Gross Margin (%)37.1%33.0%35.9%37.1%35.8%36.0%36.2%41.8%42.7%39.4%
+(1)In Q1 and Q2 of fiscal year 2022, “All other” includes the positive impact from volume growth and mix and assortment.
+(2)In Q4 of fiscal year 2022, "All Other" includes the positive impact from lower trade promotion spending.
+(3)In Q1 of fiscal year 2023, "All other" includes the negative impact from lower shipment volumes.
+(4)In Q2 of fiscal year 2023, "All other" includes the negative impact from mix and assortment.
+The Clorox Company
+Supplemental Unaudited Condensed Information – Cash Flow
+For the quarter ended June 30, 2023
+Capital expenditures for the fourth quarter were $84 million versus $79 million in the year-ago quarter (Fiscal year 2023 = $228 million).
+Depreciation and amortization expense for the fourth quarter was $62 million versus $57 million in the year-ago quarter (Fiscal year 2023 = $236 million).
+Net cash provided by operations in the fourth quarter was $430 million, or 21.3% of net sales (Fiscal year 2023 = $1,158 million, or 15.7% of net sales).
+Supplemental Unaudited Condensed Information – Free Cash Flow
+Fiscal Year Free Cash Flow Reconciliation
+Dollars in Millions and percentages based on rounded numbers
+Fiscal
+year
+2023
+Fiscal
+year
+2022
+Net cash provided by operations – GAAP$1,158$786
+Less: Capital expenditures$228$251
+Free cash flow – non-GAAP (1)
+$930$535
+Free cash flow as a percentage of net sales – non-GAAP (1)
+12.6%7.5%
+Net sales$7,389$7,107
+(1)In accordance with the SEC's Regulation G, this schedule provides the definition of certain non-GAAP measures and the reconciliation to the most closely related GAAP measure. Management uses free cash flow and free cash flow as a percentage of net sales to help assess the cash generation ability of the business and funds available for investing activities, such as acquisitions, investing in the business to drive growth and financing activities, including debt payments, dividend payments and stock repurchases. Free cash flow does not represent cash available only for discretionary expenditures since the Company has mandatory debt service requirements and other contractual and non-discretionary expenditures. In addition, free cash flow may not be the same as similar measures provided by other companies due to potential differences in methods of calculation and items being excluded. These non-GAAP financial measures should not be considered in isolation or as a substitute for the comparable GAAP measures and should be read in connection with the company’s consolidated financial statements presented in accordance with GAAP.
+The Clorox Company
+Supplemental Unaudited Reconciliation of Earnings Before Income Taxes to EBIT (1)(3) and Adjusted EBIT (2)(3)
+Dollars in millions and percentages based on rounded numbers
+FY 2021FY 2022FY 2023
+Q1Q2Q3Q4FYQ1Q2Q3Q4FYQ1Q2Q3Q4FY
+9/30/2012/31/203/31/216/30/216/30/219/30/2112/31/213/31/226/30/226/30/229/30/2212/31/223/31/236/30/236/30/23
+Earnings (losses) before income taxes$526$332-$59$101$900$185$93$200$129$607$116$130-$245$237$238
+Interest income(1)(1)(1)(2)(5)(1)(1)(1)(2)(5)(2)(3)(4)(7)(16)
+Interest expense2524252599252321371062223242190
+EBIT (1)(3)
+$550$355-$35$124$994$209$115$220$164$708$136$150-$225$251$312
+EBIT margin (1)(3)
+28.7%19.3%-2.0%6.9%13.5%11.6%6.8%12.2%9.1%10.0%7.8%8.7%-11.7%12.4%4.2%
+VMS impairment (4)
+——329—329———————445—445
+Professional Products supplier charge (5)
+———2828——————————
+Saudi JV acquisition gain (6)
+(82)———(82)——————————
+Streamlined operating model (7)
+——————————194211660
+Digital capabilities and productivity enhancements investment (8)
+—————121515196120252827100
+Adjusted EBIT – non-GAAP (2)(3)
+$468$355$294$152$1,269$221$130$235$183$769$175$179$269$294$917
+Adjusted EBIT margin (2)(3)
+24.4%19.3%16.5%8.4%17.3%12.2%7.7%13.0%10.2%10.8%10.1%10.4%14.0%14.6%12.4%
+Net sales$1,916$1,842$1,781$1,802$7,341$1,806$1,691$1,809$1,801$7,107$1,740$1,715$1,915$2,019$7,389
+(1)EBIT (a non-GAAP measure) represents earnings (losses) before income taxes (a GAAP measure), excluding interest income and interest expense, as reported above. EBIT margin is the ratio of EBIT to net sales.
+(2)Adjusted EBIT (a non-GAAP measure) represents earnings (losses) before income taxes (a GAAP measure), excluding interest income, interest expense and other significant items that are
+nonrecurring or unusual (such as asset impairments, charges related to the streamlined operating model, charges related to the digital capabilities and productivity enhancements investment, significant
+losses/(gains) related to acquisitions and other nonrecurring or unusual items as reported above) Adjusted EBIT margin is the ratio of adjusted EBIT to net sales.
+(3)In accordance with the SEC's Regulation G, this schedule provides the definition of certain non-GAAP measures and the reconciliation to the most closely related GAAP measure. Management believes the presentation of EBIT, EBIT margin, adjusted EBIT and adjusted EBIT margin provides useful additional information to investors about trends in the company's operations and is useful for comparability of performance over time. These non-GAAP financial measures should not be considered in isolation or as a substitute for the comparable GAAP measures. In addition, these non-GAAP financial measures may not be the same as similar measures provided by other companies due to potential differences in methods of calculation and items being excluded. They should be read in connection with the company’s consolidated financial statements presented in accordance with GAAP.
+(4)Reflects goodwill and trademarks impairment charges recorded during the third quarter of fiscal year 2021 and third quarter of fiscal year 2023 related to the VMS business. Refer to the Non-GAAP Financial Information within the earnings release for further discussion.
+(5)Represents noncash charges of $28 on investments and related arrangements made with a Professional Products business supplier.
+(6)Represents an $82 noncash net gain from the remeasurement of the Company’s previously held investment in its Saudi joint venture.
+(7)Reflects the restructuring and related costs, net incurred by the company for implementation of the streamlined operating model. These expenses were primarily attributable to employee-related costs and other associated costs. Refer to the Non-GAAP Financial Information within the earnings release for further discussion.
+(8)Reflects the operating expenses incurred by the company related to its digital capabilities and productivity enhancements investment. The majority of these expenses relate to external consulting fees. The remaining expenses relate to internal IT project management and supporting personnel costs and other costs. Refer to the Non-GAAP Financial Information within the earnings release for further discussion.
+The Clorox Company
+Supplemental Unaudited Reconciliation of Adjusted Earnings Per Share (6)(8) and Adjusted Effective Tax Rate (7)(8)
+(Dollars in millions except per share data)
+Diluted earnings per shareEffective tax rate
+Three months ended June 30Three Months Ended June 30
+20232022% Change20232022
+As reported (GAAP)$1.42$0.8175%23.8 %19.0 %
+Streamlined operating model (2)
+$0.09—0.1 %—
+Digital capabilities and productivity enhancements investment (3)
+0.160.120.1 %0.6 %
+As adjusted (Non-GAAP) (6)(7)(8)
+$1.67$0.9380%24.0%19.6%
+Diluted earnings per shareEffective tax rate
+Twelve Months Ended June 30Twelve Months Ended June 30
+20232022% Change20232022
+As reported (GAAP)$1.20$3.73(68)%32.4 %22.4%
+VMS impairment (1)
+2.91—(8.9)%—
+Streamlined operating model (2)
+0.37—0.0 %—
+Digital capabilities and productivity enhancements investment (3)
+0.610.370.1 %0.1 %
+As adjusted (Non-GAAP) (6)(7)(8)
+$5.09$4.1024%23.6%22.5%
+Full Year 2024 Outlook (Estimated Range)
+Diluted earnings per share
+LowHigh
+As estimated (GAAP)$4.65$4.95
+Streamlined operating model (4)
+0.250.25
+Digital capabilities and productivity enhancements investment (5)
+0.700.70
+As adjusted (Non-GAAP) (6)(7)(8)
+$5.60$5.90
+(1)During the year ended June 30, 2023, noncash impairment charges of goodwill and trademarks were recorded of $445 ($362 after tax) related to the VMS business.
+(2)During the three and twelve months ended June 30, 2023, the company incurred approximately $16 ($11 after tax) and $60 ($45 after tax), respectively, of restructuring and related costs, net for implementation of the streamlined operating model. Refer to the Non-GAAP Financial Information within the fourth quarter of fiscal year 2023 earnings release for further discussion.
+(3)During the three and twelve months ended June 30, 2023, the company incurred approximately $27 ($21 after tax) and $100 ($76 after tax), respectively,and during the three and twelve months ended June 30, 2022, the company incurred approximately $19 ($15 after tax) and $61 ($47 after tax), respectively, of operating expenses related to its digital capabilities and productivity enhancements investment. Refer to the Non-GAAP Financial Information within the fourth quarter of fiscal year 2023 earnings release for further discussion.
+(4)In FY24, the company expects to incur approximately $30-$40 ($23-$30 after tax) of restructuring and related costs, net for implementation of the streamlined operating model.
+(5)In FY24, the company expects to incur approximately $100-$120 ($76-$91 after tax) of operating expenses related to its digital capabilities and productivity enhancements investment.
+(6)Adjusted EPS is defined as diluted earnings per share that excludes or has otherwise been adjusted for significant items that are nonrecurring or unusual. The income tax effect on non-GAAP items is calculated based upon the tax laws and statutory income tax rates applicable in the tax jurisdiction(s) of the underlying non-GAAP adjustment.
+(7)Adjusted ETR is defined as the effective tax rate that excludes or that has otherwise been adjusted for significant items that are nonrecurring or unusual.
+(8)Adjusted EPS and adjusted ETR are supplemental information that management uses to help evaluate the company's historical and prospective financial performance on a consistent basis over time. Management believes that by adjusting for certain items affecting comparability of performance over time, such as asset impairments, charges related to the streamlined operating model, charges related to the digital capabilities and productivity enhancements investment, significant losses/(gains) related to acquisitions and other nonrecurring or unusual items, investors and management are able to gain additional insight into the company's underlying operating performance on a consistent basis over time. However, adjusted EPS and adjusted ETR may not be the same as similar measures provided by other companies due to potential differences in methods of calculation or differences in which items are incorporated into these adjustments.
+The Clorox Company
+Supplemental Recast of Net Sales and Earnings (Losses) Before Income Taxes to Segment Adjusted Earnings (Losses) Before Interest and Income Taxes for Fiscal Year 2023 (1)(2)
+Dollars in millions
+Net sales (1)
+Q1Q2Q3Q4Fiscal Year
+SegmentAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs Reported
+Health and Wellness (2)
+$712 $657 $635 $577 $707 $647 $651 $2,532
+Household423 423 462 462 550 550 663 $2,098
+Lifestyle 320 320 332 332 353 353 333 $1,338
+International285 285 286 286 305 305 305 $1,181
+Corporate and Other (3)
+— 55 — 58 — 60 67 $240
+Total$1,740 $1,740 $1,715 $1,715 $1,915 $1,915 $2,019 $7,389
+Segment Adjusted Earnings (Losses) Before Interest and Income Taxes (1)(3)
+Q1Q2Q3Q4Fiscal Year
+SegmentAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs Reported
+Health and Wellness (2)
+$115 $133 $103 $124 $(290)$161 $176 $594
+Household22 22 44 44 99 99 143 308
+Lifestyle60 60 74 74 83 83 67 284
+International23 23 24 24 15 27 15 89
+Corporate and Other (3)
+(104)(63)(115)(87)(152)(101)(107)$(358)
+Total$116 $175 $130 $179 $(245)$269 $294 $917
+Interest income— 2 — 3 — 4 7 16
+Interest expense— (22)— (23)— (24)(21)(90)
+VMS impairment (3)
+— — — — — (445)— (445)
+Streamlined operating model (3)
+— (19)— (4)— (21)(16)(60)
+Digital capabilities and productivity enhancements investment (3)
+— (20)— (25)— (28)(27)(100)
+Earnings (losses) before income taxes$116 $116 $130 $130 $(245)$(245)$237 $238
+(1)Unaudited
+(2)As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The VMS business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company.
+(3)Refer to the Non-GAAP Financial Information within the earnings release for further discussion.
+The Clorox Company
+Supplemental Recast of Net Sales and Earnings (Losses) Before Income Taxes to Segment Adjusted Earnings (Losses) Before Interest and Income Taxes for Fiscal Year 2022 (1)(2)
+Dollars in millions
+Net sales (1)
+Q1Q2Q3Q4Fiscal Year
+SegmentAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs Recast
+Health and Wellness (2)
+$745 $680 $648 $579 $662 $597 $635 $571 $2,690 $2,427
+Household442 442 423 423 539 539 580 580 1,984 1,984
+Lifestyle331 331 324 324 306 306 292 292 1,253 1,253
+International288 288 296 296 302 302 294 294 1,180 1,180
+Corporate and Other (3)
+— 65 — 69 — 65 — 64 — 263
+Total$1,806 $1,806 $1,691 $1,691 $1,809 $1,809 $1,801 $1,801 $7,107 $7,107
+Segment Adjusted Earnings (Losses) Before Interest and Income Taxes (1)(3)
+Q1Q2Q3Q4Fiscal Year
+SegmentAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs Recast
+Health and Wellness (2)
+$105 $123 $56 $79 $84 $101 $55 $78 $300 $381
+Household36 36 10 10 92 92 96 96 234 234
+Lifestyle93 93 80 80 66 66 41 41 280 280
+International30 30 19 19 31 31 17 17 97 97
+Corporate and Other (3)
+(79)(61)(72)(58)(73)(55)(80)(49)(304)(223)
+Total$185 $221 $93 $130 $200 $235 $129 $183 $607 $769
+Interest income— 1 — 1 — 1 — 2 — 5
+Interest expense— (25)— (23)— (21)— (37)— (106)
+Digital capabilities and productivity enhancements investment (3)
+— (12)— (15)— (15)— (19)— (61)
+Earnings (losses) before income taxes$185 $185 $93 $93 $200 $200 $129 $129 $607 $607
+(1)Unaudited
+(2)As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The VMS business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company.
+(3)Refer to the Non-GAAP Financial Information within the earnings release for further discussion.
+The Clorox Company
+Supplemental Recast of Net Sales and Earnings (Losses) Before Income Taxes to Segment Adjusted Earnings (Losses) Before Interest and Income Taxes for Fiscal Year 2021 (1)(2)
+Dollars in millions
+Net sales (1)
+Q1Q2Q3Q4Fiscal Year
+SegmentAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs Recast
+Health and Wellness (2)
+$813 $734 $817 $747 $680 $610 $670 $599 $2,980 $2,690
+Household500 500 411 411 510 510 560 $560 1,981 1,981
+Lifestyle318 318 317 317 293 293 290 $290 1,218 1,218
+International285 285 297 297 298 298 282 282 1,162 1,162
+Corporate and Other (3)
+— 79 — 70 — 70 — 71 — 290
+Total$1,916 $1,916 $1,842 $1,842 $1,781 $1,781 $1,802 $1,802 $7,341 $7,341
+Segment Adjusted Earnings (Losses) Before Interest and Income Taxes (1)(3)
+Q1Q2Q3Q4Fiscal Year
+SegmentAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs RecastAs ReportedAs Recast
+Health and Wellness (2)
+$251 $267 $247 $275 $(183)$163 $(10)$43 $305 $748
+Household109 109 60 60 97 97 109 109 $375 375
+Lifestyle102 102 89 89 68 68 61 61 $320 320
+International124 42 30 30 30 30 17 17 $201 119
+Corporate and Other (2)
+(60)(52)(94)(99)(71)(64)(76)(78)(301)(293)
+Total$526 $468 $332 $355 $(59)$294 $101 $152 $900 $1,269
+Interest income
+— 1 — 1 — 1 — 2 — 5
+Interest expense— (25)— (24)— (25)— (25)— (99)
+VMS Impairment (3)
+— — — — (329)— — (329)
+Professional Products supplier charge (3)
+— — — — — — — (28)— (28)
+Saudi JV acquisition gain (3)
+— 82 — — — — — — — 82
+Earnings (losses) before income taxes$526 $526 $332 $332 $(59)$(59)$101 $101 $900 $900
+(1)Unaudited
+(2)As of the fourth quarter of fiscal year 2023, the Health and Wellness reportable segment is composed of the Cleaning and Professional Products businesses. The VMS business, previously within Health and Wellness, is now included in Corporate and Other and reported within Total Company.
+(3)Refer to the Non-GAAP Financial Information within the earnings release for further discussion.

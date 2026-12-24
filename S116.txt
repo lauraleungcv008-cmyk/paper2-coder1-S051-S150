@@ -1,0 +1,270 @@
+S116
+SUNPOWER CORP
+2010-02-16
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d8k.htm
+
+FORM 8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of the
+
+Securities Exchange Act of 1934
+
+Date of report (Date of earliest event reported):
+February 11, 2010
+
+SUNPOWER CORPORATION
+
+(Exact Name of Registrant as
+Specified in Charter)
+
+Delaware
+
+001-34166
+
+94-3008969
+
+(State or Other Jurisdiction
+
+of Incorporation)
+
+(Commission File No.)
+
+(I.R.S. Employer
+
+Identification No.)
+
+3939 North First Street, San Jose,
+California 95134
+
+(Address of Principal Executive Offices) (Zip Code)
+
+Registrants telephone number, including area code:
+
+(408) 240-5500
+
+N/A
+
+(Former Name or Former Address, if Changed Since Last Report)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under
+any of the following provisions:
+
+¨
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+¨
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+¨
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+¨
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Item 1.01.
+
+Entry into a Material Definitive Agreement
+
+On February 11, 2010, SunPower Corporation, a Delaware corporation (SunPower), entered into a Share Purchase Agreement (the Share Purchase Agreement) with SunRay Malta
+Holdings Limited, a company organized under the laws of Malta (SunRay), and the shareholders of SunRay named therein, under which SunPower agreed to purchase all issued share capital of SunRay. As a result of this transaction, SunRay
+will become a wholly-owned subsidiary of SunPower. The summary of material terms of the Share Purchase Agreement set forth below does not purport to be complete, and is qualified in its entirety by the copy of the Share Purchase Agreements attached
+as Exhibit 2.1 hereto, which is incorporated herein by reference.
+
+The Share Purchase Agreement provides that, subject to the
+terms and conditions set forth therein, SunPower will acquire all of the issued share capital of SunRay for $277 million, subject to a working capital adjustment described in the Share Purchase Agreement. The portion of the purchase price allocated
+to the Class A shareholders, Class B shareholders and certain non-management Class C shareholders (approximately $244 million in total assuming no adjustments to the purchase price) will be paid by SunPower with approximately $216 million in
+cash and approximately $28 million in either cash or a letter of credit, and the portion of the purchase price allocated to SunRays Class C management shareholders will be paid with a combination of approximately $19 million in cash and
+approximately $14 million in promissory notes issued by SunPower North America, LLC, a subsidiary of SunPower, and guaranteed by SunPower. In certain circumstances if the closing is delayed, potential interest payments may also become payable to the
+Class A and Class B shareholders of SunRay, as described below. SunPower has also agreed to repay up to approximately 28 million of SunRays debt, plus any accrued interest, expenses and fees thereon, at closing. In addition to
+this debt, approximately 147 million of debt of SunRay and its subsidiaries, including project-related debt, will remain outstanding after the closing.
+
+Approximately $32 million of the purchase price payable to certain principal shareholders of SunRay will be held in escrow for up to two years following the closing, and be subject to potential
+indemnification claims that may be made by SunPower during that period. SunPower has agreed to fund approximately $4 million of this escrow with promissory notes issued by SunPower North America, LLC. SunPower has the option to fund the remaining
+$28 million in cash or with an interest bearing letter of credit issued by a qualified bank in favor of the escrow agent for the benefit of SunRays Class A and Class B shareholders. The funds in escrow, less any amounts relating to paid
+or pending claims, will be released two years following the closing of the transaction. Total cash payable by SunPower at closing, assuming no adjustment to the purchase price, will be $235 million if the escrow is funded with a letter of credit or
+approximately $263 million if it is funded with cash.
+
+The promissory notes to be issued to SunRays management
+shareholders, including the promissory notes to be placed in escrow, have been structured to provide a retention incentive. All of the promissory notes will provide that if the management shareholders employment is terminated after the closing
+of the transaction by SunPower for cause or by the management shareholder without good reason, the amounts then remaining under the promissory notes will be cancelled. In general, the risk of cancellation of most of these
+notes will lapse as to one-half of the principal amount on the date that is either six or nine months after the closing, depending upon the note, and as to the other half on the date that is either twelve or eighteen months after the closing.
+
+Concurrently with the execution of the Share Purchase Agreement, and in consideration thereof, each principal shareholder
+entered into a non-competition agreement in favor of SunPower, whereby they agreed not to compete with the SunRay business for specified periods of time after the closing of the transaction. Also concurrently with the execution of the Share Purchase
+Agreement, and in consideration thereof, certain management of SunRay entered into employment agreements with subsidiaries of SunPower, which agreements will become effective upon the closing of the transaction.
+
+The parties have made customary representations and warranties in the Share Purchase Agreement and are subject to customary pre-closing
+covenants. The transaction is subject to customary closing conditions. If conditions to closing are otherwise satisfied, SunPower has the option to delay the closing of the transaction until no later than March 26, 2010. If SunPower exercises
+this option and the closing is delayed past February 28, 2010, SunPower will pay interest to the Class A and Class B shareholders of SunRay on the purchase price payable with respect to their shares and will assume many of the risks of
+ownership of SunRay pending the closing of the transaction. In particular, SunPower will no longer be able to assert certain of the closing conditions in its favor, including, among others, the closing conditions relating to the continuing accuracy
+of SunRays representations and warranties and the occurrence of a material adverse effect; if the transaction closes, SunPower will be responsible for any taxes imposed on SunRay during the delay period; and SunPower will not be indemnified
+for breaches of SunRays representations and warranties that occur during the delay period.
+
+****
+
+The Share Purchase Agreement contains representations and warranties made by SunPower,
+SunRay and all of the shareholders of SunRay name therein to, and solely for the benefit of, each other. The assertions embodied in the representations and warranties of SunRay contained in the Share Purchase Agreement are qualified by information
+in a confidential disclosure schedule provided by SunRay to SunPower in connection with the signing of the Share Purchase Agreement. While SunPower does not believe that this disclosure schedule contains information that the securities laws require
+the parties to publicly disclose other than information that has already been so disclosed, they do contain information that modifies, qualifies and creates exceptions to the representations and warranties of SunRay set forth in the Share Purchase
+Agreement. You should not rely on the representations and warranties in the Share Purchase Agreement as characterizations of the actual state of facts about SunPower, SunRay or the SunRay shareholders, since they were only made as of the date of the
+Share Purchase Agreement and, with respect to SunRays representations and warranties, are modified in important part by the underlying disclosure schedules. Moreover, certain representations and warranties in the Share Purchase Agreement were
+used for the purpose of allocating risk between SunPower and SunRay rather than establishing matters as facts. In addition, information concerning the subject matter of the representations and warranties may have changed since the date of the Share
+Purchase Agreement, which subsequent information may or may not be fully reflected in the companies public disclosures. SunPower agrees to provide supplementally a copy of any omitted schedule or exhibit to the SEC upon its request.
+
+Item 7.01.
+
+Regulation FD Disclosure
+
+On February 11, 2010, SunPower issued a press release announcing the signing of the definitive Share Purchase Agreement. A copy of the press release is furnished herewith as Exhibit 99.1.
+
+The information furnished under this Item 7.01 and Exhibit 99.1 to this Current Report on Form 8-K shall not be deemed
+filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, nor shall such information be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, except as shall be
+expressly set forth by specific reference in such filing.
+
+Item 9.01
+
+Financial Statements and Exhibits
+
+(d)
+
+Exhibits
+
+Exhibit
+
+No.
+
+Description
+
+2.1
+
+Share Purchase Agreement, dated as of February 11, 2010, by and among the Registrant, SunRay Malta Holdings Limited and the shareholders of SunRay Malta Holdings Limited named
+therein.
+
+99.1
+
+Press Release dated February 11, 2010
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf
+by the undersigned hereunto duly authorized.
+
+Date: February 16, 2010
+
+SunPower Corporation
+
+By:
+
+/s/ Dennis Arriola
+
+Name:
+
+Dennis Arriola
+
+Title:
+
+Chief Financial Officer
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+3
+dex991.htm
+PRESS RELEASE
+Press Release
+Exhibit 99.1
+FOR IMMEDIATE RELEASE
+SunPower Investor Contact:
+Media Contacts:
+Bob Okunski
+Ingrid Ekstrom, SunPower Corp.
++1-408-240-5447
++1-510-260-8368
+Bob.Okunski@sunpowercorp.com
+Ingrid.Ekstrom@sunpowercorp.com
+Seán Murphy, SunRay Renewable Energy
++44-7872-602-911 (Mob)
++44-207-284-6000 (Office)
+sean.murphy@sunrayrenewable.com
+SunPower Announces Agreement to Acquire SunRay
+More Than 1,200 Megawatts to Be Added to Project Pipeline in
+Europe and Middle East
+SAN JOSE, Calif. – February 11, 2010 – SunPower Corp. (NASDAQ: SPWRA, SPWRB) today announced
+that it has signed a definitive agreement to acquire SunRay Renewable Energy, a leading European solar power plant developer with offices in Europe and the Middle East, including a principal project office in Rome. SunPower will acquire SunRay from
+its shareholders, which includes its management and Denham Capital. Upon closing the transaction, SunPower will acquire a project pipeline of solar photovoltaic (PV) projects totaling more than 1,200 megawatts (MW) in Italy, France, Israel, Spain,
+the United Kingdom and Greece. The pipeline consists of projects in various stages of development. SunRay’s power plant development and project finance team consists of approximately 70 employees.
+“SunRay has a proven track record of developing bankable solar power plants in a complex environment,” said Howard Wenger, president of
+SunPower’s utilities and power plants business group. “This acquisition is consistent with our long-term company strategy to develop a strong brand and complementary channels to market. SunRay’s exceptional team and pipeline will add
+to our significant internal investment in North American power plant development. It also complements our European engineering, procurement and construction business that serves a broad range of development partners.”
+“SunRay has developed an impressive pipeline of utility scale projects throughout Europe,” continued Wenger. “We congratulate SunRay on
+receiving the European Solar Deal of the Year award today from Project Finance magazine for the largest solar PV power plant financed in 2009, the 24 MW Montalto power plant in Italy, which launched SunPower’s relationship with SunRay.
+This acquisition further demonstrates our confidence in the Italian market and regulatory environment, and will accelerate the growth of our European and Middle Eastern power plant business.”
+“Our experience working with SunPower on Montalto and several other power plants in Italy convinced us
+that SunRay will be joining the global solar technology, performance and quality leader for solar power plants,” said Yoram Amiga, CEO of SunRay Group. “Our combined experience globally will allow us to offer our customers reliable energy
+delivery at competitive prices. Denham has been a great partner, providing both capital and advice at an important stage in our company’s development. We are pleased to have worked with them.”
+“The SunRay Renewables team has proven itself unparalleled in its ability to develop, finance and construct world class solar projects,” said
+Scott Mackin, partner in Denham Capital. “The marriage of that team with the superior technology of SunPower will create a formidable platform of new, socially and environmentally responsible and highly efficient solar PV projects in many
+countries around the world. We are delighted to have supported the initial development of SunRay’s portfolio, including the initial phase of the award-winning Montalto project, the largest in Italy. This project was completed in
+partnership with SunPower, and we are confident that the two firms will continue to expand on their success together.”
+“SunRay has
+a strong pipeline in Italy, with several power plants already permitted for delivery in 2010,” said Gian Maria Ferrero, vice president of SunPower’s Europe, Middle East and Africa utilities and power plants business unit. “Italy has
+demonstrated sustainable, strong growth in both rooftop and ground-mounted solar systems, bringing new jobs to the market and private investment into new power resources without the need for major new transmission investment. The growth of the
+Italian market has validated our prior acquisition of Solar Solutions, now SunPower Italia. SunPower and SunRay will seek to build on our success throughout Southern Europe and into the Middle East and Africa as demand for new power resources
+increases.”
+The total consideration for the acquisition is approximately $277 million, including $235 million in cash and $42 million in
+a letter of credit and promissory notes. SunPower has sufficient cash to close the transaction and does not intend to raise equity capital to finance the acquisition. The company will provide specific financial guidance regarding the positive
+impacts of the transaction during its fourth quarter and fiscal year 2009 earnings conference call in March. The parties anticipate closing the transaction, which is subject to customary closing conditions, in the first half of 2010.
+J.P. Morgan Securities Inc. is acting as exclusive financial advisor to SunPower with regard to this transaction and provided a fairness opinion regarding
+the acquisition to its board of directors.
+About SunPower
+Founded in 1985, SunPower Corp. (Nasdaq: SPWRA, SPWRB) designs, manufactures and delivers the planet’s most powerful solar technology broadly available today. Residential, business, government and
+utility customers rely on the company’s experience and proven results to maximize return on investment. With headquarters in San Jose, Calif., SunPower has offices in North America, Europe, Australia and Asia. For more information, visit
+www.sunpowercorp.com.
+About SunRay
+SunRay Renewable Energy is an energy company – an independent solar power producer – with broad skills across the photovoltaic project development value chain. SunRay has built an
+internationally scalable project development platform which includes engineering, legal and project finance capability. It focuses on utility-scale projects in Southern European countries, using a community-based development model to ensure that its
+plants are adapted to local community needs. SunRay has a strategic partnership with Denham Capital, a global private equity firm, to develop utility-scale solar projects. SunRay has offices in Malta, Italy, Greece, France, Spain, Israel and the
+United Kingdom. For more information, visit www.sunrayrenewable.com
+About Denham
+Denham Capital is a leading global private equity firm, with offices in Boston, Houston, Short Hills, São Paulo and London. With approximately $4.3
+billion of invested and committed capital, Denham makes direct investments in all segments of the energy and commodities value chain, including oil and gas, mining, timber, power, carbon assets and energy-related infrastructure and services. The
+firm invests globally, with investments currently in the US, Canada, South America, Europe, Russia/CIS, Asia and Australia, and across all parts of the capital structure and all stages of the corporate and asset lifecycle, from development projects
+to mature, operating businesses. For more information about Denham Capital, visit www.denhamcapital.com. Denham Capital does not provide
+investment advisory services to the public.
+Forward-Looking Statements
+This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking
+statements are statements that do not represent historical facts and may be based on underlying assumptions. The company uses words and phrases such as “to be added,” “will,” “pipeline,” “accelerate,”
+“growth,” “sustainable,” “demand,” “intend,” “guidance,” and “anticipate” to identify forward-looking statements in this press release, including forward-looking statements
+regarding: (a) the timing of the closing of the acquisition, (b) project pipeline that could ultimately be developed; (c) timing of projects to be completed; (d) growth of the combined company’s project development
+business worldwide; (e) being able to offer reliable energy delivery and healthy returns at competitive pricing; (f) market conditions in Italy, Southern Europe, the Middle East and Africa; (g) SunPower’s plans to finance the
+acquisition; and (h) the potential for the transaction to be have a positive impact. Such forward-looking statements are based on information available to the company as of the date of this release and involve a number of risks and
+uncertainties, some beyond the company’s control, that could cause actual results to differ materially from those anticipated by these forward-looking statements, including risks and uncertainties such as: (i) the satisfaction of
+closing conditions and the possibility that the transaction may not be completed, (ii) potential difficulties associated with integrating the combined businesses, (iii)) availability of land, government permits and financing for projects in the
+acquired pipeline; (iv) the company’s ability to obtain and maintain an adequate supply of raw materials and components, as well as the price it pays for such items; (v) general business and economic conditions, including seasonality
+of the industry; (vi) growth trends in the solar power industry; (vii) the continuation of governmental and related economic incentives promoting the use of solar power, particularly in Europe and other geographies within the acquired
+pipeline; (viii) the improved availability of third-party financing arrangements for the company’s customers; (ix) construction difficulties or potential delays, including permitting and transmission access and upgrades; and
+(x) other risks described in the company’s Annual Report on Form 10-K for the year ended December 28, 2008, its Quarterly Report on Form 10-Q for the quarter ended September 27, 2009, and other filings with the Securities and
+Exchange Commission. These forward-looking statements should not be relied upon as representing the company’s views as of any subsequent date, and the company is under no obligation to, and expressly disclaims any responsibility to, update
+or alter its forward-looking statements, whether as a result of new information, future events or otherwise.
+SunPower is a registered
+trademark of SunPower Corp. All other trademarks are the property of their respective owners.
+# # #

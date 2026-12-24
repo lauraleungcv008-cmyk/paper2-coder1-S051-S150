@@ -1,0 +1,447 @@
+S091
+HeartWare International, Inc.
+2013-12-02
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d638001d8k.htm
+
+FORM 8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 8-K
+
+CURRENT REPORT
+
+Pursuant
+to Section 13 or 15(d)
+
+of the Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported): December 1, 2013
+
+HEARTWARE INTERNATIONAL, INC.
+
+(Exact name of registrant as specified in its charter)
+
+Delaware
+
+001-34256
+
+26-3636023
+
+(State or other jurisdiction
+
+of incorporation)
+
+(Commission
+
+File Number)
+
+(I.R.S. Employer
+
+Identification No.)
+
+205 Newbury Street, Suite 101
+
+Framingham, MA
+
+01701
+
+(Address of principal executive offices)
+
+(Zip Code)
+
+Registrants telephone number, including area code: (508) 739-0950
+
+N/A
+
+(Former name or
+former address, if changed since last report)
+
+Check the
+appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+¨
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+¨
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+¨
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+¨
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Item 1.01
+
+Entry into a Material Definitive Agreement.
+
+Agreement and Plan of Merger
+
+On December 1, 2013, HeartWare International, Inc., a Delaware corporation (HeartWare), entered into an Agreement
+and Plan of Merger (the Merger Agreement) with Chronos Merger Sub Inc., a Delaware corporation and indirect wholly-owned subsidiary of HeartWare (Merger Sub), CircuLite, Inc., a Delaware corporation (CircuLite),
+and Shareholder Representative Services LLC, a Colorado limited liability company, as the CircuLite securityholder representative (the Securityholder Representative), pursuant to which HeartWare acquired CircuLite (the
+Closing). At the effective time of the merger, Merger Sub merged with and into CircuLite (the Merger) with CircuLite surviving the Merger as an indirect wholly-owned subsidiary of HeartWare, and all of the issued and
+outstanding shares of CircuLite capital stock (other than any shares of capital stock held by CircuLite or its subsidiary immediately before the effective time of the Merger and any dissenting shares of CircuLite capital stock) automatically
+converted into the right to receive an upfront payment and certain contingent merger consideration, in accordance with the terms of the Merger Agreement, as summarized below.
+
+Merger Consideration
+
+In
+connection with the Closing, HeartWare paid $30 million consisting of approximately $18 million in shares of HeartWare common stock, par value $0.001 per share (the Common Stock), equal to approximately 230,000 shares of Common Stock
+(the Closing Payment), and approximately $12 million in cash to repay outstanding CircuLite indebtedness and certain transaction expenses. In accordance with the terms of the Merger Agreement, a volume weighted average of the per share
+prices of Common Stock during the 60 consecutive trading days ending on (and including) November 27, 2013 was used to determine the number of shares of Common Stock issued in connection with the Closing.
+
+Contingent Merger Consideration
+
+In addition to the Closing Payment, CircuLite securityholders may be entitled to receive additional shares of Common Stock (or cash, in certain
+cases, at HeartWares discretion) upon the achievement of specified performance milestones (the Contingent Payments).
+
+Surgical System Relaunch Milestone Payment
+
+HeartWare will make a one-time milestone payment to CircuLite securityholders of up to $20 million (the Relaunch Milestone
+Payment), to be paid in shares of Common Stock, on or prior to the 20th business day following the date upon which HeartWare (or any of its subsidiaries) has received approval from the required governmental authorities to recommence sales on
+an unrestricted basis (in the same manner as approved prior to its suspension) in the European Union of the CircuLite Synergy System (as defined in the Merger Agreement).
+
+ITS Milestone Payment
+
+HeartWare will make a one-time milestone payment to CircuLite securityholders of up to $75 million (the ITS Milestone Payment), to
+be paid in shares of Common Stock or cash (or any combination of shares of Common Stock or cash in HeartWares discretion), on or prior to the 20th business day following the date upon which an Interventional System (as defined in the Merger
+Agreement) to be sold in the European Community has been affixed with a CE Mark.
+
+PMA Approval Milestone Payment
+
+HeartWare will make a one-time milestone payment to CircuLite securityholders of $50 million (the PMA Approval Milestone Payment),
+to be paid in shares of Common Stock or cash (or any combination of shares of Common Stock or cash in HeartWares discretion), on or prior to the 20th business day following the date upon which premarket approval has been received from the
+United States Food and Drug Administration to market and sell an Interventional System in the United States.
+
+Fourth Milestone Payment
+
+HeartWare will make a one-time milestone payment to CircuLite securityholders of up to $15 million (the Fourth Milestone
+Payment), to be paid in shares of Common Stock or cash (or any combination of shares of Common Stock or cash in HeartWares
+
+1
+
+discretion), on or prior to the 20th business day following the date on which the aggregate sales of Surgical Systems and/or Interventional Systems (including certain licensing and sublicensing
+revenues) (Sales) during any trailing 12-month period ending on the last day of a calendar month in respect of an Interventional System that uses a Synergy System first equals or exceeds $30 million.
+
+Fifth Milestone Payment
+
+HeartWare will make a one-time milestone payment to CircuLite securityholders of $85 million (the Fifth Milestone Payment), to be
+paid in shares of Common Stock or cash (or any combination of shares of Common Stock or cash in HeartWares discretion), on or prior to the 20th business day following the date on which the aggregate Sales during any trailing 12-month period
+ending on the last day of a calendar month first equals or exceeds $250 million.
+
+Revenue Payments
+
+HeartWare will, on or before the 60th calendar day following the last business day of each calendar year within (in whole or in part) the
+Contingent Payment Period (as defined below), pay to CircuLite securityholders a payment equal to 12.5% of Sales of an Interventional System or a Surgical System (together, Products) made within the Contingent Payment Period during the
+preceding calendar year, to be paid in shares of Common Stock or cash (or any combination of shares of Common Stock or cash in HeartWares discretion). However, for all sales of Products that do not use a Synergy System, the revenue payment
+will be reduced to 10% of Sales made within the Contingent Payment Period during the preceding calendar year.
+
+HeartWares obligation
+to pay revenue payments will terminate upon the aggregate payment of $75 million in revenue payments (the Revenue Cap) to CircuLite securityholders, subject to a potential $30 million increase in the Revenue Cap, as follows: (i) if
+HeartWare makes the Fourth Milestone Payment in respect of an Interventional System that does not use a Synergy System, the Revenue Cap will be increased by $15 million (but the Fourth Milestone Payment will be reduced dollar-for-dollar to reflect
+amounts paid under the increased Revenue Cap); and (ii) if HeartWare makes the PMA Approval Milestone Payment in respect of an Interventional System that does not use a Synergy System, the Revenue Cap will be increased by $15 million as long as
+the Fourth Milestone Payment has not become due and payable.
+
+Other Contingent Payment Terms
+
+HeartWares obligations under the Merger Agreement to make any Contingent Payments will terminate on the eighth anniversary of the
+Closing, except in the case of the Fifth Milestone Payment, for which HeartWares obligations under the Merger Agreement will terminate on the tenth anniversary of the Closing (such period, the Contingent Payment Period).
+
+HeartWare will have sole discretion over all matters relating to the Products, including all matters relating to the development,
+manufacturing, commercialization or regulatory approval of the Products (including in respect of the decision to pursue any of the foregoing, and the timing thereof) and to the allocation of personnel and other resources reasonably available to
+HeartWare and its subsidiaries.
+
+During the Contingent Payment Period, HeartWare will, and will cause CircuLite and HeartWares other
+subsidiaries to, use its or their commercially reasonable efforts to satisfy the conditions to the Contingent Payments, taking into account available resources, integration activities and relative likelihood of technical, regulatory and commercial
+success. The parties agreed that the expenditure by HeartWare and its subsidiaries of at least $40 million (as calculated in accordance with the terms of the Merger Agreement) incurred for research and development and clinical trial activities
+relating to the Products and with the sale and marketing of the Products during the Contingent Payment Period in respect of its obligations to satisfy the conditions to the Contingent Payments will be deemed to constitute commercially reasonable
+efforts, though such expenditure is not the exclusive means deemed to constitute commercially reasonable efforts.
+
+2
+
+The total consideration that may be paid by HeartWare pursuant to the Merger Agreement will not
+exceed $350 million, including the aggregate amount of the Closing Payment, the Contingent Payments, and the amounts of the acquisition expenses and indebtedness to be paid by HeartWare in cash at the Closing.
+
+In no event will HeartWare issue pursuant to the terms of the Merger Agreement a number of shares of Common Stock that, in the aggregate
+together with any prior issuance of shares of Common Stock thereunder, would exceed 19.9% of HeartWares issued and outstanding common stock, unless HeartWare has first obtained approval from its stockholders for such issuance.
+
+Acceleration of PMA Approval Milestone Payment
+
+If a third party acquires 50% or more of HeartWares capital stock or assets during the Contingent Payment Period and before the PMA
+Approval Milestone Payment has become due and payable, then, if an Interventional System to be sold in the European Community has been affixed with a CE Mark, the PMA Approval Milestone Payment will become due and payable and will be paid to
+CircuLite securityholders within five business days following the consummation of the acquisition.
+
+Representations and Warranties
+
+The representations, warranties and covenants of CircuLite contained in the Merger Agreement have been made solely for the benefit of
+HeartWare and Merger Sub and the representations, warranties and covenants of HeartWare and Merger Sub contained in the Merger Agreement have been made solely for the benefit of CircuLite. In addition, such representations, warranties and covenants
+(i) have been made only for purposes of the Merger Agreement, (ii) are subject to materiality qualifications contained in the Merger Agreement, which may differ from what may be viewed as material by investors, (iii) were made only as
+of the date of the Merger Agreement, unless specifically made as of a date prior to the date of the Merger Agreement, in which case as of such date and (iv) have been included in the Merger Agreement for the purpose of allocating risk between
+the contracting parties rather than establishing matters as facts. Accordingly, the Merger Agreement is included with this filing only to provide investors with information regarding the terms of the Merger Agreement, and not to provide investors
+with any other factual information regarding HeartWare or its business, or CircuLite or its business. Investors should not rely on the representations, warranties and covenants or any descriptions thereof as characterizations of the actual state of
+facts or condition of HeartWare or any of its affiliates, or CircuLite or any of its affiliates. Moreover, information concerning the subject matter of the representations and warranties may change after the date of the Merger Agreement, which
+subsequent information may or may not be fully reflected in HeartWares current public disclosures. The Merger Agreement should not be read alone, but should instead be read in conjunction with the other information regarding HeartWare that is
+or will be contained in, or incorporated by reference into, HeartWares Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K, and other documents that HeartWare files with the Securities and Exchange
+Commission.
+
+Other Matters
+
+The Merger Agreement and the Merger were unanimously approved by the Board of Directors of each of HeartWare and CircuLite. CircuLite
+stockholders holding the requisite number of shares executed a written consent immediately following the execution of the Merger Agreement to adopt the Merger Agreement and approve the transactions contemplated therein.
+
+The foregoing descriptions of the Merger Agreement and the transactions contemplated thereby does not purport to be complete and is subject
+to, and qualified in its entirety by, the full text of the Merger Agreement, attached hereto as Exhibit 2.1, which is incorporated herein by reference.
+
+Registration Rights Agreement
+
+Upon the Closing, HeartWare, the Securityholder Representative, as the representative of the CircuLite securityholders, and recipients of
+shares of Common Stock in connection with the Merger (Holders) party thereto executed a Registration Rights Agreement (the Registration Rights Agreement). The Registration Rights Agreement requires HeartWare to file a
+registration statement registering the resale of the shares of Common Stock issued in respect of the Closing Payment and the Relaunch Milestone Payment within 25 business days after the Closing, subject to one extension of an additional 10 business
+days. HeartWare is also obligated to file registration statements registering the resale of shares issued in respect of subsequent Contingent Payments if those shares are then Registrable Securities (as defined in the Registration Rights Agreement).
+
+In addition, for up to ten years after the Closing, certain designated Holders will be entitled to up to three demand registrations for
+underwritten offerings of shares of Common Stock that they receive at Closing or pursuant to subsequent Contingent Payments, as
+
+3
+
+long as the number of shares to be sold in such offering is equal to or greater than six times the average daily trading volume of Common Stock.
+
+Pursuant to the Registration Rights Agreement, HeartWare has agreed to pay certain expenses of the Holders, other than underwriting discounts
+and commissions, and to indemnify the Holders against certain liabilities in connection with the registration.
+
+The foregoing descriptions
+of the Registration Rights Agreement and the transactions contemplated thereby does not purport to be complete and is subject to, and qualified in its entirety by, the full text of the Registration Rights Agreement, attached hereto as Exhibit 10.1,
+which is incorporated herein by reference.
+
+Item 2.01
+
+Completion of Acquisition or Disposition of Assets.
+
+On December 1, 2013, the
+Company completed the Merger, and as a result, CircuLite became an indirect wholly-owned subsidiary of HeartWare. In connection with the Closing, and in accordance with the terms of the Merger Agreement, the Company was obligated to issue an
+aggregate of approximately 230,000 shares of Common Stock to certain CircuLite securityholders. HeartWare may issue to the CircuLite securityholders additional shares of the Common Stock (or cash, in certain cases, at HeartWares discretion)
+upon the achievement of the criteria to the Contingent Payments described in Item 1.01 hereof and incorporated herein by reference, and as described in the Merger Agreement, attached hereto as Exhibit 2.1, which is incorporated herein by
+reference.
+
+Item 3.02
+
+Unregistered Sales of Equity Securities.
+
+In connection with the Closing, HeartWare was
+obligated to issue an aggregate of 226,076 shares of Common Stock (the Closing Shares) to certain CircuLite preferred securityholders and may issue additional shares of Common Stock after the Closing Date upon the achievement of the
+criteria to the Contingent Payments described in Item 1.01 hereof and incorporated herein by reference (the Contingent Shares). The issuance of the Closing Shares is, and the issuance of any Contingent Shares will be, exempt from
+registration under Section 4(2) of the Securities Act of 1933, as amended. HeartWare has not engaged in a general solicitation with respect to the issuance and sale of the Closing Shares or the Contingent Shares. Approximately 4,000 shares of
+Common Stock will be issued in connection with the Closing to participants in a CircuLite benefits plan, which are expected to be registered on a Form S-8.
+
+Item 8.01
+
+Other Events.
+
+On December 1, 2013, HeartWare issued a press release to report the
+entry into the Merger Agreement and the completion of the acquisition of CircuLite. The press release is furnished as Exhibit 99.1 and is incorporated herein by reference.
+
+Item 9.01
+
+Financial Statements and Exhibits.
+
+(a) Financial Statements of Business Acquired.
+
+HeartWare will provide the required financial statements by amendment to this Form 8-K not later than 71 calendar days after the
+date that this Form 8-K must be filed.
+
+(b) Pro Forma Financial Information.
+
+HeartWare will provide the required pro forma financial information by amendment to this Form 8-K not later than 71 calendar days after the
+date that this Form 8-K must be filed.
+
+(d) Exhibits.
+
+Exhibit
+Number
+
+Description
+
+2.1
+
+Agreement and Plan of Merger, dated as of December 1, 2013, by and among HeartWare International, Inc., Chronos Merger Sub Inc., CircuLite, Inc., and Shareholder Representative Services LLC, as securityholder
+representative.
+
+4
+
+10.1
+
+Registration Rights Agreement, dated as of December 1, 2013, by and among HeartWare International, Inc., Shareholder Representative Services LLC, as securityholder representative, and the other parties thereto.
+
+99.1
+
+Press Release, dated December 1, 2013.
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by
+the undersigned hereunto duly authorized.
+
+HEARTWARE INTERNATIONAL, INC.
+
+Date: December 2, 2013
+
+/s/ Lawrence J.
+Knopf
+
+Lawrence J. Knopf
+
+Senior Vice President and General Counsel
+
+EXHIBIT INDEX
+
+Exhibit
+Number
+
+Description
+
+2.1
+
+Agreement and Plan of Merger, dated as of December 1, 2013, by and among HeartWare International, Inc., Chronos Merger Sub Inc., CircuLite, Inc., and Shareholder Representative Services LLC, as securityholder
+representative.
+
+10.1
+
+Registration Rights Agreement, dated as of December 1, 2013, by and among HeartWare International, Inc., Shareholder Representative Services LLC, as securityholder representative, and the other parties thereto.
+
+99.1
+
+Press Release, dated December 1, 2013.
+
+5
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+4
+d638001dex991.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+HEARTWARE® INTERNATIONAL ANNOUNCES
+ACQUISITION OF CIRCULITE®, INC.
+- Acquisition expands HeartWare’s
+technology platform into partial support
+for less sick patients –
+- Investor Conference Call on Monday, December 2, 2013 at 8:00 a.m. U.S. EST -
+Framingham, Mass. and Teaneck, N.J., December 1, 2013 – HeartWare International, Inc. (Nasdaq: HTWR), a leading innovator of less
+invasive, miniaturized circulatory support technologies that are revolutionizing the treatment of advanced heart failure, today announced that it has acquired CircuLite®, Inc. – developer
+of the SYNERGY® Circulatory Support System, designed to treat less sick, ambulatory, chronic heart failure patients who are not yet inotrope-dependent.
+According to the terms of the merger agreement, HeartWare has acquired all of the issued and outstanding equity interests of CircuLite for consideration of
+$30 million, consisting of approximately $18 million in HeartWare common stock and cash of approximately $12 million to settle CircuLite’s debt and transaction expenses, plus certain contingent success payments due upon satisfaction of
+regulatory and commercial milestones not to exceed $320 million in the aggregate over a ten-year period.
+“The partial-support system developed by
+CircuLite represents the industry’s most intriguing platform for the treatment of patients with earlier stage heart failure,” said Doug Godshall, President and CEO at HeartWare. “CircuLite has pioneered the partial-assist approach and
+demonstrated that this technique can significantly enhance the quality of life for this group of patients, which is believed to be a substantially larger population than the end-stage heart failure patients that HeartWare currently treats with our
+full-support Ventricular Assist Devices (VADs). CircuLite’s next generation endovascular system, which will be implanted collaboratively by cardiologists and surgeons in a hybrid cath lab setting, offers an extremely compelling interventional
+approach to circulatory support. While our HVAD® and MVAD® Systems offer minimally invasive treatment to end-stage heart failure
+patients, the SYNERGY platform offers even less invasive and ultimately interventional options to earlier-stage heart failure patients.”
+The SYNERGY
+Surgical System, which received CE Marking in the European Union in 2012, is designed for long-term support and is intended to reduce the heart’s workload while improving blood flow to vital organs. Approximately the size and weight of a AA
+battery, the CE marked SYNERGY Surgical System is implanted through a right, mini-thoracotomy procedure and does not require a sternotomy or cardiopulmonary bypass. With this approach, the inflow cannula is placed in the left atrium, and the outflow
+graft is attached to the subclavian artery. CircuLite’s proprietary micro-pump is then placed in a pacemaker-like pocket and attached to the inflow cannula and outflow graft, which connects to a wearable, external controller and battery pack.
+The system is currently undergoing an upgrade to resolve issues that arose post commercial release. Surgical System sales are expected to resume in a
+controlled fashion following regulatory approval to re-launch the system in Europe and will focus on building experience at a small number of centers of excellence, refining training techniques and implementing additional system upgrades in advance
+of a full rollout.
+“The SYNERGY system is a novel entrant in the partial-support space for treating patients with earlier
+stage heart failure,” said Dr. Martin Strueber, of the University Heart Center Leipzig in Leipzig, Germany. “To date, there is no viable option for those patients who have used biventricular pacemakers without success and who are not
+yet sick enough for a VAD or cardiac transplantation. Having implanted SYNERGY systems and witnessed the marked benefits to my patients and increased referrals I received for both full and partial mechanical support, I look forward to technological
+advancements to the system and a restored availability for patients. Longer-term, the endovascular approach, which we have explored extensively in Leipzig in partnership with our cardiology colleagues, is truly exciting and holds considerable
+promise.”
+“We are confident that HeartWare’s technical, regulatory, sales and marketing capabilities will have a profound impact on
+enabling the SYNERGY system to reach its full potential,” said Daniel Burkhoff, M.D., Ph.D., Chief Medical Officer at CircuLite. “There is considerable opportunity for the current SYNERGY system, and through continued investment and
+innovation, we believe we could expand the circulatory support market with the launch of a groundbreaking, endovascular treatment for patients with earlier stage heart failure.”
+“The team at CircuLite created the SYNERGY Endovascular System in collaboration with several leading cardiologists and received approval to commence a
+feasibility study earlier this year. We look forward to commencing an investigation of this elegant device, as we believe it has the potential to vastly expand the mechanical support market by bringing cardiologists into the implant procedure for
+the first time,” Mr. Godshall added.
+Under the terms of the merger agreement, CircuLite securityholders may be entitled to receive additional
+clinical and commercial success payments, upon achievement of specified regulatory and revenue-based milestones.
+Potential regulatory milestone payments
+include:
+•
+$20 million payable in HeartWare common stock upon full European re-launch of the SYNERGY Surgical System;
+•
+Up to $75 million payable in cash or HeartWare common stock upon CE Mark of the SYNERGY Endovascular System; and
+•
+$50 million payable in cash or HeartWare common stock upon U.S. FDA Pre-Market Application approval of the SYNERGY Endovascular System.
+Potential revenue-based success payments include:
+•
+Up to $15 million payable in cash or HeartWare common stock when the 12-month trailing sales of the SYNERGY Surgical System reach $30 million;
+•
+$85 million payable in cash or HeartWare common stock upon achievement of the 12-month trailing sales of $250 million of SYNERGY Systems (surgical or endovascular); and
+•
+Up to $75 million (subject to adjustment) in royalties on sales of surgical and endovascular CircuLite products payable in cash or HeartWare common stock.
+The total upfront and earnout consideration is subject to certain performance criteria, and cannot exceed $350 million. All consideration may only be earned
+through the eighth anniversary of the closing of the transaction, with the exception of the milestone payment based on trailing sales of $250 million, which may be earned through the tenth anniversary. Any payments made in HeartWare common stock,
+including the upfront consideration, are calculated using a 60-day volume weighted average price.
+2
+This transaction was approved by the Board of Directors of HeartWare and Board of Directors and shareholders
+of CircuLite.
+Perella Weinberg Partners acted as financial advisor to HeartWare. Credit Suisse served as financial advisor to CircuLite.
+Investor and Analyst Conference Call and Webcast
+HeartWare will hold a conference call with slide presentation to discuss the transaction on Monday, December 2, 2013 at 8 a.m. EST. The conference call
+may be accessed by dialing 1-877-941-4774 five minutes prior to the scheduled start time and referencing “HeartWare.” For callers outside the U.S., please dial +1-480-629-9760. The slide presentation may be accessed by logging onto the
+live webcast through the weblink below.
+A live webcast of the call may be accessed in the Investor section of HeartWare’s website at
+http://ir.heartware.com/. A replay of the webcast will be available through the above weblink immediately following completion of the call.
+About HeartWare International
+HeartWare International
+develops and manufactures miniaturized implantable heart pumps, or ventricular assist devices, to treat Class IIIB / IV patients suffering from advanced heart failure. The HeartWare®
+Ventricular Assist System features the HVAD® pump, a small full-support circulatory assist device designed to be implanted next to the heart, avoiding the abdominal surgery generally required
+to implant competing devices. The HeartWare System is approved in the United States for the intended use as a bridge to cardiac transplantation in patients who are at risk of death from refractory end-stage left ventricular heart failure, has
+received CE Marking in the European Union and has been used to treat patients in 37 countries. The device is also currently the subject of a U.S. clinical trial for destination therapy. For additional information, please visit the Company’s
+website at www.heartware.com.
+HeartWare International, Inc. is a member of the Russell 2000®
+and its securities are publicly traded on The NASDAQ Stock Market.
+HEARTWARE, HVAD, MVAD and HeartWare logos are registered trademarks of
+HeartWare, Inc.
+About CircuLite
+CircuLite is
+developing disruptive solutions to improve the treatment of heart failure. The Company –whose manufacturing operations are based in Aachen, Germany – focuses on technology that works in conjunction with the heart to enhance clinical
+outcomes and improve quality of life. SYNERGY, which received CE Mark in 2012, features the smallest surgically-implanted blood pump for long-term use in ambulatory chronic heart failure patients not responding to optimal medical treatment. The
+company is developing a portfolio of minimally-invasive systems based on its proprietary micro-pump platform, including an interventional cardiology system, a right-heart system and a pediatric system that have not yet been submitted for FDA
+clearance. For more information, visit our website at www.circulite.net.
+CircuLite® and
+SYNERGY® are registered trademarks of CircuLite, Inc. in the United States.
+Forward-Looking
+Statements
+This announcement contains forward-looking statements that are based on management’s beliefs, assumptions and expectations and on
+information currently available to management. All statements that address events or developments that we expect or anticipate will occur in the future are forward-looking statements, including without limitation our expectations with respect to
+costs and benefits to be achieved from the transaction, the progress of clinical trials, regulatory status, research and development activities and the technological potential and commercial success of the Synergy System.
+3
+Management believes that these forward-looking statements are reasonable as and when made. However, you should not place undue reliance on forward-looking statements because they speak only as of
+the date when made. HeartWare does not assume any obligation to publicly update or revise any forward-looking statements, whether as a result of new information, future events or otherwise. HeartWare may not actually achieve the plans, projections
+or expectations disclosed in forward-looking statements, and actual results, developments or events could differ materially from those disclosed in the forward-looking statements. Forward-looking statements are subject to a number of risks and
+uncertainties, including without limitation those described in Part I, Item 1A. “Risk Factors” in HeartWare’s Annual Report on Form 10-K filed with the Securities and Exchange Commission. HeartWare may update risk factors from
+time to time in Part II, Item 1A “Risk Factors” in Quarterly Reports on Form 10-Q, Current Reports on Form 8-K, or other filings with the Securities and Exchange Commission.
+For additional HeartWare information:
+For additional CircuLite information
+Christopher Taylor
+Gail Farnan, RN
+HeartWare International, Inc.
+CircuLite, Inc.
+Email: ctaylor@heartwareinc.com
+Email: gfarnan@circulite.com
+Phone: +1 508 739 0864
+Phone: +1 555 221 4993
+# # # #
+4

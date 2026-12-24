@@ -1,0 +1,235 @@
+S114
+Predictive Oncology Inc.
+2021-01-21
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+f8k_012121.htm
+
+FORM 8-K
+
+UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington,
+D.C. 20549
+_____________________
+
+Form 8-K
+_____________________
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of the Securities Exchange Act of
+1934
+
+Date of Report (Date of earliest event Reported):
+January 19,
+2021
+
+Predictive Oncology Inc.
+(Exact
+Name of Registrant as Specified in Charter)
+
+Delaware
+
+001-36790
+
+33-1007393
+
+(State or Other Jurisdiction of Incorporation)
+
+(Commission File Number)
+
+(I.R.S. Employer Identification Number)
+
+2915 Commers Drive, Suite 900, Eagan, Minnesota 55121
+
+(Address of Principal Executive Offices) (Zip Code)
+
+(651) 389-4800
+(Registrant's telephone number, including area code)
+
+Not Applicable
+(Former name or former address, if changed since
+last report)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy
+the filing obligation of the registrant under any of the following provisions:
+
+[ ]
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR
+230.425)
+
+[ ]
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR
+240.14a-12)
+
+[ ]
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange
+Act (17 CFR 240.14d-2(b))
+
+[ ]
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange
+Act (17 CFR 240.13e-4(c))
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule
+405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging
+growth company [ ]
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use
+the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a)
+of the Exchange Act. [ ]
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class
+
+Trading
+symbol(s)
+
+Name
+of each exchange on which registered
+
+Common
+stock, $0.01 par value
+
+POAI
+
+Nasdaq
+Capital Market
+
+Item 1.01. Entry into a Material Definitive Agreement.
+
+On January 19, 2021, Predictive
+Oncology Inc., a Delaware corporation (the “Company”), entered into a Securities Purchase Agreement, dated January19, 2021
+(the “Agreement”) with several institutional and accredited investors (the “Purchasers”) pursuant to which the
+Company agreed to issue and sell in a registered direct offering (the “Offering”) an aggregate of 2,200,000 shares (the “Shares”)
+of its common stock, at a purchase price of $1.00 per share, for gross proceeds of $2.2 million. Predictive Oncology has also agreed to
+issue to the Purchasers unregistered warrants to purchase up to an aggregate of 1,100,000 shares of common stock. The warrants have an
+exercise price equal to $1.00 per share, are exercisable immediately upon issuance and will expire five and one-half years from the issuance
+date.
+
+Pursuant to an Engagement
+Letter (the “Engagement Letter”) with H.C. Wainwright & Co., LLC (the “Placement Agent”), the Company agreed
+to pay the Placement Agent a cash fee equal to 7.5% of the gross proceeds received in the Offering and a management fee equal to 1.0%
+of the gross proceeds received in the Offering. The Company also agreed to pay the placement agent for $65,000 for non-accountable expenses
+and $15,950 for clearing fees. The Engagement Letter contains indemnification, representations, warranties, conditions precedent to closing
+and other provisions customary for transactions of this nature.
+
+Also pursuant to the Engagement
+Letter, the Company, in connection with the Offering, agreed to grant the Placement Agent or its designees warrants to purchase an aggregate
+of up to of 165,000 shares of its common stock (which represents 7.5% of the Shares sold to investors in the offering) at an exercise
+price equal to 125% of the public offering price of the Shares in the offering, or $1.25. These warrants shall expire on January 19, 2026.
+
+The Engagement Letter, form
+of Warrant and the Securities Purchase Agreement are filed as Exhibits 1.1, 4.1 and 10.1, respectively, and are incorporated into this
+Current Report on Form 8-K by reference. The foregoing description of such documents is qualified in its entirety by reference to the
+full text thereof. The press release announcing the Offering is attached hereto as Exhibit 99.1, and is incorporated herein by reference.
+
+The Company currently intends
+to use the net proceeds from the offering for working capital purposes.
+
+Shares sold under the Agreement
+will be offered and sold pursuant to the Company’s Registration Statement on Form S-3, which was initially filed on October 3, 2019,
+and amended on December 19, 2019 and which was declared effective by the Securities and Exchange Commission (the “SEC”) on
+December 20, 2019 (Registration No. 333-234073) (the “Registration Statement”) and a prospectus supplement that the Company
+has filed with the SEC relating to the Shares.
+
+The opinion of the Company’s
+counsel regarding the validity of the Shares is filed as Exhibit 5.1 to this Current Report on Form 8-K. This opinion is also filed with
+reference to, and is hereby incorporated by reference into, the Registration Statement.
+
+Item 3.02. Unregistered Sales of Equity Securities.
+
+The disclosure in Item 1.01
+is incorporated herein by reference thereto. Neither the warrants issued to the investors or the Placement Agent nor the shares issuable
+pursuant to these warrants were registered under the Securities Act of 1933, as amended (the “Securities Act”) at the time
+of sale, and therefore may not be offered or sold in the United States absent registration or an applicable exemption from registration
+requirements. For these issuances, the Company relied on the exemption from federal registration under Section 4(a)(2) of the Securities
+Act and/or Rule 506 promulgated thereunder, based on the Company’s belief that the offer and sale of such securities has not and
+will not involve a public offering.
+
+Item 9.01. Financial Statements and Exhibits.
+
+(d)
+
+Exhibits.
+
+Exhibit
+
+Number
+
+Description
+
+1.1
+
+Engagement Letter (incorporated by reference to Form 8-K filed January 12, 2021)
+
+4.1
+
+Form of Warrant
+
+5.1
+
+Opinion of Maslon LLP
+
+10.1
+
+Form of Securities Purchase Agreement, dated January 19, 2021, by and between Predictive Oncology Inc. and certain Purchasers
+
+23.1
+
+Consent of Maslon LLP (contained in Exhibit 5.1).
+
+99.1
+
+Press Release
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused
+this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+Predictive Oncology Inc.
+
+Date: January 21, 2021
+
+By:
+
+/s/ Bob Myers
+
+Bob Myers
+
+Chief Financial Officer
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+5
+exh_991.htm
+PRESS RELEASE
+EdgarFiling
+EXHIBIT 99.1
+Predictive Oncology Announces Closing of $2.2 Million Registered Direct Offering Priced At-the-Market under Nasdaq Rules
+MINNEAPOLIS, Jan. 21, 2021 (GLOBE NEWSWIRE) -- Predictive Oncology Inc. (NASDAQ: POAI) (“Predictive Oncology” or “the Company”), a knowledge-driven company focused on applying artificial intelligence (“AI”) to personalized medicine and drug discovery, today announced the closing of its previously announced registered direct offering of 2,200,000 shares of its common stock, at a purchase price of $1.00 per share, which was priced at-the-market under Nasdaq rules. The gross proceeds to the Company from this offering were $2.2 million, before deducting the placement agent’s fees and other offering expenses payable by the Company. In a concurrent private placement, the Company also issued to the same investors unregistered warrants to purchase up to an aggregate of 1,100,000 shares of common stock at an exercise price of $1.00 per share. The warrants are exercisable immediately upon issuance and have a term and five and one-half years.
+H.C. Wainwright & Co. acted as the exclusive placement agent for the offering.
+The Company intends to use the net proceeds from the offering for working capital purposes.
+The shares of common stock described above (but not the warrants or the shares of common stock underlying the warrants) were offered by the Company in a registered direct offering pursuant to a “shelf” registration statement on Form S-3 (Registration No. 333-234073), including a base prospectus previously filed with the Securities and Exchange Commission (the “SEC”) on October 3, 2019, that became effective on December 19, 2019. A final prospectus supplement and base prospectus relating to the registered direct offering was filed with the SEC and is available on the SEC's website located at http://www.sec.gov. Electronic copies of the prospectus supplement and the accompanying base prospectus may also be obtained by contacting H.C. Wainwright & Co., LLC at 430 Park Avenue, 3rd Floor, New York, NY 10022, by phone at 646-975-6996 or e-mail at placements@hcwco.com.
+The warrants described above were offered in a private placement under Section 4(a)(2) of the Securities Act of 1933, as amended (the "Act"), and Regulation D promulgated thereunder and, along with the shares of common stock underlying the warrants, have not been registered under the Act, or applicable state securities laws. Accordingly, the warrants and the underlying shares of common stock may not be offered or sold in the United States except pursuant to an effective registration statement or an applicable exemption from the registration requirements of the Act and such applicable state securities laws.
+This press release shall not constitute an offer to sell or the solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
+About Predictive Oncology Inc.
+Predictive Oncology (NASDAQ: POAI) operates through three segments (Skyline, Helomics and Soluble Biotech), which contain four subsidiaries: Helomics, TumorGenesis, Skyline Medical and Soluble Biotech.
+Helomics applies artificial intelligence to its rich data gathered from patient tumors to both personalize cancer therapies for patients and drive the development of new targeted therapies in collaborations with pharmaceutical companies. TumorGenesis Inc. specializes in media that help cancer cells grow and retain their DNA/RNA and proteomic signatures, providing researchers with a tool to expand and study cancer cell types found in tumors of the blood and organ systems of all mammals, including humans. Skyline Medical markets its patented and FDA cleared STREAMWAY System, which automates the collection, measurement and disposal of waste fluid, including blood, irrigation fluid and others, within a medical facility, through both domestic and international divisions. Soluble Biotech is a provider of soluble and stable formulations for proteins including vaccines, antibodies, large and small proteins and protein complexes. For more information, please visit www.predictive-oncology.com.
+Forward-looking Statements
+Certain of the matters discussed in this press release contain forward-looking statements that involve material risks to and uncertainties in the Company’s business that may cause actual results to differ materially from those anticipated by the statements made herein. Such risks and uncertainties include: market and other conditions and the intended use of net proceeds from the registered direct offering, a variety of other risks and uncertainties including, among other things, factors discussed under the heading “Risk Factors” in our filings with the SEC. Except as expressly required by law, the Company disclaims any intent or obligation to update these forward-looking statements.
+Investor Relations Contact:
+Landon Capital
+Keith Pinder
+(404) 995-6671
+kpinder@landoncapital.net

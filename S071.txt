@@ -1,0 +1,383 @@
+S071
+N2OFF, Inc.
+2024-07-31
+
+=== MAIN DOCUMENT ===
+false
+
+0001789192
+
+0001789192
+
+2024-07-31
+
+2024-07-31
+
+iso4217:USD
+
+xbrli:shares
+
+iso4217:USD
+
+xbrli:shares
+
+UNITED
+STATES
+
+SECURITIES
+AND EXCHANGE COMMISSION
+
+Washington,
+D.C. 20549
+
+FORM
+
+8-K
+
+CURRENT
+REPORT
+
+Pursuant
+to Section 13 or 15(d) of the
+
+Securities
+Exchange Act of 1934
+
+Date
+of Report (Date of earliest event reported):
+
+July 31, 2024
+
+N2OFF,
+Inc.
+
+(Exact
+name of registrant as specified in its charter)
+
+Nevada
+
+001-40403
+
+26-4684680
+
+(State
+or other jurisdiction
+
+of
+incorporation)
+
+(Commission
+
+File
+Number)
+
+(IRS
+Employer
+
+Identification
+No.)
+
+HaPardes
+134 (Meshek Sander)
+
+Neve
+Yarak
+,
+Israel
+
+4994500
+
+(Address
+of principal executive offices)
+
+(Zip
+Code)
+
+(347)
+
+468 9583
+
+(Registrant’s
+telephone number, including area code)
+
+N/A
+
+(Former
+name or former address, if changed since last report)
+
+Check
+the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under
+any of the following provisions:
+
+☐
+
+Written
+communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+
+Soliciting
+material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+☐
+
+Pre-commencement
+communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+☐
+
+Pre-commencement
+communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Securities
+registered pursuant to Section 12(b) of the Act:
+
+Title
+of each class
+
+Trading
+Symbol(s)
+
+Name
+of exchange on which registered
+
+Common
+Stock, par value $0.0001 per share
+
+NITO
+
+The
+
+Nasdaq
+Capital Market LLC
+
+Indicate
+by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933
+(§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).
+Emerging
+growth company
+☒
+
+If
+an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying
+with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.
+☐
+
+1.01
+Entry into a Material Agreement
+
+On
+June 30, 2024, N2OFF, Inc., a Nevada corporation (the “Company”) entered into a Loan Agreement (the “Loan Agreement”)
+with Solterra, and other lenders signatory thereto pursuant to which such lenders committed to loan Solterra the aggregate principal
+amount of € 500,000 (€ 375,000 of which was committed by the Company) with interest accruing on the principal at the rate of
+7% per annum, to be paid annually beginning June 30, 2025.
+
+In
+connection with the Loan Agreement, on July 31, 2024, the Company, entered into a Loan and Partnership Agreement (the “Loan and
+Partnership Agreement”), with Horizons RES PE1 UG (haftungsbeschränkt) & Co. KG (the “Partnership”), Solterra
+Renewable Energy Ltd., (“Solterra”), and other lenders signatory thereto (collectively, the “Lenders”), pursuant
+to which the Lenders committed to loan the Partnership (the “Loan”) an aggregate principal amount of € 2,080,000 (€
+1,560,000 of which was committed by the Company). Interest accrues on the loan at the rate of 7% per annum. The Loan matures on the earlier
+of (i) the sale of the Partnership or (ii) five years from the date of the Loan and Partnership Agreement.
+
+All
+loans to the Partnership from Solterra will be subordinate to the Loan.
+
+Pursuant
+to the Loan and Partnership Agreement, the Lenders are entitled to participation rights of 50% (of which the Company will be entitled
+to receive 50% thereof) of the Partnership’s profits (the “Profits”), whether directly or by way of 50% membership
+or ownership in the Partnership, or through legal rights for the distribution of 50% of the Partnership’s Profits where Solterra
+acts as a trustee on behalf of the Lenders (the “Profit Rights Alternatives”). The Lenders will decide within three months
+from the date of the Loan and Partnership Agreement on the chosen Profit Right Alternative.
+
+Proceeds
+from the sale of a Partnership asset must first be used to repay the Lenders at such amount that is pro rata with each Lender’s
+respective portion of the Loan.
+
+Repayment
+of the Loan is secured by a lien on Solterra’s interests in the Partnership.
+
+If
+a Lender defaults from the payment schedule as detailed in the Loan and Partnership Agreement, and does not provide its portion of the
+Loan, then such Lender’s rights to Profits will be proportionately decreased, based on the amount of the Loan that was actually
+provided by such Lender to the Partnership out of its entire Loan commitment.
+
+The
+foregoing description of the
+Loan and Partnership Agreement
+
+is qualified in its entirety by reference to the full text of the Loan and Partnership Agreement,
+a copy of which is filed as Exhibit 10.1, and of which is incorporated herein by reference in its entirety.
+
+Item
+2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.
+
+The
+information contained above in Item 1.01 is hereby incorporated by reference into this Item 2.03 in its entirety.
+
+Item
+7.01 Regulation FD Disclosure.
+
+On
+July 31, 2024, the Company issued a press release titled “N2OFF, INC. Entered into an Agreement to Fund up to €8 million
+for 50% Rights in Several Solar PV Projects to be Developed by Solterra Renewable Energy Ltd”. A copy of this press release is
+attached hereto as Exhibit 99.1 and is incorporated herein by reference.
+
+In
+accordance with General Instruction B.2 of Form 8-K, the information in this Current Report on Form 8-K that is furnished pursuant to
+this Item 7.01, including Exhibit 99.1, shall not be deemed to be “filed” for the purposes of Section 18 of the Securities
+Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, and shall
+not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended,
+or the Exchange Act, except as shall be expressly set forth by specific reference in such filing.
+
+Item
+9.01 Financial Statements and Exhibits.
+
+(d)
+Exhibits
+
+Exhibit
+No.
+
+Description
+
+10.1†*
+
+Loan and Partnership Agreement, dated July 31, 2024, between the Company, Solterra Renewable Energy Ltd., Horizons RES PE1 UG (haftungsbeschränkt) & Co. KG, and other investors signatory thereto.
+
+99.1
+
+Press release, dated July 31, 2024 (furnished herewith pursuant to Item 7.01)
+
+104
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document)
+
+†
+
+Schedules
+and similar attachments to this Exhibit have been omitted pursuant to Item 601(a)(5) of Regulation S-K. The Company agrees to
+furnish supplementally a copy of any omitted schedule or exhibit to the U.S. Securities and Exchange Commission (the “
+SEC
+”)
+upon request.
+
+*
+
+Certain
+portions of this Exhibit have been
+redacted
+pursuant to Item 601(b)(10)(iv) of Regulation S-K. The omitted information
+(i) is not material and (ii) would likely cause competitive harm to the Company if publicly disclosed. The Company agrees to furnish
+supplementally an unredacted copy of this Exhibit to the SEC upon request.
+
+SIGNATURES
+
+Pursuant
+to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its
+behalf by the undersigned hereunto duly authorized.
+
+N2OFF,
+Inc.
+
+Date:
+July 31, 2024
+
+By:
+
+/s/
+David Palach
+
+Name:
+
+David
+Palach
+
+Title:
+
+Chief
+Executive Officer
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+3
+ex99-1.htm
+Exhibit
+99.1
+N2OFF,
+INC. Entered into an Agreement to Fund up to € 8 million for 50% Rights in Several Solar PV Projects to be Developed by Solterra
+Renewable Energy Ltd.
+First
+PV project in a capacity of 111 MW, received a municipal approval as well as an indicative solution for grid connection by a large regional
+energy service provider in Germany
+Neve
+Yarak, Israel, July 31, 2024 (GLOBE NEWSWIRE) — N2OFF, Inc.\ (NASDAQ: NITO) (FSE:80W) (“N2OFF” and the “Company”),
+a clean tech company engaged in sustainable solutions for energy and innovation for the agri- tech, announced today that together with
+a number of private investors (the “Investors”), it entered into an agreement with Solterra Renewable Energy Ltd. (“Solterra”),
+to fund up to €8 million solar PV (photovoltaic) projects. The first project which was agreed upon is planned in Melz, Germany,
+with a total Capacity of 111 MWp (Megawatt peak) for which the Company and Investors will loan an aggregate amount of €2.08 million.
+Yair
+Harel, Solterra’s CEO, commented, “Our goal is to fully develop the Melz project and sell it at Ready-to-Build (RTB) status.
+We see high demand in today’s markets for RTB projects from multiple types of investors. Our cooperation with N2OFF will allow
+us to bring multiple projects to fruition, extracting substantial value from these projects for the benefit of both companies’
+investors.”
+David
+Palach, N2OFF’s CEO, added “We are pleased to announce our entry in the solar energy sector with our first project. Our goal
+is to create a reliable revenue stream by financing projects carefully selected by the Solterra team, our experts in the field. Based
+on recent market trends, we expect the global demand for alternative energy solutions to continue growing annually, as awareness of the
+need to create environmentally friendly solutions to help preserve our planet increases. We believe this to be a contributing factor
+to the attractive profit margins in this sector. Subject to the right of first refusal granted to us, we look forward to analyzing and
+investing in future projects.”
+The
+project has been approved by the municipality of Melz and additionally received attention for a potential grid connection by a large
+regional energy service provider in Germany.
+Solterra
+was founded in 2022 by Eran Litvak and Yair Harel, in the field of renewable energy. Each of the founders is a veteran in the energy
+sector, with a track record of dozens of successful projects. In addition, both founders are experienced entrepreneurs and managers with
+over 20 years of proven experience in identifying business opportunities, enhancing projects, and maximizing value in both the energy
+and financial sectors.
+Solterra
+is currently active in three primary target markets: Italy, Poland, and Germany, managing a portfolio of at various stages of Solar PV
+development with a total cumulative capacity of approximately 300 megawatts. According to Precedence Research, the global solar
+PV market was estimated at $150 billion in 2022 and is predicted to hit over $383.78 billion by 2032 and poised to grow at a CAGR of
+9.90% during the forecast period from 2023 to 2032.
+Pursuant
+to the Agreement, N2OFF and the Investors will finance the project up to an aggregate of $2.2 million (approximately 2 million Euro)
+in order to assist the project in reaching its goal of obtaining RTB status. The loan will be given based on accomplished milestones,
+with an accrued interest at a rate of 7% per annum, and provide the Company and Investors with up to 50% of the rights to the net earnings.
+Furthermore, the Agreement also contemplates for a right of refusal in favor of the company and the Investors, for additional project
+investments of up to 6 million Euro.
+About
+N2OFF Inc:
+N2OFF,
+Inc. (formerly known as Save Foods, Inc.) is a clean tech company engaged in sustainable solutions for energy and innovation for the
+agri- tech. Through its operational activities it delivers integrated solutions for sustainable energy, greenhouse gas emissions reduction
+and safety, quality solutions for the agri- tech market. NTWO OFF Ltd., N2OFF’s majority-owned Israeli subsidiary, aims to contribute
+in tackling greenhouse gas emissions, offering a pioneering solution to mitigate nitrous oxide (N2O) emissions, a potent greenhouse gas
+with 310 times the global warming impact of carbon dioxide. NTWO OFF Ltd., aims to promote agricultural practices that are both environmentally
+friendly and economically viable. N2OFF recently entered the solar PV market and will provide funding to Solterra Renewable Energy for
+the current project in the total Capacity of 111 MWp, as well as future projects. Save Foods Ltd., N2OFF’s majority-owned Israeli
+subsidiary, focuses on post-harvest treatments in fruit and vegetables to control and prevent pathogen contamination. N2OFF also has
+a minority ownership in Plantify Foods, Inc., a Canadian company listed on the TSXV that offers a wide range of clean-label healthy food
+options. For more information on Save Foods Ltd. and NTWO OFF Ltd. visit our website: www.n2off.com.
+Forward-looking
+Statements:
+This
+press release contains forward-looking statements within the meaning of the “safe harbor” provisions of the Private Securities
+Litigation Reform Act of 1995 and other Federal securities laws. Words such as “expects,” “anticipates,” “intends,”
+“plans,” “believes,” “seeks,” “estimates” and similar expressions or variations of such
+words are intended to identify forward-looking statements. Because such statements deal with future events and are based on our current
+expectations, they are subject to various risks and uncertainties including the success of our collaboration with Solterra, entry into
+future projects, our ability to successfully enter the solar PV sector and the profitability of such industry. Actual results, performance
+or achievements could differ materially from those described in or implied by the statements in this press release. The forward-looking
+statements contained or implied in this press release are subject to other risks and uncertainties, including market conditions as well
+as those discussed under the heading “Risk Factors” in N2OFF’s Annual Report on Form 10-K filed with the SEC on April
+1, 2024, and in any subsequent filings with the SEC. Except as otherwise required by law, we undertake no obligation to publicly release
+any revisions to these forward-looking statements to reflect events or circumstances after the date hereof or to reflect the occurrence
+of unanticipated events. References and links to websites have been provided as a convenience, and the information contained on such
+websites is not incorporated by reference into this press release. We are not responsible for the contents of third-party websites.
+Investor
+Relations Contacts:
+Michal
+Efraty
+michal@efraty.com

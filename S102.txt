@@ -1,0 +1,549 @@
+S102
+Soaring Eagle Acquisition Corp.
+2021-03-04
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d854630d8k.htm
+
+8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM
+8-K
+
+CURRENT REPORT
+
+PURSUANT TO SECTION 13 OR 15(d) OF THE
+
+SECURITIES EXCHANGE ACT OF 1934
+
+Date of Report (Date of earliest event reported): February 26, 2021
+
+SOARING EAGLE ACQUISITION CORP.
+
+(Exact name of registrant as specified in its charter)
+
+Cayman Islands
+
+001-40097
+
+N/A
+
+(State or other jurisdiction
+
+of incorporation)
+
+(Commission
+
+File Number)
+
+(IRS Employer
+
+Identification No.)
+
+955 Fifth Avenue
+
+New York, NY 10075
+
+(Address of principal executive offices, including zip code)
+
+Registrants telephone number, including area code: (310)
+209-7280
+
+Not Applicable
+
+(Former
+name or former address, if changed since last report)
+
+Check the appropriate box below if the Form
+
+8-K
+filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+☐
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+
+Soliciting material pursuant to Rule
+14a-12
+under the Exchange Act (17
+CFR
+240.14a-12)
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+14d-2(b)
+under the Exchange Act (17 CFR
+240.14d-2(b))
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+13e-4(c)
+under the Exchange Act (17 CFR
+240.13e-4(c))
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class
+
+Trading
+
+Symbol(s)
+
+Name of each exchange
+
+on which registered
+
+Units, each consisting of one Class A ordinary share, $0.0001 par value, and
+one-fifth
+of one redeemable warrant
+
+SRNGU
+
+The Nasdaq Stock Market LLC
+
+Class A ordinary shares, par value $0.0001 par value
+
+SRNG
+
+The Nasdaq Stock Market LLC
+
+Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share
+
+SRNGW
+
+The Nasdaq Stock Market LLC
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of
+1933 (§230.405 of this chapter) or Rule
+12b-2
+of the Securities Exchange Act of 1934
+(§240.12b-2
+of this chapter).
+
+Emerging growth company ☒
+
+If an emerging growth
+company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.
+☐
+
+Item 8.01. Other Events.
+
+On February 26, 2021, Soaring Eagle Acquisition Corp. (the Company) consummated its initial public offering (IPO)
+of 172,500,000 units (the Units), including the issuance of 22,500,000 Units as a result of the underwriters exercise of their over-allotment option in full. Each Unit consists of one Class A ordinary share of the Company, par
+value $0.0001 per share (the Class A Ordinary Shares), and
+one-fifth
+of one redeemable warrant of the Company (each, a Warrant), each whole Warrant entitling the holder thereof to
+purchase one Class A Ordinary Share for $11.50 per share, subject to adjustment. The Units were sold at a price of $10.00 per Unit, generating gross proceeds to the Company of $1,725,000,000.
+
+On February 26, 2021, simultaneously with the consummation of the IPO, the Company completed the private sale (the Private
+Placement) of an aggregate of 19,250,000 warrants (the Private Placement Warrants) to Eagle Equity Partners III, LLC at a purchase price of $1.50 per Private Placement Warrant, generating gross proceeds to the Company of
+$28,875,000.
+
+A total of $1,725,000,000, comprised of $1,699,125,000 of the proceeds from the IPO (which amount includes $60,375,000 of
+the underwriters deferred discount) and $25,875,000 of the proceeds of the sale of the Private Placement Warrants, was placed in a U.S.-based trust account at J.P. Morgan Chase Bank, N.A. maintained by Continental Stock Transfer &
+Trust Company, acting as trustee.
+
+An audited balance sheet as of February 26, 2021 reflecting receipt of the proceeds upon
+consummation of the IPO and the Private Placement has been issued by the Company and is included as Exhibit 99.1 to this Current Report on Form
+8-K.
+
+Item 9.01 Financial Statements and Exhibits.
+
+(d)
+
+Exhibits
+
+EXHIBIT INDEX
+
+Exhibit No.
+
+Description
+
+99.1
+
+Audited Balance Sheet as of February 26, 2021.
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by
+the undersigned hereunto duly authorized.
+
+SOARING EAGLE ACQUISITION CORP.
+
+By:
+
+/s/ Eli Baker
+
+Name:
+
+Eli Baker
+
+Title:
+
+Chief Financial Officer
+
+Dated: March 4, 2021
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+d854630dex991.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+INDEX TO FINANCIAL STATEMENT
+Page
+Audited Financial Statement of Soaring Eagle Acquisition Corp.:
+Report of Independent Registered Public Accounting Firm
+F-2
+Balance Sheet as of February 26, 2021
+F-3
+Notes to Balance Sheet
+F-4
+F-1
+Report of Independent Registered Public Accounting Firm
+To the Shareholders and the Board of Directors of
+Soaring Eagle
+Acquisition Corp.
+Opinion on the Financial Statement
+We have audited the accompanying balance sheet of Soaring Eagle Acquisition Corp. (the “Company”) as of February 26, 2021 and the related notes
+(collectively referred to as the “financial statement”). In our opinion, the financial statement presents fairly, in all material respects, the financial position of the Company as of February 26, 2021, in conformity, with accounting
+principles generally accepted in the United States of America.
+Basis for Opinion
+This financial statement is the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial
+statement based on our audit. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the
+U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+We conducted our audit in
+accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statement is free of material misstatement, whether due to error or fraud. The Company
+is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audit we are required to obtain an understanding of internal control over financial reporting but not for the purpose
+of expressing an opinion on the effectiveness of the Company’s internal control over financial reporting. Accordingly, we express no such opinion.
+Our audit included performing procedures to assess the risks of material misstatement of the financial statement, whether due to error or fraud, and
+performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statement. Our audit also included evaluating the accounting principles used and
+significant estimates made by management, as well as evaluating the overall presentation of the financial statement. We believe that our audit provides a reasonable basis for our opinion.
+/s/ WithumSmith+Brown, PC
+We have served as the Company’s
+auditor since 2020.
+New York, New York
+March 4, 2021
+F-2
+SOARING EAGLE ACQUISITION CORP.
+BALANCE SHEET
+February 26, 2021
+ASSETS:
+Current asset:
+Cash
+$
+3,000,000
+Total current assets
+3,000,000
+Cash held in Trust Account
+1,725,000,000
+Total assets
+$
+1,728,000,000
+LIABILITIES AND SHAREHOLDERS’ EQUITY:
+Current liabilities:
+Accounts payable and accrued offering costs
+$
+784,260
+Promissory Note—Related Party
+300,000
+Advance from Sponsor
+156,333
+Total current liabilities
+1,240,593
+Deferred underwriting compensation
+60,375,000
+Total liabilities
+61,615,593
+Class A ordinary shares subject to possible redemptions; 166,138,440 shares at redemption
+value
+1,661,384,400
+Commitments and contingencies
+Shareholders’ equity:
+Preference shares, $0.0001 par value; 1,000,000 shares authorized; none issued and
+outstanding
+—
+Class A ordinary shares, $0.0001 par value; 400,000,000 shares authorized; 6,361,560 shares
+issued and oustanding (excluding 166,138,440 shares subject to possible redemption)
+636
+Class B ordinary shares, $0.0001 par value; 80,000,000 shares authorized; 43,125,000 shares
+issued and outstanding
+4,312
+Additional paid-in capital
+5,000,059
+Accumulated deficit
+(5,000
+)
+Total shareholders’ equity
+5,000,007
+Total liabilities and shareholders’ equity
+$
+1,728,000,000
+See accompanying notes to balance sheet
+F-3
+SOARING EAGLE ACQUISITION CORP.
+NOTES TO BALANCE SHEET
+Note
+1—Organization and Plan of Business Operations
+Soaring Eagle Acquisition Corp. (the “Company”) is a blank check
+company incorporated as a Cayman Islands exempted company on October 22, 2020. In February 2021 the Company effectuated a change in the name of the entity from Spinning Eagle Acquisition Corp to Soaring Eagle Acquisition Corp. The Company was
+formed for the purpose of effecting a merger, share exchange, asset acquisition, share purchase, reorganization or similar business combination with one or more businesses (“Business Combination”).
+Although the Company is not limited to a particular industry or geographic region for purposes of completing a Business Combination, the
+Company intends to capitalize on the ability of its management team to identify and combine with a business or businesses that can benefit from its management team’s established global relationships and operating experience. The Company is an
+early stage and emerging growth company and, as such, the Company is subject to all of the risks associated with early stage and emerging growth companies.
+As of February 26, 2021, the Company had not commenced any operations. All activity for the period from October 22, 2020 (inception)
+through February 26, 2021 relates to the Company’s formation and the initial public offering (“Public Offering”), which is described below. The Company will not generate any operating revenues until after the completion of a
+Business Combination, at the earliest. The Company will generate non-operating income in the form of interest income from the proceeds derived from the Public Offering. The Company has selected
+December 31 as its fiscal year end.
+The registration statement for the Company’s Public Offering was declared effective on
+February 23, 2021. On February 26, 2021, the Company consummated the Public Offering of 172,500,000 units (the “Units”), which includes the exercise by the underwriter of its over-allotment option in full in the amount of
+22,500,000 Units, at $10.00 per Unit, generating gross proceeds of $1,725,000,000 which is described in Note 3.
+Transaction costs
+amounted to $87,510,593, consisting of $25,875,000 of underwriting fees, $60,375,000 of deferred underwriting fees and $1,260,593 of other offering costs. In addition, at February 26, 2021, cash of $3,000,000 was held outside of the Trust
+Account (as defined below) and is available for the payment of offering costs and for working capital purposes.
+Following the closing of
+the Public Offering on February 26, 2021, an amount of $1,725,000,000 ($10.00 per Unit) from the net proceeds of the sale of the Units in the Public Offering and the sale of the private placement warrants (the “Private Placement
+Warrants”) was placed in a trust account (the “Trust Account”), and which will be invested in U.S. government securities, within the meaning set forth in Section 2(a)(16) of the Investment Company Act of 1940, as amended (the
+“Investment Company Act”), with a maturity of 185 days or less, or in any open-ended investment company that holds itself out as a money market fund investing solely in U.S. Treasuries and meeting certain conditions under Rule 2a-7 of the Investment Company Act, as determined by the Company, until the earliest of: (i) the completion of a Business Combination and (ii) the distribution of the funds in the Trust Account
+to the Company’s shareholders, as described below.
+The Company’s management has broad discretion with respect to the specific
+application of the net proceeds of the Public Offering and the sale of the Private Placement Warrants, although substantially all of the net proceeds are intended to be applied generally toward completing a Business Combination. The Company must
+complete one or more Business Combinations having an aggregate fair market value equal to at least 80% of the net assets held in the Trust Account (as defined below) (excluding the deferred underwriting commissions and taxes payable on the income
+earned on the Trust Account) at the time of the agreement to enter into the initial Business Combination. The Company will only complete a
+F-4
+Business Combination if the post-Business Combination company owns or acquires 50% or more of the issued and outstanding voting securities of the target or otherwise acquires a controlling
+interest in the target business sufficient for it not to be required to register as an investment company under the Investment Company Act. There is no assurance that the Company will be able to successfully effect a Business Combination.
+The Company will provide its shareholders with the opportunity to redeem all or a portion of their Public Shares upon the completion of a
+Business Combination either (i) in connection with a general meeting called to approve the Business Combination or (ii) without a shareholder vote by means of a tender offer. The decision as to whether the Company will seek shareholder
+approval of a Business Combination or conduct a tender offer will be made by the Company. The shareholders will be entitled to redeem their shares for a pro rata portion of the amount held in the Trust Account (initially $10.00 per share),
+calculated as of two business days prior to the completion of a Business Combination, including any pro rata interest earned on the funds held in the Trust Account and not previously released to the Company to pay its tax obligations. There will be
+no redemption rights upon the completion of a Business Combination with respect to the Company’s warrants. Certain of the Class A ordinary shares were recorded at redemption value and classified as temporary equity upon the completion of
+the Public Offering, in accordance with Accounting Standards Codification (“ASC”) Topic 480 “Distinguishing Liabilities from Equity.”
+If the Company seeks shareholder approval, the Company will complete a Business Combination only if it receives an ordinary resolution under
+Cayman Islands law approving a Business Combination, which requires the affirmative vote of a majority of the Company’s ordinary shares which are represented in person or by proxy and are voted at a general meeting of the Company. If a
+shareholder vote is not required under applicable law or stock exchange listing requirements and the Company does not decide to hold a shareholder vote for business or other reasons, the Company will, pursuant to its Amended and Restated Memorandum
+and Articles of Association, conduct the redemptions pursuant to the tender offer rules of the SEC, and file tender offer documents containing substantially the same information as would be included in a proxy statement with the SEC prior to
+completing a Business Combination. If the Company seeks shareholder approval in connection with a Business Combination, Eagle Equity Partners III, LLC (the “Sponsor”) has agreed to vote its Founder Shares (as defined in Note 5) and any
+Public Shares purchased in or after the Public Offering in favor of approving a Business Combination and to waive its redemption rights with respect to any such shares in connection with a shareholder vote to approve a Business Combination. However,
+in no event will the Company redeem its Public Shares in an amount that would cause its net tangible assets to be less than $5,000,001. In such case, the Company would not proceed with the redemption of its Public Shares and the related Business
+Combination, and instead may search for an alternate Business Combination. Additionally, each public shareholder may elect to redeem its Public Shares, without voting, and if they do vote, irrespective of whether they vote for or against a proposed
+Business Combination.
+Notwithstanding the foregoing, if the Company seeks shareholder approval of a Business Combination and it does not
+conduct redemptions pursuant to the tender offer rules, the Company’s Amended and Restated Memorandum and Articles of Association provides that a public shareholder, together with any affiliate of such shareholder or any other person with whom
+such shareholder is acting in concert or as a “group” (as defined under Section 13 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”)), will be restricted from redeeming its shares with respect to more
+than an aggregate of 20% of the Public Shares without the Company’s prior written consent.
+The Sponsor has agreed (a) to waive
+its redemption rights with respect to any Founder Shares and Public Shares held by it in connection with the completion of a Business Combination and (b) not to propose an amendment to the Amended and Restated Memorandum and Articles of
+Association (i) to modify the substance or timing of the Company’s obligation to redeem 100% of the Public Shares if the Company does not complete a Business Combination within the Completion Window (as defined below) or (ii) with
+respect to any other provision relating to shareholders’ rights or pre-initial business combination activity, unless the Company provides the public shareholders with the opportunity to redeem their
+Public Shares in conjunction with any such amendment and (iii) to waive its rights to liquidating distributions from the Trust Account with respect to the Founder Shares if the Company fails to complete a Business Combination.
+F-5
+The Company will have until February 26, 2023, or August 26, 2023 if the Company
+has executed a definitive agreement for its initial Business Combination within 24 months from the closing of the Public Offering (the “Completion Window”), to complete a Business Combination. If the Company is unable to complete a
+Business Combination within the Completion Window, the Company will (i) cease all operations except for the purpose of winding up, (ii) as promptly as reasonably possible but no more than 10 business days thereafter, redeem 100% of the
+outstanding Public Shares, at a per-share price, payable in cash, equal to the aggregate amount then on deposit in the Trust Account, including interest earned (less taxes payable and up to $100,000 of
+interest to pay dissolution expenses), divided by the number of then outstanding Public Shares, which redemption will completely extinguish public shareholders’ rights as shareholders (including the right to receive further liquidation
+distributions, if any), and (iii) as promptly as reasonably possible following such redemption, subject to the approval of the remaining shareholders and the Company’s board of directors, dissolve and liquidate, subject in each case to its
+obligations under Cayman Islands law to provide for claims of creditors and the requirements of other applicable law.
+The Sponsor has
+agreed to waive its liquidation rights with respect to the Founder Shares if the Company fails to complete a Business Combination within the Completion Window. However, if the Sponsor acquires Public Shares in or after the Public Offering, such
+Public Shares will be entitled to liquidating distributions from the Trust Account if the Company fails to complete a Business Combination within the Completion Window. The underwriter has agreed to waive their rights to their deferred underwriting
+commission (see Note 6) held in the Trust Account in the event the Company does not complete a Business Combination within the Completion Window and, in such event, such amounts will be included with the funds held in the Trust Account that will be
+available to fund the redemption of the Public Shares. In the event of such distribution, it is possible that the per share value of the assets remaining available for distribution will be less than the Public Offering price per Unit ($10.00).
+The Sponsor has agreed that it will be liable to the Company, if and to the extent any claims by a third party for services rendered or
+products sold to the Company, or by a prospective target business with which the Company has entered into a written letter of intent, confidentiality or other similar agreement or business combination agreement, reduce the amount of funds in the
+Trust Account to below the lesser of (1) $10.00 per Public Share and (2) the actual amount per Public Share held in the Trust Account as of the date of the liquidation of the Trust Account, if less than $10.00 per Public Share due to reductions
+in the value of trust assets, less taxes payable. This liability will not apply to any claims by a third party or prospective target business who executed a waiver of any and all rights to the monies held in the Trust Account nor will it apply to
+any claims under the Company’s indemnity of the underwriter of the Public Offering against certain liabilities, including liabilities under the Securities Act of 1933, as amended (the “Securities Act”). Moreover, in the event that an
+executed waiver is deemed to be unenforceable against a third party, the Sponsor will not be responsible to the extent of any liability for such third-party claims. The Company will seek to reduce the possibility that the Sponsor will have to
+indemnify the Trust Account due to claims of creditors by endeavoring to have all vendors, service providers (other than the Company’s independent public accountants), prospective target businesses or other entities with which the Company does
+business, execute agreements with the Company waiving any right, title, interest or claim of any kind in or to monies held in the Trust Account.
+Note 2—Summary of Significant Accounting Policies
+Basis of presentation
+The accompanying
+financial statement of the Company is presented in U.S. dollars in conformity with accounting principles generally accepted in the United States of America and pursuant to the rules and regulations of the SEC.
+F-6
+Emerging growth company
+The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our
+Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not
+limited to, not being required to comply with the auditor attestation requirements of Section 404 of the Sarbanes-Oxley Act of 2002, reduced disclosure obligations regarding executive compensation in its periodic reports and proxy statements,
+and exemptions from the requirements of holding a nonbinding advisory vote on executive compensation and shareholder approval of any golden parachute payments not previously approved.
+Further, Section 102(b)(1) of the JOBS Act exempts emerging growth companies from being required to comply with new or revised financial
+accounting standards until private companies (that is, those that have not had a Securities Act registration statement declared effective or do not have a class of securities registered under the Exchange Act) are required to comply with the new or
+revised financial accounting standards. The JOBS Act provides that a company can elect to opt out of the extended transition period and comply with the requirements that apply to non-emerging growth
+companies but any such election to opt out is irrevocable. The Company has elected not to opt out of such extended transition period which means that when a standard is issued or revised and it has different application dates for public or private
+companies, the Company, as an emerging growth company, can adopt the new or revised standard at the time private companies adopt the new or revised standard. This may make comparison of the Company’s financial statement with another public
+company which is neither an emerging growth company nor an emerging growth company which has opted out of using the extended transition period difficult or impossible because of the potential differences in accounting standards used.
+Use of estimates
+The preparation of the
+financial statement in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statement
+and the reported amounts of expenses during the reporting period.
+Making estimates requires management to exercise significant judgment.
+It is at least reasonably possible that the estimate of the effect of a condition, situation or set of circumstances that existed at the date of the financial statement, which management considered in formulating its estimate, could change in the
+near term due to one or more future confirming events. Accordingly, the actual results could differ significantly from those estimates.
+Cash held in
+Trust Account
+At February 26, 2021, the assets held in the Trust Account were held in cash.
+Offering costs
+Offering costs consist of
+legal, accounting, underwriting fees and other costs incurred through the Public Offering that are directly related to the Public Offering. Offering costs amounting to $87,510,593 were charged to shareholders’ equity upon the completion of the
+Public Offering.
+Income taxes
+The
+Company accounts for income taxes under ASC 740, “Income Taxes” (“ASC 740”), which prescribes a recognition threshold and measurement process for financial statement recognition and measurement of a tax position taken or expected
+to be taken in a tax return. For those benefits to be recognized, a tax position must be more-likely-than-not to be sustained upon examination by taxing authorities. The Company recognizes accrued
+interest and penalties related to unrecognized tax benefits as income tax expense. There were no unrecognized tax benefits and no amounts accrued for interest and penalties as of February 26, 2021. The Company is currently not aware of any
+issues under review that could result in significant payments, accruals or material deviation from its position. The Company is subject to income tax examinations by major taxing authorities since inception.
+F-7
+There is currently no taxation imposed on income by the Government of the Cayman Islands. In
+accordance with Cayman income tax regulations, income taxes are not levied on the Company. Consequently, income taxes are not reflected in the Company’s financial statement. The Company’s management does not expect that the total amount of
+unrecognized tax benefits will materially change over the next twelve months.
+Concentration of credit risk
+Financial instruments that potentially subject the Company to concentrations of credit risk consist of a cash account in a financial
+institution, which, at times, may exceed the Federal Depository Insurance Coverage of $250,000. The Company has not experienced losses on this account and management believes the Company is not exposed to significant risks on such account.
+Fair value of financial instruments
+The
+fair value of the Company’s assets and liabilities, which qualify as financial instruments under ASC Topic 820, “Fair Value Measurements and Disclosures,” approximates the carrying amounts represented in the accompanying balance
+sheet, primarily due to their short-term nature.
+Recently issued accounting standards
+Management does not believe that any recently issued, but not yet effective, accounting standards, if currently adopted, would have a material
+effect on the Company’s financial statement.
+Note 3—Public Offering
+Pursuant to the Public Offering, the Company sold 172,500,000 Units, which includes an exercise by the underwriter of its over-allotment option in full in
+the amount of 22,500,000 Units, at a purchase price of $10.00 per Unit. Each Unit consists of one Class A ordinary share and one-fifth of one redeemable warrant (“Public Warrant”). Each whole
+Public Warrant entitles the holder to purchase one Class A ordinary share at an exercise price of $11.50 per whole share (see Note 6).
+Note 4—Private Placement
+Simultaneously with the closing of the Public Offering, the Sponsor purchased an aggregate of 19,250,000 Private Placement Warrants at a price
+of $1.50 per Private Placement Warrant, for an aggregate purchase price of $28,875,000. Each Private Placement Warrant is exercisable for one Class A ordinary share at a price of $11.50 per share, subject to adjustment (see Note 7). The
+proceeds from the sale of the Private Placement Warrants were added to the net proceeds from the Public Offering held in the Trust Account. If the Company does not complete a Business Combination within the Completion Window, the proceeds from the
+sale of the Private Placement Warrants held in the Trust Account will be used to fund the redemption of the Public Shares (subject to the requirements of applicable law) and the Private Placement Warrants will expire worthless.
+Note 5—Related Party Transactions
+Founder
+Shares
+On October 28, 2020, the Sponsor paid an aggregate of $25,000 to cover certain offering and formation costs of the Company
+in consideration for 43,125,000 of the Company’s Class B ordinary shares (the “Founder Shares”). The Founder Shares included an aggregate of up to 5,625,000 shares subject to forfeiture by the Sponsor to the extent that the
+underwriter’s over-allotment was not exercised
+F-8
+in full or in part, so that the number of Founder Shares would collectively represent 20% of the Company’s issued and outstanding shares upon the completion of the Public Offering. The
+underwriter exercised its over-allotment option in full on February 26, 2021; thus, these 5,625,000 Founder Shares were no longer subject to forfeiture.
+The Sponsor has agreed, subject to limited exceptions, not to transfer, assign or sell any of its Founder Shares until the earlier to occur
+of: (A) one year after the completion of a Business Combination; and (B) subsequent to a Business Combination, (x) if the closing price of the Class A ordinary shares equals or exceeds $12.00 per share (as adjusted for share sub-divisions, share capitalizations, reorganizations, recapitalizations and the like) for any 20 trading days within any 30-trading day period,
+provided such release shall not occur earlier than 180 days after a Business Combination, or (y) the date on which the Company completes a liquidation, merger, amalgamation, share exchange, reorganization or other similar transaction that
+results in all of the Company’s shareholders having the right to exchange their Class A ordinary shares for cash, securities or other property.
+Promissory Note—Related Party
+On
+October 27, 2020, the Company issued the Promissory Note to the Sponsor, pursuant to which the Company may borrow up to an aggregate principal amount of $300,000, The Promissory Note
+is non-interest bearing and payable on the earlier of (i) December 31, 2021 and (ii) the completion of the Public Offering. As of February 26, 2021, the amount outstanding under the
+Promissory Note was $300,000 and is now due on demand. Management intends to repay note in the near term.
+Advance from Sponsor
+As of February 26, 2021, $156,333 was due to the Sponsor, which is expected to be repaid in March 2021.
+Administrative Services Agreement
+Commencing on February 23, 2021, the Company entered into an agreement pursuant to which it will pay an affiliate of the Sponsor $15,000
+per month for office space, utilities, secretarial and administrative support services. Upon completion of a Business Combination or its liquidation, the Company will cease paying these monthly fees.
+Related Party Loans
+In order to finance
+transaction costs in connection with a Business Combination, the Sponsor or an affiliate of the Sponsor, or certain of the Company’s officers and directors may, but are not obligated to, loan the Company funds as may be required (“Working
+Capital Loans”). Such Working Capital Loans would be evidenced by promissory notes. The notes may be repaid upon completion of a Business Combination, without interest, or, at the lender’s discretion, such loans may be converted upon
+completion of a Business Combination into warrants of the post Business Combination entity at a price of $1.50 per warrant at the option of the lender. Such warrants would be identical to the Private Placement Warrants. In the event that a Business
+Combination does not close, the Company may use a portion of proceeds held outside the Trust Account to repay the Working Capital Loans but no proceeds held in the Trust Account would be used to repay the Working Capital Loans. There have been no
+borrowings under this arrangement to date.
+Note 6—Commitments and Contingencies
+Registration Rights
+The holders of the
+Founder Shares, Private Placement Warrants and warrants that may be issued upon conversion of the Working Capital Loans (and any Class A ordinary shares issuable upon the exercise of the Private Placement Warrants and warrants that may be
+issued upon conversion of Working Capital Loans and upon conversion of the Founder Shares) will be entitled to registration rights pursuant to a registration rights agreement signed on the effective date of the Public Offering requiring the
+F-9
+Company to register a sale of any of the securities held by them, including any other securities of the Company acquired by them prior to the consummation of the Company’s initial Business
+Combination. The holders of these securities will be entitled to make up to three demands, excluding short form demands, that the Company register such securities. In addition, the holders have certain “piggy-back” registration rights with
+respect to registration statements filed subsequent to the completion of a Business Combination. The Company will bear the expenses incurred in connection with the filing of any such registration statements.
+Risks and Uncertainties
+Management
+continues to evaluate the impact of the COVID-19 pandemic on the industry and has concluded that while it is reasonably possible that the virus could have a negative effect on the Company’s financial
+position, results of its operations and/or search for a target company, the specific impact is not readily determinable as of the date of this financial statement. The financial statement does not include any adjustments that might result from the
+outcome of this uncertainty.
+Underwriting Agreement
+The underwriter was entitled to a cash underwriting discount of $0.15 per Unit, or $25,875,000, paid upon the closing of the Public Offering.
+In addition, the underwriter will be entitled to a deferred fee of $0.35 per Unit, or $60,375,000. The deferred fee will become payable to the underwriter from the amounts held in the Trust Account solely in the event that the Company completes a
+Business Combination, subject to the terms of the underwriting agreement.
+Note 7—Shareholders’ Equity
+Preference Shares—The Company is authorized to issue 1,000,000 preferred shares with a par value of $0.0001. The
+Company’s board of directors will be authorized to fix the voting rights, if any, designations, powers, preferences, the relative, participating, optional or other special rights and any qualifications, limitations and restrictions thereof,
+applicable to the shares of each series. The board of directors will be able to, without shareholder approval, issue preferred shares with voting and other rights that could adversely affect the voting power and other rights of the holders of the
+ordinary shares and could have anti-takeover effects. At February 26, 2021, there were no preference shares issued and outstanding.
+Class A Ordinary Shares—The Company is authorized to issue 400,000,000 Class A
+ordinary shares, with a par value of $0.0001 per share. Holders of Class A ordinary shares are entitled to one vote for each share. At February 26, 2021, there were 172,500,000 Class A ordinary shares issued and outstanding.
+Class B Ordinary Shares—The Company is authorized to issue 80,000,000 Class B
+ordinary shares, with a par value of $0.0001 per share. Holders of the Class B ordinary shares are entitled to one vote for each share. At February 26, 2021, there were 43,125,000 Class B ordinary shares issued and outstanding.
+Only holders of the Class B ordinary shares will have the right to vote on the appointment of directors prior to the Business
+Combination. Holders of Class A ordinary shares and holders of Class B ordinary shares will vote together as a single class on all other matters submitted to a vote of the Company’s shareholders except as otherwise required by law.
+F-10
+The Class B ordinary shares will automatically convert into Class A ordinary
+shares concurrently with or immediately following the completion of a Business Combination on a one-for-one basis, subject to adjustment. In the case that
+additional Class A ordinary shares or equity-linked securities are issued or deemed issued in connection with a Business Combination, the number of Class A ordinary shares issuable upon conversion of all Founder Shares will equal, in the
+aggregate, 20% of the total number of Class A ordinary shares outstanding after such conversion (after giving effect to any redemptions of Class A ordinary shares by public shareholders), including the total number of Class A ordinary
+shares issued, or deemed issued or issuable upon conversion or exercise of any equity-linked securities or rights issued or deemed issued, by the Company in connection with or in relation to the consummation of a Business Combination, excluding any
+Class A ordinary shares or equity- linked securities exercisable for or convertible into Class A ordinary shares issued, or to be issued, to any seller in a Business Combination and any Private Placement Warrants issued to the Sponsor,
+officers or directors upon conversion of Working Capital Loans; provided that such conversion of Founder Shares will never occur on a less
+than one-for-one basis.
+Warrants—Public Warrants may only be exercised for a whole number of shares. No fractional warrants will be issued upon
+separation of the Units and only whole warrants will trade. The Public Warrants will become exercisable 30 days after the completion of a Business Combination. The Public Warrants will expire five years from the completion of a Business
+Combination, or earlier upon redemption or liquidation.
+The Company will not be obligated to deliver any Class A ordinary shares
+pursuant to the exercise of a Public Warrant and will have no obligation to settle such Public Warrant exercise unless a registration statement under the Securities Act with respect to the Class A ordinary shares underlying the warrants is then
+effective and a prospectus relating thereto is current, subject to the Company satisfying its obligations with respect to registration. No warrant will be exercisable and the Company will not be obligated to issue a Class A ordinary share upon
+exercise of a warrant unless the Class A ordinary share issuable upon such warrant exercise has been registered, qualified or deemed to be exempt under the securities laws of the state of residence of the registered holder of the warrants.
+The Company has agreed that as soon as practicable, but in no event later than 20 business days after the closing of a Business Combination,
+it will use its commercially reasonable efforts to file with the SEC a post-effective amendment to the registration statement of which this prospectus forms a part or a new registration statement for the registration, under the Securities Act, of
+the Class A ordinary shares issuable upon exercise of the warrants. The Company will use its best efforts to cause the same to become effective and to maintain the effectiveness of such registration statement, and a current prospectus relating
+thereto, until the expiration of the warrants in accordance with the provisions of the warrant agreement. If a registration statement covering the Class A ordinary shares issuable upon exercise of the warrants is not effective by the 60th
+business day after the closing of a Business Combination, warrant holders may, until such time as there is an effective registration statement and during any period when the Company will have failed to maintain an effective registration statement,
+exercise warrants on a “cashless basis” in accordance with Section 3(a)(9) of the Securities Act or another exemption. In addition, if the Class A ordinary shares are at the time of any exercise of a warrant not listed on a
+national securities exchange such that they satisfy the definition of a “covered security” under Section 18(b)(1) of the Securities Act, the Company may, at its option, require holders of the Public Warrants who exercise their
+warrants to do so on a “cashless basis” in accordance with Section 3(a)(9) of the Securities Act and, in the event the Company elects to do so, the Company will not be required to file or maintain in effect a registration statement,
+but it will use its best efforts to register or qualify the shares under applicable blue sky laws to the extent an exemption is not available.
+Once the warrants become exercisable, the Company may redeem the outstanding Public Warrants:
+•
+in whole and not in part;
+•
+at a price of $0.01 per Public Warrant;
+•
+upon not less than 30 days’ prior written notice of redemption to each warrant holder; and
+F-11
+•
+if, and only if, the reported closing price of the ordinary shares equals or exceeds $18.00 per share (as
+adjusted for share sub-divisions, share capitalizations, reorganizations, recapitalizations and the like) for any 20 trading days within a 30-trading day
+period ending three business days before the Company send to the notice of redemption to the warrant holders.
+If and
+when the warrants become redeemable by the Company, the Company may exercise its redemption right even if it is unable to register or qualify the underlying securities for sale under all applicable state securities laws.
+If the Company calls the Public Warrants for redemption, as described above, its management will have the option to require any holder that
+wishes to exercise the Public Warrants to do so on a “cashless basis,” as described in the warrant agreement. The exercise price and number of ordinary shares issuable upon exercise of the Public Warrants may be adjusted in certain
+circumstances including in the event of a share dividend, extraordinary dividend or recapitalization, reorganization, merger or consolidation. However, except as described below, the Public Warrants will not be adjusted for issuances of ordinary
+shares at a price below its exercise price. Additionally, in no event will the Company be required to net cash settle the Public Warrants. If the Company is unable to complete a Business Combination within the Completion Window and the Company
+liquidates the funds held in the Trust Account, holders of Public Warrants will not receive any of such funds with respect to their Public Warrants, nor will they receive any distribution from the Company’s assets held outside of the Trust
+Account with respect to such Public Warrants. Accordingly, the Public Warrants may expire worthless.
+The Private Placement Warrants will
+be identical to the Public Warrants underlying the Units being sold in the Public Offering, except that (x) the Private Placement Warrants and the Class A ordinary shares issuable upon the exercise of the Private Placement Warrants will
+not be transferable, assignable or salable until 30 days after the completion of a Business Combination, subject to certain limited exceptions, (y) the Private Placement Warrants will be exercisable on a cashless basis and be non-redeemable so long as they are held by the initial purchasers or their permitted transferees and (z) the Private Placement Warrants and the Class A ordinary shares issuable upon exercise
+of the Private Placement Warrants will be entitled to registration rights. If the Private Placement Warrants are held by someone other than the initial purchasers or their permitted transferees, the Private Placement Warrants will be redeemable by
+the Company and exercisable by such holders on the same basis as the Public Warrants.
+Note 8—Subsequent Events
+The Company evaluated subsequent events and transactions that occurred after the balance sheet date up to March 4, 2021, the date that the
+financial statement was issued. Based upon this review, all subsequent events have been adequately disclosed in the financial statement.
+F-12

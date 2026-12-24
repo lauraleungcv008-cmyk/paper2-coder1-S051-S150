@@ -1,0 +1,201 @@
+S075
+VINCE HOLDING CORP.
+2023-05-25
+
+=== MAIN DOCUMENT ===
+0001579157
+false
+0001579157
+2023-05-25
+2023-05-25
+
+UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+WASHINGTON, D.C. 20549
+
+FORM
+8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported):
+May 25, 2023
+
+Vince Holding Corp.
+
+(Exact name of Registrant as Specified in Its Charter)
+
+Delaware
+
+001-36212
+
+75-3264870
+
+(State or Other Jurisdiction
+of Incorporation)
+
+(Commission File Number)
+
+(IRS Employer
+Identification No.)
+
+500 5th Avenue
+20th Floor
+
+New York
+,
+New York
+
+10110
+
+(Address of Principal Executive Offices)
+
+(Zip Code)
+
+Registrant’s Telephone Number, Including Area Code:
+
+212
+
+944-2600
+
+(Former Name or Former Address, if Changed Since Last Report)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+☐
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+☐
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+☐
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class
+
+Trading
+Symbol(s)
+
+Name of each exchange on which registered
+
+Common Stock, $0.01 par value per share
+
+VNCE
+
+The New York Stock Exchange
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter).
+
+Emerging growth company
+☐
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.
+☐
+
+Item 1.01 Entry into a Material Definitive Agreement.
+
+Amended and Restated Limited Liability Company Agreement of ABG-Vince, LLC
+
+On May 25, 2023, in connection with the closing (the “Closing”) of the Asset Sale (defined below) pursuant to the Intellectual Property Asset Purchase Agreement (the “Asset Purchase Agreement”), dated as of April 21, 2023, by and among Vince, LLC, a Delaware limited liability company (“Vince” or “Seller”) and a wholly owned indirect subsidiary of Vince Holding Corp., a Delaware corporation (the “Company”), ABG-Vince LLC (f/k/a ABG-Viking, LLC) (“Buyer”), and an indirect subsidiary of Authentic Brands Group, LLC, a Delaware corporation, the Company and ABG Intermediate Holdings 2 LLC, Seller and Buyer entered into an Amended and Restated Limited Liability Company Agreement of ABG-Vince, LLC (the “Operating Agreement”), which evidences the ownership by Seller of the Seller Units (defined below) and, among other things, provides for the management of the business and the affairs of the Buyer, the allocation of profits and losses, the distribution of cash of the Buyer among its members and the rights, obligations and interests of the members to each other and to the Buyer. A summary of the material terms of the Operating Agreement is set forth under the caption “Item 1—The Asset Sale—Summary of Material Terms of the Asset Sale—Operations of the Company Following the Asset Sale—Operating Agreement” in the preliminary information statement filed with the Securities and Exchange Commission (the “SEC”) on April 24, 2023, the
+final version of which was filed with the SEC on May 4, 2023
+(the “Information Statement”) and is incorporated by reference herein. The respective descriptions of the Operating Agreement contained in this Current Report on Form 8-K and the Information Statement do not purport to be complete and are qualified in their entirety by reference to the Operating Agreement, filed as Exhibit 10.1 to this Current Report on Form 8-K.
+
+License Agreement
+
+On May 25, 2023, in connection with the Closing, Seller and Buyer entered into a License Agreement (the “License Agreement”), which provides Vince with a license to use the Licensed Property (as defined in the License Agreement). A summary of the material terms of the License Agreement is set forth under the caption “Item 1—The Asset Sale—Summary of Material Terms of the Asset Sale—Operations of the Company Following the Asset Sale—License Agreement” in the Information Statement and is incorporated by reference herein. The respective descriptions of the License Agreement contained in this Current Report on Form 8-K and the Information Statement do not purport to be complete and are qualified in their entirety by reference to the License Agreement, filed as Exhibit 10.2 to this Current Report on Form 8-K.
+
+Item 2.01.
+
+Completion of Acquisition or Disposition of Assets.
+
+As previously disclosed on April 24, 2023, on April 21, 2023 the Company entered into the Asset Purchase Agreement, pursuant to which Seller agreed to sell and transfer to Buyer all intellectual property assets related to the business operated under the VINCE brand of Seller to Buyer in exchange for Buyer paying to Seller aggregate consideration consisting of (i) Buyer making a cash payment equal to $76.5 million and (ii) Buyer issuing units of Buyer to Seller representing a 25% ownership stake in Buyer (the “Seller Units”) (the “Asset Sale”).
+
+The Asset Sale was consummated in accordance with the terms of the Asset Purchase Agreement on May 25, 2023 (the “Closing Date”). Pursuant to the terms of the Asset Purchase Agreement, Buyer paid gross proceeds of $76.5 million in cash and issued to Seller the Seller Units.
+
+A summary of the material terms of the Asset Purchase Agreement was previously disclosed in Item 1.01 of the Company’s Current Report on Form 8-K filed with the SEC on April 24, 2023 (the “April 24, 2023 Current Report”), which is incorporated by reference herein, and is set forth under the captions “Summary Term Sheet” and “Item 1—The Asset Sale—Summary of Material Terms of the Asset Sale” in the Information Statement and is incorporated by reference herein. The respective descriptions of the Asset Purchase Agreement contained in this Current Report on Form 8-K, the April 24, 2023 Current Report and the Information Statement do not purport to be complete and are qualified in their entirety by reference to the Asset Purchase Agreement, a copy of which was filed as Exhibit 10.1 to the April 24, 2023 Current Report, and which is incorporated by reference herein.
+
+Item 2.03.
+
+Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.
+
+The information set forth under Item 1.01 “Entry into Material Definitive Agreements” is incorporated into this Item 2.03 by reference.
+
+Item 7.01.
+
+Regulation FD Disclosure.
+
+On May 25, 2023, the Company issued a press release regarding the closing of the Asset Sale. A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K.
+
+The information, including Exhibit 99.1 hereto, which the registrant furnished in this report is not deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the liabilities of that section. Registration statements or other documents filed with the SEC shall not incorporate this information by reference, except as otherwise expressly stated in such filing.
+
+Item 9.01 Finacial Statements and Exhibits.
+
+(d) Exhibits.
+
+Exhibit No.
+
+Description of Exhibit
+
+10.1
+
+Amended and Restated Limited Liability Company Agreement of ABG-Vince LLC (f/k/a ABG-Viking, LLC), dated as of May 25, 2023, by and between ABG Intermediate Holdings 2 LLC and Vince, LLC.
+
+10.2
+
+License Agreement, dated as of May 25, 2023, by and between ABG-Vince LLC (f/k/a ABG-Viking, LLC) as licensor and Vince, LLC as licensee.
+
+99.1
+
+Press Release of the Company, dated May 25, 2023.
+
+104
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document).
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+Date:
+
+May 25, 2023
+
+By:
+
+/s/ Jonathan Schwefel
+
+Jonathan Schwefel
+Chief Executive Officer
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+4
+vnce-ex99_1.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+VINCE HOLDING CORP. ANNOUNCES CLOSING OF TRANSACTION AND ENTRY INTO TRANSFORMATIVE STRATEGIC PARTNERSHIP WITH AUTHENTIC BRANDS GROUP
+(NEW YORK, New York) – May 25, 2023 – Vince Holding Corp., (NYSE: VNCE) (“VNCE” or the “Company”), a global contemporary retailer, today announced that it has completed the previously announced transaction (“Authentic Transaction”) with Authentic Brands Group (“Authentic”), a global brand development, marketing and entertainment platform. As part of the transaction, VNCE and Authentic have entered a strategic arrangement whereby VNCE has contributed its intellectual property to a newly formed Authentic subsidiary (“ABG Vince”) for total consideration to Vince of $76.5 million in cash from Authentic and 25% membership interest in ABG Vince. Authentic owns the majority stake of 75% membership interest in ABG Vince.
+“We are pleased to have successfully closed this transaction with Authentic marking a transformative milestone for Vince,” said Jack Schwefel, Chief Executive Officer of VNCE. “With the proceeds from this transaction, we strengthened our financial foundation by repaying in full the outstanding balance of $27.7 million under our Term Loan Credit Facility as well as a portion of the outstanding borrowings under our Revolving Credit Facility. With a stronger balance sheet in place, we are now better positioned to enhance our focus on driving margin expansion and executing against our strategic growth initiatives.”
+"We are thrilled to officially welcome Vince into the Authentic fold. Together with the visionary expertise of the Vince team, we are poised for the brand's category and global expansion," said Jamie Salter, Founder, Chairman and CEO of Authentic. "We look forward to engaging with new brand fans as we capture audiences, broaden the brand’s range and enter this next phase of Vince’s growth.”
+In connection with the Authentic Transaction, VNCE has entered into an exclusive, long-term license agreement (the “License Agreement”) with Authentic for usage of the contributed intellectual property for VNCE’s existing business in a manner consistent with the Company’s current wholesale, retail and e-commerce operations. The License Agreement contains an initial ten-year term and eight ten-year renewal options allowing VNCE to renew the agreement.
+Concurrent with the close of the Authentic Transaction, the amendment that VNCE previously entered into with its ABL facility has become effective. The amendment adjusts the initial commitment level commensurate with the net proceeds after transaction related fees and the debt pay down, and revised the maturity date to June 30, 2024, among other things.
+ABOUT VINCE HOLDING CORP.
+Vince Holding Corp. is a global retail company that operates the Vince brand women’s and men’s ready to wear business. Vince, established in 2002, is a leading global luxury apparel and accessories brand best known for creating elevated yet understated pieces for every day effortless style. Vince Holding Corp. operates 49 full-price retail stores, 17 outlet stores, and its e-commerce site, vince.com and through its subscription service Vince Unfold, www.vinceunfold.com, as well as through premium wholesale channels globally. Please visit www.vince.com for more information.
+ABOUT AUTHENTIC BRANDS GROUP
+Authentic Brands Group (Authentic) is a global brand development, marketing and entertainment platform, which owns a portfolio of more than 40 iconic and world-renowned Lifestyle, Entertainment and Media brands. Headquartered in New York City, with offices around the world, Authentic connects strong brands with best-in-class partners and a global network of operators, distributors and retailers to build long-term value in the marketplace. Its brands generate approximately $25 billion in global annual retail sales and have an expansive retail footprint in more than 150 countries, including 10,800-plus freestanding stores and shop-in-shops and 380,000 points of sale.
+Authentic is committed to transforming brands by delivering powerful storytelling, compelling content, innovative business models and immersive experiences. It creates and activates original marketing strategies to drive the success of its brands across all consumer touchpoints, platforms and emerging media. Authentic’s brand portfolio includes Marilyn Monroe®, Elvis Presley®, Muhammad Ali®, Shaquille O’Neal®, David Beckham®, Dr. J®, Greg Norman®, Neil Lane®, Thalia®, Sports Illustrated®, Reebok®, Brooks Brothers®, Barneys New York®, Judith Leiber®, Ted Baker®, Vince®, Hervé Léger®, Hickey Freeman®, Frye®, Nautica®, Juicy Couture®, Vince Camuto®, Lucky Brand®, Aéropostale®, Forever 21®, Nine West®, Eddie Bauer®, Spyder®, Volcom®, Shark®, Tretorn®, Prince®, Airwalk®, Izod®, Jones New York®, Van Heusen®, Hart Schaffner Marx®, Arrow® and Thomasville®.
+For more information, visit authentic.com.
+Follow Authentic on LinkedIn, Instagram and Twitter.
+Forward-Looking Statements: This document, and any statements incorporated by reference herein contain forward-looking statements under the Private Securities Litigation Reform Act of 1995. Forward-looking statements include statements regarding, among other things, our current expectations about possible or assumed future results of operations of the Company, the expected completion and timing of the ABG Transaction and other information relating to the ABG Transaction and are indicated by words or phrases such as “may,” “will,” “should,” “believe,” “expect,” “seek,” “anticipate,” “intend,” “estimate,” “plan,” “target,” “project,” “forecast,” “envision” and other similar phrases. Although we believe the assumptions and expectations reflected in these forward-looking statements are reasonable, these assumptions and expectations may not prove to be correct and we may not achieve the results or benefits anticipated. These forward-looking statements are not guarantees of actual results, and our actual results may differ materially from those suggested in the forward-looking statements. These forward-looking statements involve a number of risks and uncertainties, some of which are beyond our control, including, without limitation: our ability to realize the benefits of our strategic initiatives; our ability to maintain adequate cash flow from operations or availability under our revolving credit facility to meet our liquidity needs; the impact of the novel coronavirus (COVID-19) pandemic on our business, results of operations and liquidity; general economic conditions; the execution and management of our international expansion; our ability to continue having the liquidity necessary to service our debt, meet contractual payment obligations, and fund our operations; further impairment of our goodwill and indefinite-lived intangible assets; the execution and management of our retail store growth plans; our ability to make lease payments when due; our ability to maintain our larger wholesale partners; the loss of certain of our wholesale partners; our ability to successfully implement the wind down of the Rebecca Taylor business; our ability to remediate the identified material weakness in our internal control over financial reporting; our ability to comply with domestic and international laws, regulations and orders; our ability to anticipate and/or react to changes in customer demand and attract new customers, including in connection with making inventory commitments; our ability to remain competitive in the areas of merchandise quality, price, breadth of selection and customer service; our ability to keep a strong brand image; our ability to attract and retain key personnel; seasonal and quarterly variations in our revenue and income; our ability to mitigate system security risk issues, such as cyber or malware attacks, as well as other major system failures; our ability to optimize our systems, processes and functions; our ability to comply with privacy-related obligations; our ability to ensure the proper operation of the distribution facilities by third-party logistics providers; fluctuations in the price, availability and quality of raw materials; commodity, raw material and other cost increases; the extent of our foreign sourcing; our reliance on independent manufacturers; other tax matters; and other factors as set forth from time to time in our Securities and Exchange Commission filings, including those described under “Item 1A—Risk Factors” in our Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. We intend these forward-looking statements to speak only as of the time of this release and do not undertake to update or revise them as more information becomes available, except as required by law
+Investor Relations Contact :
+ICR, Inc.
+Caitlin Churchill, 646-277-1274
+Caitlin.Churchill@icrinc.com
